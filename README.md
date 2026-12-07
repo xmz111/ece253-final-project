@@ -6,7 +6,7 @@ This repository contains the code, generated data, recorded results, and report 
 
 The completed scope uses classical restoration. The instruction-based editor, CGR, and camera collection in the original proposal were not completed. Our own images are generated documents, not photographs. The public checks use three LOL examples and two GoPro pairs, not the full benchmarks.
 
-The report's text and experiments are complete. **The authors' contribution percentages still need to be supplied before course submission.** The PDF marks this missing field explicitly.
+The final report includes the authors' confirmed contributions: Zanyi Wang 50% and Max Huang 50%.
 
 | Test setting | Input CER | Mean-confidence CER | Coverage CER |
 |---|---:|---:|---:|
@@ -18,7 +18,7 @@ The report's text and experiments are complete. **The authors' contribution perc
 
 | Location | Contents |
 |---|---|
-| `Final_Submission/Final_Report.pdf` | Report revision; author contribution percentages pending |
+| `Final_Submission/Final_Report.pdf` | Final report for course submission |
 | `final_project/run_final.py` | Data generation, parameter selection, evaluation, and aggregation |
 | `final_project/data/original/` | All 160 original PNG images |
 | `final_project/data/manifest.json` | Exact text labels, source IDs, split, and image hashes |
@@ -82,7 +82,7 @@ cd final_project/report_icassp
 tectonic report.tex
 ```
 
-The report for handout 7 is `final_project/report_icassp/report.tex`. The official ICASSP 2027 files are included unchanged; their URLs and hashes are in `template_provenance.json`. The course requires at least eight pages, so the conference's shorter submission page limit does not apply here. Once the authors supply contribution percentages in `settings.json`, running `build_report.py` from the repository root also checks the required fields and copies the PDF to `Final_Submission/`.
+The report for handout 7 is `final_project/report_icassp/report.tex`. The official ICASSP 2027 files are included unchanged; their URLs and hashes are in `template_provenance.json`. The course requires at least eight pages, so the conference's shorter submission page limit does not apply here. From the repository root, `.venv/bin/python final_project/report_icassp/build_report.py` checks the required fields, compiles the report, and copies the PDF to `Final_Submission/`. The confirmed contribution percentages and GitHub URL are recorded in `settings.json`.
 
 The optional `build_deliverables.py` can rebuild a presentation and notes from these results. Those presentation files are outside this report revision and are not included here.
 

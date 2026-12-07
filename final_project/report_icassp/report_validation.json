@@ -1,10 +1,8 @@
 {
   "pdf": "Final_Submission/Final_Report.pdf",
   "pages": 11,
-  "ready_to_submit": false,
-  "pending": [
-    "Team contribution percentages"
-  ],
+  "ready_to_submit": true,
+  "pending": [],
   "results_directory": "final_project/results",
   "parser_version": 2,
   "raw_ocr_outputs_checked": 6464,
@@ -12,5 +10,10 @@
   "selector_choices_checked": 2304,
   "pdf_text_outside_page": 0,
   "latex_overflow_or_undefined_references": 0,
-  "github_url": "https://github.com/xmz111/ece253-final-project"
+  "github_url": "https://github.com/xmz111/ece253-final-project",
+  "contributions": {
+    "Zanyi Wang": 50,
+    "Max Huang": 50
+  },
+  "pdf_sha256": "68cfce2f7b8d60d5d71f44bc65bc6cdaabf28359379b12e8bae3fd71be3fce1f"
 }
