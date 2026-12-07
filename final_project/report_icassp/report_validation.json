@@ -1,0 +1,16 @@
+{
+  "pdf": "Final_Submission/Final_Report.pdf",
+  "pages": 11,
+  "ready_to_submit": false,
+  "pending": [
+    "Team contribution percentages"
+  ],
+  "results_directory": "final_project/results",
+  "parser_version": 2,
+  "raw_ocr_outputs_checked": 6464,
+  "records_checked": 7680,
+  "selector_choices_checked": 2304,
+  "pdf_text_outside_page": 0,
+  "latex_overflow_or_undefined_references": 0,
+  "github_url": "https://github.com/xmz111/ece253-final-project"
+}

@@ -1,0 +1,93 @@
+[
+  {
+    "filename": "public_lol_1.png",
+    "url": "https://raw.githubusercontent.com/weichen582/RetinexNet/fdc15ebc179209d17c77371a825df351a5be3ff5/data/eval/low/1.png",
+    "repository": "weichen582/RetinexNet",
+    "commit": "fdc15ebc179209d17c77371a825df351a5be3ff5",
+    "source_path": "data/eval/low/1.png",
+    "sha256": "12f3b5d4c3823dbf2503e825944213974248e788726b6f7aebb275b644c76c89",
+    "note": "LOL low-light example; no normal-light reference in this repository sample",
+    "size": [
+      600,
+      400
+    ]
+  },
+  {
+    "filename": "public_lol_22.png",
+    "url": "https://raw.githubusercontent.com/weichen582/RetinexNet/fdc15ebc179209d17c77371a825df351a5be3ff5/data/eval/low/22.png",
+    "repository": "weichen582/RetinexNet",
+    "commit": "fdc15ebc179209d17c77371a825df351a5be3ff5",
+    "source_path": "data/eval/low/22.png",
+    "sha256": "7cf9d3f9ac01336c6249afd2ea5389e6bf588df7f27eb3cf5124e6f0394e30b6",
+    "note": "LOL low-light example; no normal-light reference in this repository sample",
+    "size": [
+      600,
+      400
+    ]
+  },
+  {
+    "filename": "public_lol_780.png",
+    "url": "https://raw.githubusercontent.com/weichen582/RetinexNet/fdc15ebc179209d17c77371a825df351a5be3ff5/data/eval/low/780.png",
+    "repository": "weichen582/RetinexNet",
+    "commit": "fdc15ebc179209d17c77371a825df351a5be3ff5",
+    "source_path": "data/eval/low/780.png",
+    "sha256": "f78aad566110d3c2efc7dc3ebc086043385af27231f44d3b03780becb492e972",
+    "note": "LOL low-light example; no normal-light reference in this repository sample",
+    "size": [
+      600,
+      400
+    ]
+  },
+  {
+    "filename": "gopro_Flower_blur.png",
+    "url": "https://raw.githubusercontent.com/SeungjunNah/DeepDeblur_release/2d5a698560e658718f0520e48dfb15bd52c80118/images/Flower_blur1.png",
+    "repository": "SeungjunNah/DeepDeblur_release",
+    "commit": "2d5a698560e658718f0520e48dfb15bd52c80118",
+    "source_path": "images/Flower_blur1.png",
+    "sha256": "86826c4ae9dbc803792e8ba990235341f31318f505bf5bf9f4835a4da8a23796",
+    "note": "GoPro author-released example pair; not the complete benchmark",
+    "size": [
+      1280,
+      720
+    ]
+  },
+  {
+    "filename": "gopro_Flower_sharp.png",
+    "url": "https://raw.githubusercontent.com/SeungjunNah/DeepDeblur_release/2d5a698560e658718f0520e48dfb15bd52c80118/images/Flower_sharp1.png",
+    "repository": "SeungjunNah/DeepDeblur_release",
+    "commit": "2d5a698560e658718f0520e48dfb15bd52c80118",
+    "source_path": "images/Flower_sharp1.png",
+    "sha256": "1a3cb51a9c6ddafe812811573dda8e1b7cc645c93add5d1dc3832ebf6b4561ce",
+    "note": "GoPro author-released example pair; not the complete benchmark",
+    "size": [
+      1280,
+      720
+    ]
+  },
+  {
+    "filename": "gopro_Istanbul_blur.png",
+    "url": "https://raw.githubusercontent.com/SeungjunNah/DeepDeblur_release/2d5a698560e658718f0520e48dfb15bd52c80118/images/Istanbul_blur1.png",
+    "repository": "SeungjunNah/DeepDeblur_release",
+    "commit": "2d5a698560e658718f0520e48dfb15bd52c80118",
+    "source_path": "images/Istanbul_blur1.png",
+    "sha256": "1f516e38eea7a16fd48fddc34953cb227d86d22fbcd31de0c1334bb14b96dba8",
+    "note": "GoPro author-released example pair; not the complete benchmark",
+    "size": [
+      1280,
+      720
+    ]
+  },
+  {
+    "filename": "gopro_Istanbul_sharp.png",
+    "url": "https://raw.githubusercontent.com/SeungjunNah/DeepDeblur_release/2d5a698560e658718f0520e48dfb15bd52c80118/images/Istanbul_sharp1.png",
+    "repository": "SeungjunNah/DeepDeblur_release",
+    "commit": "2d5a698560e658718f0520e48dfb15bd52c80118",
+    "source_path": "images/Istanbul_sharp1.png",
+    "sha256": "116effc85f4292e43b4d903a4e9f70e6f594d21452c7d445f752425265f0d95e",
+    "note": "GoPro author-released example pair; not the complete benchmark",
+    "size": [
+      1280,
+      720
+    ]
+  }
+]

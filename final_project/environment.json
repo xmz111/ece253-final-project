@@ -1,0 +1,14 @@
+{
+  "python": "3.14.4",
+  "numpy": "2.5.0",
+  "scipy": "1.18.0",
+  "skimage": "0.26.0",
+  "pillow": "13.0.0",
+  "pptx": "1.0.2",
+  "pymupdf": "1.28.0",
+  "tesseract": "5.5.0",
+  "ocr_model_sha256": "7d4322bd2a7749724879683fc3912cb542f19906c83bcc1a52132556427170b2",
+  "workers": 4,
+  "cpu_count": 4,
+  "platform": "Linux-7.0.0-15-generic-x86_64-with-glibc2.43"
+}

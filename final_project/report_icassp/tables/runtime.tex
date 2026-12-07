@@ -1,0 +1,20 @@
+\begin{tabular}{@{}llr@{}}
+\toprule
+Artifact & Method & Seconds \\
+\midrule
+Low light & MSRCR & 0.248 \\
+Low light & Gamma & 0.020 \\
+Low light & Denoised gamma & 0.033 \\
+Low light & Coverage score & 1.240 \\
+Motion blur & Wiener & 0.060 \\
+Motion blur & Richardson--Lucy & 1.214 \\
+Motion blur & Coverage score & 1.966 \\
+Combined & Enhancement only & 0.035 \\
+Combined & $E \rightarrow W$ & 0.098 \\
+Combined & $W \rightarrow E$ & 0.093 \\
+Combined & $E \rightarrow RL$ & 1.259 \\
+Combined & $RL \rightarrow E$ & 1.257 \\
+Combined & MSRCR $\rightarrow W$ & 0.331 \\
+Combined & Coverage score & 4.880 \\
+\bottomrule
+\end{tabular}

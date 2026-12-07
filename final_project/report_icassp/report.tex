@@ -1,0 +1,403 @@
+\documentclass[10pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{spconf,amsmath,amssymb,graphicx,booktabs,array,url}
+\usepackage[hidelinks]{hyperref}
+\graphicspath{{../figures/}{figures/}}
+\setlength{\tabcolsep}{4pt}
+\emergencystretch=1em
+\newcommand{\cer}{\mathrm{CER}}
+\newcommand{\clip}{\operatorname{clip}}
+\input{tables/values.tex}
+\title{Low-Light Enhancement and Motion Deblurring for Text Recognition}
+\name{Zanyi Wang \qquad Max Huang}
+\address{ECE 253 --- Digital Image Processing\\Final Project Report, December 2026}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We compare low-light enhancement and motion deblurring for images containing text. The methods are multiscale Retinex, gamma correction, Wiener filtering, and Richardson--Lucy deconvolution. We also test denoising before enhancement, both processing orders for combined artifacts, and two rules that select an output using OCR confidence. Our dataset contains 160 generated originals: 32 for parameter selection and 128 for testing at three degradation levels. Mean-confidence selection gives character error rates of \LowMean\%, \BlurMean\%, and \JointMean\% for low light, motion blur, and both together, compared with input errors of \LowInput\%, \BlurInput\%, and \JointInput\%. Coverage-based selection is slightly better for blur, at \BlurCoverage\%, but the difference between the two selectors is small. Combined severe degradation remains difficult. Public-image checks also show that known-kernel synthetic results do not carry over directly to estimated-kernel deblurring.
+\end{abstract}
+
+\begin{keywords}
+image enhancement, motion deblurring, OCR, Retinex, character error rate
+\end{keywords}
+
+\input{tables/submission_notice.tex}
+
+\section{Introduction}
+Reading text from a photograph is useful for digitizing receipts, checking product labels, and making printed information accessible. These tasks depend on the exact characters. A single changed digit can alter a price or serial number even if most of an image looks acceptable. Low illumination makes text less distinct from the background and increases the relative effect of noise. Motion spreads a character stroke over neighboring pixels. When the two problems occur together, brightening may also amplify noise that is then sharpened by deconvolution.
+
+We use Tesseract to measure character error rate (CER), alongside PSNR and SSIM. An image can become closer to its clean reference without becoming easier for OCR to read, so image similarity and text accuracy are evaluated separately.
+
+We compare classical methods and test their processing order. We also ask whether OCR confidence can choose a useful output without the correct text. For selection, we compare character-weighted mean confidence with a total confidence score that rewards recognizing more text.
+
+Generated receipts, labels, and menus provide clean references and exact text. Parameters are chosen on a separate validation split. The test contains 384 image pairs per artifact setting. Three LOL images and two GoPro pairs provide additional checks, not full benchmark evaluations.
+
+The lowest mean CER was obtained by \LowBest{} for low light, \BlurBest{} for blur, and \JointBest{} for combined artifacts. Section~\ref{sec:results} gives the severity breakdowns and failure cases. OCR confidence can be high for an incorrect word, so selection does not guarantee improvement.
+
+Our original proposal included a frozen instruction-based image editor and classical-guided generative restoration (CGR). We did not implement that part. The completed experiments use classical methods with OCR-based selection, run on CPU. The planned camera collection was also not completed. We state these changes here because the generated data and the classical experiments should not be mistaken for the broader proposed system.
+
+\section{Literature Review}
+\subsection{Classical low-light enhancement}
+Global intensity transformations are a simple starting point for low-light enhancement. Gamma correction applies a nonlinear curve to each pixel. An exponent below one raises dark values relative to bright values. This is inexpensive and does not require learned weights, but one curve cannot separately correct all local illumination conditions. It also raises noise and may compress or clip useful differences near the white level.
+
+Retinex methods instead compare a pixel with a smoothed neighborhood. Multiscale Retinex combines several neighborhood sizes, and the color-restoration extension adjusts the response across channels. Petro, Sbert, and Morel~\cite{petro} describe the formulation, implementation choices, and the distinction between color balancing and luminance enhancement. A benefit for our project is that local contrast can be adjusted without training a model. A limitation is that noise and small dark marks may be enhanced along with text. Independent channel normalization can also change colors.
+
+We selected MSRCR and gamma correction as the main low-light methods because they represent different forms of adjustment and are easy to reproduce on CPU. We also tested a modified gamma pipeline with a small Gaussian denoising step. This modification has a clear tradeoff: it can reduce noise before brightening, but it can smooth the narrow strokes that the OCR engine needs. The numerical results, rather than the visual appearance alone, determine whether that tradeoff helps in our setting.
+
+\subsection{Learning-based low-light methods}
+Retinex-Net~\cite{wei} learns a decomposition into reflectance and illumination and then adjusts the illumination. Its paired LOL data provide low- and normal-light images for studying enhancement. Learning a decomposition allows more flexibility than fixed Gaussian neighborhoods, although the result still depends on the training data and the constraints used to separate reflectance from illumination.
+
+Zero-DCE~\cite{guo} learns image-specific adjustment curves using non-reference losses. It does not need paired normal-light targets for its curve-learning objective. This is a useful alternative when paired acquisition is difficult. However, an exposure or color objective does not directly tell us whether every letter or number is preserved. OCR measurements would still be needed for the document task considered here.
+
+Learning to See in the Dark~\cite{chen} takes a different approach: it trains a network on short-exposure raw sensor data with long-exposure references. Operating before the usual image-processing pipeline gives access to information that may be lost in an already processed RGB image. Our experiment begins with 8-bit RGB images, so its inputs are different. We review these learned methods as background; none of their checkpoints was run in our comparisons, and we do not claim to outperform them.
+
+\subsection{Classical and learned motion deblurring}
+For a spatially invariant blur, the observation can be written as $y=h*x+n$, where $h$ is the point-spread function (PSF), $x$ is the sharp image, and $n$ is noise. Direct inversion is unstable when the blur transfer function is small. Wiener filtering reduces this instability with regularization. It is fast and has a simple frequency-domain implementation, but it depends on an appropriate kernel and regularization value.
+
+Richardson--Lucy (RL) deconvolution~\cite{richardson,lucy} updates an estimate through repeated forward and back projections. It provides a second classical comparison with a different update rule. More iterations may recover detail, but can also increase noise or ringing. We therefore choose the iteration count on validation images. In the synthetic test, Wiener and RL receive the same true kernel. In the public-image test, both receive the same estimated kernel, so neither method gets a more accurate blur model than the other.
+
+Learned deblurring can avoid fitting one hand-designed line kernel. Nah, Kim, and Lee~\cite{nah} use a multiscale convolutional network for dynamic scene deblurring and introduce the GoPro dataset. Their data use accumulated sharp frames to form blurred observations, which can represent more complicated motion than a single straight line. MPRNet~\cite{zamir} restores images in stages, combining encoder--decoder features with a high-resolution branch and exchanging information across stages. Such learned priors can help recover structure, but require trained models and suitable data. For small printed characters, the recovered detail would still need to be checked against the true text.
+
+\subsection{Image editing and the choice of evaluation}
+InstructPix2Pix~\cite{brooks} edits an image according to a text instruction. This motivated the original proposal, but a general image edit and accurate document restoration are different evaluation tasks. The experiment reported here does not run an editor. Instead, it retains the simpler question of whether an output with more visible detail produces fewer OCR mistakes.
+
+The methods selected for implementation are therefore MSRCR and gamma-based enhancement for low light, and Wiener and RL for motion blur. All are classical methods. The proposed changes are denoising before gamma, comparing operation order, and selecting a candidate from OCR output. These changes are small enough that their effects can be checked separately. PSNR and SSIM~\cite{ssim} remain useful for image comparison, while CER measures the behavior of the complete image-to-text system.
+
+\section{Artifacts and Data Collection}
+\subsection{Generated originals and split}
+We created 160 original RGB images at $512\times360$ pixels. The three layout families resemble a receipt, a product label, and a cafe menu. The renderer varies the text values, serial numbers, prices, paper and background colors, small translations, and font sizes. It saves the text strings with each image. These strings are the OCR ground truth; they are not inferred from the restored image.
+
+The source IDs are 30--189. IDs 30--61 form the 32-image validation split; IDs 62--189 form the 128-image test split. The earlier pilot used IDs 0--29 and is excluded. We use master seed 253 and retain the per-source seeds and hashes. All nine degraded versions of a source remain in the same split. This prevents a different severity of the same original from appearing in validation and test.
+
+The split is by source image, but the three layout families and the font family are shared across splits. This is a limited test of new strings and image variations, not a test of entirely new document styles. The data are generated originals rather than camera captures. They give exact alignment and text labels, but do not include lens distortion, sensor processing, perspective changes, or uncontrolled lighting from a physical camera.
+
+\begin{table}[t]
+\caption{Data used in the completed experiment.}
+\label{tab:data}
+\centering\small
+\begin{tabular}{@{}p{.43\columnwidth}p{.50\columnwidth}@{}}
+\toprule
+Source & Count and use \\
+\midrule
+Generated originals & 160: 32 validation, 128 test \\
+Low light & 480 variants: 96 validation, 384 test \\
+Motion blur & 480 variants: 96 validation, 384 test \\
+Combined artifacts & 480 variants: 96 validation, 384 test \\
+LOL author examples & 3 low-light images, visual comparison \\
+GoPro author examples & 2 blur/sharp pairs \\
+Physical-camera subset & 0 images; not completed \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Low-light model}
+For a clean image $I$ in $[0,1]$, the initial signal is $s=\beta I^\gamma$. We then apply Poisson sampling with scale $p=650\beta$ and add Gaussian read noise. Before clipping, the blue channel is multiplied by 1.06. The final image is quantized to 8-bit RGB. In simplified form,
+\begin{equation}
+ y_{\mathrm{low}}=Q\!\left(C\left[\frac{\operatorname{Poisson}(ps)}{p}+\epsilon_r\right]\right),
+\end{equation}
+where $Q$ clips and quantizes, $C$ applies the channel factor, and $\epsilon_r$ has the standard deviation in Table~\ref{tab:degrade}. This model gives increasing darkness and noise while keeping a clean reference. It is a controlled RGB degradation, not a calibrated model of a particular sensor.
+
+Low light can reduce contrast between adjacent strokes and expose noise after enhancement. A character can disappear, merge with another, or be replaced by a noise pattern that the recognizer treats as text. Increasing brightness cannot recover information that has already been lost through quantization or noise. This is why the severity levels are evaluated separately.
+
+\subsection{Motion-blur and combined models}
+Motion blur uses normalized line kernels with lengths of 7, 17, and 31 pixels. Each source receives a seeded angle, reused across its severity levels. The line is sampled with bilinear weights and normalized to sum to one. We convolve with reflected boundaries and add Gaussian noise with standard deviation $1.2/255$ for the blur-only task.
+
+For the combined task, we first blur the clean image and then apply the low-light simulator. This is a separate degradation path; it does not add the blur-only noise term a second time. The order represents dark observation of an already blurred scene. It also makes the restoration problem nonlinear: gamma adjustment and deconvolution will generally not commute.
+
+\begin{table}[t]
+\caption{Fixed degradation levels. Blur length is in pixels; read noise is measured on the $[0,1]$ intensity scale.}
+\label{tab:degrade}
+\centering\small
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Level & $\beta$ & $\gamma$ & Read-noise SD & Blur length\\
+\midrule
+Mild & .72 & 1.6 & .004 & 7\\
+Medium & .48 & 2.1 & .008 & 17\\
+Severe & .25 & 2.9 & .015 & 31\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=.94\textwidth]{degradations.png}
+\caption{Generated test source 62. Columns show the clean image, low light, motion blur, and both artifacts. Rows show mild, medium, and severe degradation. This source was chosen before the test run and is also used in the main result examples.}
+\label{fig:degrade}
+\end{figure*}
+
+\subsection{Public examples and provenance}
+The public low-light check uses three example files released in the Retinex-Net repository~\cite{wei}. We did not download corresponding normal-light references, so these images are used only for visual comparison. The GoPro check uses the authors' Flower and Istanbul blur/sharp example pairs~\cite{nah}. All public images are resized to a maximum side of 512 pixels, with the same resizing applied to paired images.
+
+The repository records the original URLs, source commits, filenames, and SHA-256 hashes for all seven public files. The GoPro dataset page specifies a CC BY 4.0 license. Public files are obtained from their authors using a download script with hash checks. Two GoPro pairs and three LOL images are far too few to establish benchmark performance, and they contain no text labels for our OCR evaluation.
+
+\section{Approach}
+\subsection{MSRCR and gamma correction}
+Our MSRCR implementation uses three equally weighted Gaussian scales, $\sigma\in\{8,30,90\}$ pixels. For color channel $c$, the multiscale response is
+\begin{equation}
+ R_c=\frac{1}{3}\sum_{\sigma}\left[\log(I_c+\epsilon)-\log(G_\sigma*(I_c+\epsilon))\right],
+\end{equation}
+with $\epsilon=1/255$. The color-restoration term is
+\begin{equation}
+ C_c=\log(125(I_c+\epsilon))-\log\!\left(\sum_d(I_d+\epsilon)\right).
+\end{equation}
+We normalize $R_cC_c$ using its 1st and 99th percentiles separately in each channel. Spatial filtering uses reflection padding of 96 pixels. The scales and normalization are inherited from the pilot and held fixed for the final test.
+
+Gamma correction first estimates a white level from the observation. Let $a=I$ for plain gamma, or $a=G_{0.65}*I$ for denoised gamma, with no filtering across color channels. Then
+\begin{equation}
+ E_g(I)=Q\left(\clip\left(\frac{a}{\max(P_{99.5}(a),0.05)},0,1\right)^g\right).
+\end{equation}
+The white-level estimate adapts to each input, but the exponent $g$ is chosen once on validation data. The selected value is $g=\GammaValue$. Both gamma versions use this exponent, so the comparison isolates the added denoising step. The sigma of 0.65 pixels is fixed rather than searched on test data.
+
+\subsection{Wiener filtering and Richardson--Lucy}
+For an observed image $Y$ and kernel transfer function $H$, the Wiener estimate is
+\begin{equation}
+ \widehat X(u,v)=\frac{H^*(u,v)}{|H(u,v)|^2+K}Y(u,v).
+\end{equation}
+The regularization constant $K=\WienerValue$ is selected on validation CER. We use 40-pixel reflection padding and center the PSF before its Fourier transform. Padding reduces boundary effects, but the reference metrics also exclude a 16-pixel image border. OCR still uses the entire image.
+
+RL iteratively updates a nonnegative estimate:
+\begin{equation}
+ x_{t+1}=x_t\odot H^\top\!\left(\frac{y}{\max(Hx_t,10^{-6})}\right).
+\end{equation}
+We initialize with the observation floored at 0.01, use FFT convolution on a reflected padded domain, and cap intermediate estimates at 4 before final clipping. The selected stopping point is \RLValue{} iterations. These numerical limits are part of the implementation, so reproducing only the named algorithm without the same settings need not give the same output.
+
+Both algorithms use the true line kernel for synthetic images. This is a favorable, nonblind setting. For public GoPro images, we search line lengths $\{3,5,7,9\}$ and angles $\{0,30,60,90,120,150\}$ degrees. A candidate is scored by squared gradients after Gaussian smoothing with sigma 0.8. The kernel producing the highest score is used by both Wiener and RL. The search uses the blurred observation, not the sharp reference, but it can favor ringing because ringing produces edges.
+
+\subsection{Combined processing and candidate sets}
+We write $E$ for denoised gamma and $W$ for Wiener filtering. RL denotes Richardson--Lucy. We test enhancement alone and each deblurring method before and after enhancement. We also test Wiener after MSRCR and retain the input. Each intermediate result is clipped and quantized. The order comparison therefore includes both the nonlinear enhancement and intermediate quantization.
+
+The low-light candidate set contains input, MSRCR, gamma, and denoised gamma. The blur candidate set contains input, Wiener, and RL. The joint set contains the seven alternatives just described. The experiment supplies the artifact category; the system does not automatically classify an arbitrary image as dark, blurred, or both.
+
+Including the input matters. It allows a selector to keep an image when processing damages the text. It does not guarantee improvement, because the selector can still assign the wrong ranking. No spelling correction or manual replacement of recognized text is applied after selection.
+
+\begin{figure*}[t]
+\centering\includegraphics[width=.95\textwidth]{pipeline.png}
+\caption{The image-to-text system. Each candidate is passed to the same OCR engine. The selected image and its OCR text are returned. The clean reference and correct strings are used for evaluation, not for choosing a test output.}
+\label{fig:system}
+\end{figure*}
+
+\subsection{Two OCR selection rules}
+Tesseract~\cite{tesseract} produces words and confidence values. For word $j$, let $n_j$ count its alphanumeric characters and let $c_j$ be its confidence scaled to $[0,1]$. Our coverage score is
+\begin{equation}
+ S_{\mathrm{coverage}}(I)=\sum_j n_jc_j.
+\end{equation}
+The reason for trying this score is that an OCR output containing only a few confident words may omit most of the document. Rewarding total recognized text might favor more complete readings. The comparison score normalizes by recognized length:
+\begin{equation}
+ S_{\mathrm{mean}}(I)=\frac{\sum_j n_jc_j}{\max(\sum_j n_j,1)}.
+\end{equation}
+We return the candidate with the largest score. Ties follow the fixed candidate order, with the input first. These scores depend only on the OCR output, not on CER or the clean reference. Both rules were specified before full testing.
+
+The two rules can fail in different ways. A mean score may prefer a short, incomplete reading if its remaining words have high confidence. A total score may prefer a long reading containing extra characters. Tesseract confidence is not a calibrated probability that a whole transcript is correct. The experiment tests the scores empirically rather than assuming either will solve these errors.
+
+\subsection{Parameter selection and OCR settings}
+We search gamma exponents $\{0.5,0.7,1.0\}$, Wiener constants $\{0.001,0.003,0.01,0.03\}$, and RL iteration counts $\{8,16,32\}$. Each setting is evaluated on 96 validation image/severity pairs. The setting with the lowest average CER is chosen; smaller parameter values break exact ties. The gamma search uses the low-light images, while the two deblurring searches use blur-only images. We reuse the chosen settings for combined artifacts rather than tuning on the combined test results.
+
+\begin{table}[t]
+\caption{Parameter search on 32 validation sources at three levels. Bold values are selected settings. PSNR is in dB.}
+\label{tab:tuning}
+\centering\small\input{tables/tuning.tex}
+\end{table}
+
+OCR uses Tesseract 5.5.0, the English language model, and page segmentation mode 6. Images are not enlarged or cropped using text labels. We pass the full saved 8-bit RGB image to the engine and parse its TSV word output. Quotes in recognized words are treated literally, not as CSV quoting. Raw TSV is retained with each cached call, allowing the reported words, confidences, and lengths to be checked.
+
+During final verification we found that a CSV-style parser could absorb later TSV rows when a recognized word began with a quote. That would count TSV fields as recognized characters. We corrected the parser, added regression checks, discarded the old scoring caches, and repeated parameter selection and evaluation. All final tables use the corrected run. This correction changes score calculation, not the image restoration algorithms or the source split.
+
+\subsection{Metrics and uncertainty}
+PSNR uses the mean squared error over RGB channels on the $[0,1]$ scale. SSIM uses a Gaussian window with sigma 1.5 and population covariance. We crop 16 pixels from each side for these two metrics. The OCR metric uses the full image and normalizes both strings by uppercasing and retaining only A--Z and 0--9. CER is
+\begin{equation}
+ \cer=\frac{d_{\mathrm{edit}}(\text{correct text},\text{OCR text})}{\text{number of correct characters}}.
+\end{equation}
+The edit distance counts substitutions, insertions, and deletions. CER can exceed 100\% when insertions are numerous. Punctuation, spacing, decimal points, and layout are excluded; a low CER here does not prove that a receipt's complete formatting or price notation is correct.
+
+Main CER values are macro averages: each image receives equal weight. We also report micro CER, which pools error counts and reference lengths, and the fraction of images whose normalized text matches exactly. Clean-image OCR has mean CER \CleanCER\%, showing that some error remains even without our simulated artifacts.
+
+For uncertainty, we use 4,000 paired bootstrap resamples over the 128 test sources, keeping all three severity variants of a source together. This avoids treating three correlated versions as three independent documents. The saved intervals compare the coverage score with each alternative. They are descriptive comparisons within this experiment, not evidence that a selected method will win on a new document collection.
+
+\section{Simulation Results and Comparisons}
+\label{sec:results}
+\subsection{Low-light results}
+Table~\ref{tab:low} reports 384 test pairs, including all severity levels. Higher PSNR and SSIM are better; lower CER is better. The selected outputs are existing candidates, so a selected image may match a fixed method exactly. Figure~\ref{fig:low} uses the same source and crop for all methods.
+
+\begin{table}[t]
+\caption{Low-light test results. PSNR is in dB. The lowest mean CER is bold.}
+\label{tab:low}
+\centering\small\input{tables/low_light.tex}
+\end{table}
+
+The input CER is \LowInput\%. Mean-confidence selection gives \LowMean\%, and coverage selection gives \LowCoverage\%. The lowest observed average is obtained by \LowBest{}. Plain gamma reduces CER to 9.49\%. Adding Gaussian denoising raises PSNR from 18.69 to 21.05 dB, but increases CER to 10.84\%. The smoother output is closer to the clean image in pixel values, yet less readable on average. This supports checking text accuracy separately from image similarity.
+
+MSRCR raises PSNR from 7.62 to 15.75 dB but increases CER from 11.19\% to 14.66\%. Its local contrast and channel normalization improve some visible details while also emphasizing unwanted marks. The OCR engine already reads many dark characters in the input because their contrast against the background is retained. Brightening those images therefore has less room to help than their low input PSNR might suggest.
+
+\begin{figure*}[t]
+\centering\includegraphics[width=\textwidth]{low_light.png}
+\caption{Low-light outputs for test source 62 at medium severity. The crop is identical across outputs. The displayed CER belongs to this image, while Table~\ref{tab:low} averages all 384 test pairs.}
+\label{fig:low}
+\end{figure*}
+
+\subsection{Motion-blur results}
+Table~\ref{tab:blur} shows the blur-only comparison. Input CER is \BlurInput\%, compared with \BlurMean\% for mean confidence and \BlurCoverage\% for coverage. The lowest mean is obtained by \BlurBest{}. Both deconvolution methods use the true PSF and identical observations. The resulting improvements therefore establish performance under a known blur model; they do not establish blind deblurring performance.
+
+\begin{table}[t]
+\caption{Motion-blur test results with known kernels.}
+\label{tab:blur}
+\centering\small\input{tables/motion_blur.tex}
+\end{table}
+
+Wiener is the strongest fixed method here, reducing CER from 62.01\% to 13.55\%. RL gives 39.24\%, even though its SSIM of 0.723 is higher than Wiener's 0.576. The lower SSIM of Wiener does not prevent it from recovering more readable character strokes. Coverage selection reaches 13.37\%, only 0.18 percentage points below Wiener. That small average improvement requires generating and reading all three candidates; a fixed Wiener filter is therefore a reasonable choice when processing cost matters.
+
+\begin{figure*}[t]
+\centering\includegraphics[width=\textwidth]{motion_blur.png}
+\caption{Motion-blur outputs for source 62 at medium severity. These are known-kernel results. The public-image comparison later in the report uses estimated kernels.}
+\label{fig:blur}
+\end{figure*}
+
+\subsection{Combined-artifact results}
+The combined input has CER \JointInput\%. Mean-confidence selection gives \JointMean\%, while coverage gives \JointCoverage\%. Table~\ref{tab:joint} includes enhancement alone, both orders for each deblurring method, and MSRCR followed by Wiener. These alternatives answer whether deblurring helps after brightening and whether one operation order is preferable under the same degradation.
+
+\begin{table}[t]
+\caption{Combined-artifact results. $E$ is denoised gamma, $W$ is Wiener, and $RL$ is Richardson--Lucy. Arrows indicate the order of application.}
+\label{tab:joint}
+\centering\small\input{tables/combined.tex}
+\end{table}
+
+The best average CER in this candidate set is obtained by \JointBest{}. Among fixed pipelines, enhancement followed by RL gives 46.99\%, compared with 49.54\% for the reverse order. Enhancement followed by Wiener gives 47.76\%, compared with 56.52\% for Wiener followed by enhancement. Enhancement first is better for both deconvolution methods in this experiment. Enhancement alone gives 64.32\%, so most of the improvement requires addressing blur as well as darkness. These are descriptive test comparisons; the test labels are not used to select each image's output.
+
+Operation order matters because enhancement changes the intensity distribution and noise passed to the inverse filter. Conversely, deconvolution can create small oscillations that a later gamma curve makes visible. Neither ordering is guaranteed to work for every image. Severe blur can merge strokes before the image is darkened, leaving ambiguity that brightness correction cannot resolve.
+
+\begin{figure*}[t]
+\centering\includegraphics[width=\textwidth]{combined.png}
+\caption{Combined-artifact outputs on the same medium-severity source. Selection is based on OCR words and confidence; the correct text is used only to score the chosen result.}
+\label{fig:joint}
+\end{figure*}
+
+\subsection{Severity, average error, and exact readings}
+Table~\ref{tab:severity} separates each aggregate into mild, medium, and severe cases. Every cell averages 128 sources. This matters because a method that works well for mild blur may fail once adjacent strokes are no longer distinct. Figure~\ref{fig:severity} shows the same trend for selected fixed methods and the two selection rules.
+
+The two selectors change rank across low-light severity levels. Coverage gives only 1.27\% CER at the mild level, compared with 4.42\% for mean confidence, but reaches 16.76\% at the severe level versus 10.76\% for mean confidence. The combined severe case is a larger failure: even mean confidence has 87.51\% CER, while coverage reaches 105.28\%. The aggregate improvement should therefore not be read as reliable recovery of severely corrupted text.
+
+\begin{table}[t]
+\caption{CER (\%) by severity. Mean and Coverage use the same candidates.}
+\label{tab:severity}
+\centering\small\input{tables/severity.tex}
+\end{table}
+
+\begin{figure*}[t]
+\centering\includegraphics[width=\textwidth]{severity.png}
+\caption{CER by degradation severity. Error bars are omitted here for readability; paired source-bootstrap comparisons are reported in Table~\ref{tab:ci}. Each point averages 128 source images.}
+\label{fig:severity}
+\end{figure*}
+
+Macro and micro CER answer slightly different questions. Macro CER gives the same weight to each document, while micro CER gives longer reference strings more influence. Exact-match rate asks a stricter question: whether the whole normalized transcript is correct. A method can increase the number of exact matches but still have a worse average CER if its remaining failures are large. Table~\ref{tab:textmetrics} reports all three measures for the input and selectors.
+
+On low-light images, coverage yields an exact-match rate of 55.99\%, versus 50.52\% for mean confidence, despite having slightly higher average CER. On the combined task these rates fall to 10.94\% and 8.07\%. Most documents with both artifacts still contain errors after selection.
+
+\begin{table*}[t]
+\caption{Text measures for the input and selection rules. All values are percentages. Exact means the entire normalized transcript is correct; punctuation and spacing are not scored.}
+\label{tab:textmetrics}
+\centering\small\input{tables/text_measures.tex}
+\end{table*}
+
+\subsection{Comparing the selection rules}
+The candidate sets are identical for the two selection rules. Their difference is the normalization by recognized character count. This comparison therefore isolates the score rather than a different restoration algorithm. Table~\ref{tab:ci} reports paired CER differences in percentage points; a positive value means that coverage has more error than the stated baseline.
+
+Coverage minus mean confidence is +0.44 percentage points for low light and $-0.10$ for blur. Both confidence intervals cross zero, so these small ranking differences are inconclusive under this resampling procedure. For combined artifacts, the difference is +6.44 points with a 95\% interval of [4.14, 8.80]. Mean confidence is more successful in that setting. Coverage still improves on the unprocessed input in all three aggregate comparisons.
+
+\begin{table*}[t]
+\caption{Coverage-selection CER minus the baseline CER, in percentage points, with paired 95\% source-bootstrap intervals. An interval crossing zero does not establish a consistent difference in this test.}
+\label{tab:ci}
+\centering\small\input{tables/bootstrap.tex}
+\end{table*}
+
+Neither score checks whether a recognized word agrees with the image's ground truth. Mean confidence can favor incomplete text, and coverage can reward insertions. These are limitations of the score itself, even with correct TSV parsing. A future selection rule could account for layout consistency or disagreement between OCR engines, but those additions would need a separate validation procedure. Using the true character count during selection would make the experiment unrealistically easy, so it is used only in the recorded error analysis.
+
+\subsection{Computation}
+Table~\ref{tab:runtime} reports the recorded processing cost. The experiment uses four concurrent CPU image tasks and one Tesseract thread per process. Fixed-method times exclude OCR and disk I/O. Selector time sums all candidate-generation times and all OCR calls for that image. It is an estimate of serial per-image work, not the elapsed time per image in the parallel batch. The two selectors share the same OCR work, so their times are equal.
+
+\begin{table}[t]
+\caption{Mean runtime in seconds. Coverage includes all candidates and their OCR calls; the mean-confidence rule has the same cost. Fixed methods exclude OCR.}
+\label{tab:runtime}
+\centering\small\input{tables/runtime.tex}
+\end{table}
+
+Running every candidate is a limitation if the system must process a live camera stream. A fixed pipeline avoids repeated OCR but cannot adapt to each image. An intermediate approach would run a small number of candidates and stop when an independently validated criterion is met. We did not implement such stopping, so the current timing measures the full candidate set.
+
+The recorded selector costs are 1.24 seconds for low light, 1.97 seconds for blur, and 4.88 seconds for combined artifacts. Wiener filtering itself takes about 0.060 seconds in the blur task. These figures do not support a real-time claim for the full selection system on the measured CPU setup.
+
+\section{Public-Image Checks and Discussion}
+\subsection{LOL examples}
+Figure~\ref{fig:publiclow} compares enhancement on the first LOL example file. The methods use the parameters selected from generated validation data. Natural scenes contain lighting variation, texture, and noise patterns absent from the three document layouts. These examples help show visual side effects, but no paired reference or text labels were used for this subset. We therefore report no PSNR, SSIM, or CER for LOL.
+
+\begin{figure*}[t]
+\centering\includegraphics[width=.96\textwidth]{public_low.png}
+\caption{Visual comparison on the LOL authors' example 1.png. The downloaded subset has no paired normal-light references.}
+\label{fig:publiclow}
+\end{figure*}
+
+\subsection{GoPro examples and kernel mismatch}
+Figure~\ref{fig:publicblur} shows the Flower pair after deblurring with an estimated line kernel. The search prefers sharp gradients, but ringing can also increase this score. In addition, real motion may vary across the image and need not follow one straight path. Table~\ref{tab:public} reports the average over the two available pairs. These examples expose a limitation that is hidden when the true synthetic kernel is supplied.
+
+Mean PSNR falls from 25.34 dB in the blurred inputs to 12.88 dB for Wiener and 17.66 dB for RL. Mean SSIM also falls from 0.818 to 0.173 and 0.435. Both methods damage these two examples with the estimated kernels. The useful synthetic OCR results therefore depend strongly on the supplied blur model; they are not evidence that this kernel-search procedure works on real motion.
+
+\begin{figure*}[t]
+\centering\includegraphics[width=.96\textwidth]{public_blur.png}
+\caption{GoPro Flower example. The reference is used only for scoring. The estimated kernel introduces visible ringing, especially around high-contrast flower edges.}
+\label{fig:publicblur}
+\end{figure*}
+
+We also applied the medium low-light simulator to the two real blurred inputs, keeping the original sharp references. The PSF was estimated from the original brighter blurry image before darkening. That supplies extra information unavailable in a strictly blind joint problem. This additional check combines real blur with simulated darkness; it is not a pair captured under actual joint low-light motion. No OCR accuracy is reported because correct text labels are unavailable.
+
+\begin{table*}[t]
+\caption{Two GoPro author pairs, with and without added simulated low light. The joint case uses a kernel estimated from the brighter original blurred input. These are example means, not benchmark scores.}
+\label{tab:public}
+\centering\small\input{tables/public.tex}
+\end{table*}
+
+\subsection{What the experiment does and does not show}
+Exact labels, shared inputs, and known degradation parameters allow direct comparisons of methods and processing order. Reporting both image and text scores also exposes improvements in appearance that do not help reading.
+
+The data remain limited to three layout families. New fonts, perspective, handwriting, and clutter are not tested. Known kernels simplify deblurring, and only one OCR engine supplies both the readings and selection scores. Another engine could rank the candidates differently.
+
+CER ignores spaces, punctuation, and decimal points. These details matter for receipts and labels, so the results do not establish complete document-reading accuracy.
+
+\section{Summary and Future Work}
+We compared classical low-light enhancement and motion deblurring, their two processing orders, and two OCR-based selection rules. On the generated test images, mean-confidence selection gives CER values of \LowMean\%, \BlurMean\%, and \JointMean\% for low light, blur, and combined artifacts. The corresponding input values are \LowInput\%, \BlurInput\%, and \JointInput\%. The tables retain the fixed-method results so that the benefit and cost of selecting among several candidates can be assessed.
+
+Coverage is numerically best on blur at \BlurCoverage\%, but its difference from mean confidence is small. For combined artifacts, mean confidence gives a clearer improvement over coverage. Enhancement before deconvolution is better than the reverse order for both fixed deblurring methods tested here. Higher PSNR or SSIM does not consistently imply lower OCR error, and the severe combined cases remain largely unreadable.
+
+Next steps are camera captures with reference text, more fonts and layouts, and better blur estimation. A learned deblurring model should be evaluated using the same OCR task. A second recognizer and punctuation-aware scoring would test whether the findings depend on Tesseract and the current normalization. The original editor and CGR proposal remain future work.
+
+\section{Team Member Contribution}
+\begin{center}\input{tables/contributions.tex}\end{center}
+The topic assignments follow the proposal. Zanyi Wang covers low-light enhancement, its result interpretation, and the corresponding presentation material. Max Huang covers motion deblurring, kernel limitations, and the corresponding presentation material. The generated dataset, combined-artifact comparison, evaluation, and report are shared parts of the project. AI-assisted coding tools were used for implementation, running experiments, figure generation, and drafting.
+
+\section{GitHub and Reproduction}
+\label{sec:github}
+\input{tables/github_link.tex}
+The prepared package contains the experiment code, all 160 generated originals and their text labels, the source split and degradation metadata, complete per-image metric files, report source, and instructions. The public-image downloader records and checks the authors' pinned file hashes. Large regenerated candidate outputs do not need to be stored in Git history; the scripts recreate them from the saved inputs and parameters.
+
+\subsection{Reproducing the experiment}
+The measured environment uses Python 3.14.4, NumPy 2.5.0, SciPy 1.18.0, scikit-image 0.26.0, Pillow 13.0.0, and Tesseract 5.5.0. The package records dependency versions, the English OCR model hash, font files, and setup instructions.
+
+Run the prepare, tune, evaluate, public, and summarize stages in that order. The README gives commands. Changes to algorithms, OCR, or parameters require fresh scoring caches.
+
+Per-image results and raw OCR logs are saved for auditing. Report tables are generated from these records.
+
+\subsection{Checks before preparing this report}
+We verified the disjoint splits, 160 original-image hashes, all 7,680 result records, 2,304 selection decisions, and 6,464 raw OCR outputs. Independent checks on four saved examples reproduced PSNR, SSIM, and edit distance. TSV regression tests cover leading quotes, quotes across rows, and empty or nonword rows.
+
+\begin{thebibliography}{12}
+\bibitem{petro} A.~B. Petro, C.~Sbert, and J.-M. Morel, ``Multiscale Retinex,'' \emph{Image Processing On Line}, pp.~71--88, 2014. \href{https://doi.org/10.5201/ipol.2014.107}{doi:10.5201/ipol.2014.107}.
+\bibitem{wei} C.~Wei, W.~Wang, W.~Yang, and J.~Liu, ``Deep Retinex decomposition for low-light enhancement,'' in \emph{BMVC}, 2018. \url{https://daooshee.github.io/BMVC2018website/}.
+\bibitem{guo} C.~Guo et al., ``Zero-reference deep curve estimation for low-light image enhancement,'' in \emph{CVPR}, 2020. \url{https://li-chongyi.github.io/Proj_Zero-DCE.html}.
+\bibitem{chen} C.~Chen, Q.~Chen, J.~Xu, and V.~Koltun, ``Learning to see in the dark,'' in \emph{CVPR}, 2018. \url{https://cchen156.github.io/SID.html}.
+\bibitem{richardson} W.~H. Richardson, ``Bayesian-based iterative method of image restoration,'' \emph{J. Opt. Soc. Am.}, vol.~62, no.~1, pp.~55--59, 1972. \href{https://doi.org/10.1364/JOSA.62.000055}{doi:10.1364/JOSA.62.000055}.
+\bibitem{lucy} L.~B. Lucy, ``An iterative technique for the rectification of observed distributions,'' \emph{Astronomical Journal}, vol.~79, pp.~745--754, 1974. \href{https://doi.org/10.1086/111605}{doi:10.1086/111605}.
+\bibitem{nah} S.~Nah, T.~H. Kim, and K.~M. Lee, ``Deep multi-scale convolutional neural network for dynamic scene deblurring,'' in \emph{CVPR}, 2017. Dataset and code: \url{https://seungjunnah.github.io/Datasets/gopro}.
+\bibitem{zamir} S.~W. Zamir et al., ``Multi-stage progressive image restoration,'' in \emph{CVPR}, 2021. \url{https://arxiv.org/abs/2102.02808}.
+\bibitem{brooks} T.~Brooks, A.~Holynski, and A.~A. Efros, ``InstructPix2Pix: Learning to follow image editing instructions,'' in \emph{CVPR}, 2023. \url{https://arxiv.org/abs/2211.09800}.
+\bibitem{ssim} Z.~Wang, A.~C. Bovik, H.~R. Sheikh, and E.~P. Simoncelli, ``Image quality assessment: From error visibility to structural similarity,'' \emph{IEEE Trans. Image Process.}, vol.~13, no.~4, pp.~600--612, 2004. \href{https://doi.org/10.1109/TIP.2003.819861}{doi:10.1109/TIP.2003.819861}.
+\bibitem{tesseract} Tesseract OCR project, \href{https://tesseract-ocr.github.io/tessdoc/ImproveQuality.html}{``Improving the quality of the output,'' online documentation}.
+\end{thebibliography}
+\end{document}

@@ -1,0 +1,2402 @@
+[
+  {
+    "id": 30,
+    "split": "validation",
+    "strings": [
+      "ECE 253 MARKET",
+      "SAMPLE ID: 0030",
+      "FILTER     $28.02",
+      "CAMERA     $9.64",
+      "CABLE      $26.98",
+      "CHECK CODE: 7244"
+    ],
+    "seed": 283,
+    "source": "original procedural render; no physical sensor",
+    "image_sha256": "1ae8683e9fb104a12b0b6714df8d0bebac2fecbdd2605d7d4c19f4be104d8918"
+  },
+  {
+    "id": 31,
+    "split": "validation",
+    "strings": [
+      "PRODUCT LABEL",
+      "SAMPLE ID: 0031",
+      "MODEL: Q389-X",
+      "SERIAL: 124696",
+      "RATING: 12 V / 2 A",
+      "CHECK CODE: 1267"
+    ],
+    "seed": 284,
+    "source": "original procedural render; no physical sensor",
+    "image_sha256": "6785a208020d53ee89467340093f36f33040574c177b33dacfdb2fd53dbfeb0b"
+  },
+  {
+    "id": 32,
+    "split": "validation",
+    "strings": [
+      "CAMPUS CAFE",
+      "SAMPLE ID: 0032",
+      "COFFEE     $14.72",
+      "SANDWICH   $23.74",
+      "JUICE      $21.49",
+      "CHECK CODE: 3465"
+    ],
+    "seed": 285,
+    "source": "original procedural render; no physical sensor",
+    "image_sha256": "4c91355cb26a32ee7943d86a9ba088b85da6b3dd084ee6e90c7181df2289a26c"
+  },
+  {
+    "id": 33,
+    "split": "validation",
+    "strings": [
+      "ECE 253 MARKET",
+      "SAMPLE ID: 0033",
+      "FILTER     $6.99",
+      "CAMERA     $8.49",
+      "CABLE      $8.59",
+      "CHECK CODE: 5854"
+    ],
+    "seed": 286,
+    "source": "original procedural render; no physical sensor",
+    "image_sha256": "499e5e1f290f82b77763d98b9f29f00dc4c49cbcc2bd20eb73193ec34d2b219a"
+  },
+  {
+    "id": 34,
+    "split": "validation",
+    "strings": [
+      "PRODUCT LABEL",
+      "SAMPLE ID: 0034",
+      "MODEL: Q165-X",
+      "SERIAL: 753589",
+      "RATING: 12 V / 2 A",
+      "CHECK CODE: 9000"
+    ],
+    "seed": 287,
+    "source": "original procedural render; no physical sensor",
+    "image_sha256": "36915ffc4e690fd400d797a5914dbf451dc819d67d784243fc63ef65aa4c8fe1"
+  },
+  {
+    "id": 35,
+    "split": "validation",
+    "strings": [
+      "CAMPUS CAFE",
+      "SAMPLE ID: 0035",
+      "COFFEE     $27.89",
+      "SANDWICH   $20.61",
+      "JUICE      $26.73",
+      "CHECK CODE: 1170"
+    ],
+    "seed": 288,
+    "source": "original procedural render; no physical sensor",
+    "image_sha256": "83aec71cec4fc1fd7e0eb06fab2be93d192b161ead069d4ea2dedc12c687c62d"
+  },
+  {
+    "id": 36,
+    "split": "validation",
+    "strings": [
+      "ECE 253 MARKET",
+      "SAMPLE ID: 0036",
+      "FILTER     $3.44",
+      "CAMERA     $10.77",
+      "CABLE      $16.10",
+      "CHECK CODE: 7095"
+    ],
+    "seed": 289,
+    "source": "original procedural render; no physical sensor",
+    "image_sha256": "e6112b7940eda1f8618434ece4314ac2bb13a5d7f20dede96fee288d4e6829d5"
+  },
+  {
+    "id": 37,
+    "split": "validation",
+    "strings": [
+      "PRODUCT LABEL",
+      "SAMPLE ID: 0037",
+      "MODEL: Q934-X",
+      "SERIAL: 920537",
+      "RATING: 12 V / 2 A",
+      "CHECK CODE: 1390"
+    ],
+    "seed": 290,
+    "source": "original procedural render; no physical sensor",
+    "image_sha256": "3bd5e35d0e783ae5bba74c7293c2430cec01c0a866d3d3181c0a01ce77a9e67e"
+  },
+  {
+    "id": 38,
+    "split": "validation",
+    "strings": [
+      "CAMPUS CAFE",
+      "SAMPLE ID: 0038",
+      "COFFEE     $10.92",
+      "SANDWICH   $2.38",
+      "JUICE      $6.20",
+      "CHECK CODE: 7034"
+    ],
+    "seed": 291,
+    "source": "original procedural render; no physical sensor",
+    "image_sha256": "1dbafd1c87850ab1625f10667585b31fa9ff7adf3c1223cb53418500c3a35d97"
+  },
+  {
+    "id": 39,
+    "split": "validation",
+    "strings": [
+      "ECE 253 MARKET",
+      "SAMPLE ID: 0039",
+      "FILTER     $25.33",
+      "CAMERA     $4.16",
+      "CABLE      $27.02",
+      "CHECK CODE: 3905"
+    ],
+    "seed": 292,
+    "source": "original procedural render; no physical sensor",
+    "image_sha256": "ec269e59e2ca66adaba1dbd13d900ee9dcb110edfe8d5478799c39a470f9051a"
+  },
+  {
+    "id": 40,
+    "split": "validation",
+    "strings": [
+      "PRODUCT LABEL",
+      "SAMPLE ID: 0040",
+      "MODEL: Q106-X",
+      "SERIAL: 364054",
+      "RATING: 12 V / 2 A",
+      "CHECK CODE: 9521"
+    ],
+    "seed": 293,
+    "source": "original procedural render; no physical sensor",
+    "image_sha256": "ca5066c0af7c6675e829ee11ed2cf85c494bada5ad7b0f7c1def90e31764327d"
+  },
+  {
+    "id": 41,
+    "split": "validation",
+    "strings": [
+      "CAMPUS CAFE",
+      "SAMPLE ID: 0041",
+      "COFFEE     $8.04",
+      "SANDWICH   $28.27",
+      "JUICE      $21.11",
+      "CHECK CODE: 6416"
+    ],
+    "seed": 294,
+    "source": "original procedural render; no physical sensor",
+    "image_sha256": "b4f0a1b8f509e80f3f41c9d64bf53841bbb7de065537d9a9e95707edae5db383"
+  },
+  {
+    "id": 42,
+    "split": "validation",
+    "strings": [
+      "ECE 253 MARKET",
+      "SAMPLE ID: 0042",
+      "FILTER     $19.78",
+      "CAMERA     $13.36",
+      "CABLE      $12.05",
+      "CHECK CODE: 9161"
+    ],
+    "seed": 295,
+    "source": "original procedural render; no physical sensor",
+    "image_sha256": "f3615b8a3b3e195edd29c7fcf8e3d1216404a004d699f9c9579920c5deddb479"
+  },
+  {
+    "id": 43,
+    "split": "validation",
+    "strings": [
+      "PRODUCT LABEL",
+      "SAMPLE ID: 0043",
+      "MODEL: Q336-X",
+      "SERIAL: 851559",
+      "RATING: 12 V / 2 A",
+      "CHECK CODE: 2146"
+    ],
+    "seed": 296,
+    "source": "original procedural render; no physical sensor",
+    "image_sha256": "d592a33a743ab7f34e7af586a07728afd11e1dc75ae47d8bb3042285eed33fdd"
+  },
+  {
+    "id": 44,
+    "split": "validation",
+    "strings": [
+      "CAMPUS CAFE",
+      "SAMPLE ID: 0044",
+      "COFFEE     $6.50",
+      "SANDWICH   $1.81",
+      "JUICE      $20.30",
+      "CHECK CODE: 8813"
+    ],
+    "seed": 297,
+    "source": "original procedural render; no physical sensor",
+    "image_sha256": "30b57d4fc2faa7edbb407f5e74d02a3e03fe074540cf9e04126336acf5155d76"
+  },
+  {
+    "id": 45,
+    "split": "validation",
+    "strings": [
+      "ECE 253 MARKET",
+      "SAMPLE ID: 0045",
+      "FILTER     $5.39",
+      "CAMERA     $13.89",
+      "CABLE      $7.27",
+      "CHECK CODE: 2905"
+    ],
+    "seed": 298,
+    "source": "original procedural render; no physical sensor",
+    "image_sha256": "e4eae5b7aca23e128788134212e1336f3261edc1201ada5a19c3c78942bbf8c8"
+  },
+  {
+    "id": 46,
+    "split": "validation",
+    "strings": [
+      "PRODUCT LABEL",
+      "SAMPLE ID: 0046",
+      "MODEL: Q175-X",
+      "SERIAL: 779146",
+      "RATING: 12 V / 2 A",
+      "CHECK CODE: 6678"
+    ],
+    "seed": 299,
+    "source": "original procedural render; no physical sensor",
+    "image_sha256": "79f457d615f1f48e1f19a6e0a12e6232689b9327ead72fdac4218305d4248796"
+  },
+  {
+    "id": 47,
+    "split": "validation",
+    "strings": [
+      "CAMPUS CAFE",
+      "SAMPLE ID: 0047",
+      "COFFEE     $24.66",
+      "SANDWICH   $29.25",
+      "JUICE      $23.33",
+      "CHECK CODE: 4168"
+    ],
+    "seed": 300,
+    "source": "original procedural render; no physical sensor",
+    "image_sha256": "c5c2bdfbd3ebb44a2be793a80f0a9fe58f9b5bdba87ecc1fd9d9ebd27cd3f15f"
+  },
+  {
+    "id": 48,
+    "split": "validation",
+    "strings": [
+      "ECE 253 MARKET",
+      "SAMPLE ID: 0048",
+      "FILTER     $21.61",
+      "CAMERA     $4.17",
+      "CABLE      $19.20",
+      "CHECK CODE: 7872"
+    ],
+    "seed": 301,
+    "source": "original procedural render; no physical sensor",
+    "image_sha256": "2b6dcc907942b450b0f8ce4f4dd8b4c60ceee2da47ef3c124518f6e0deeadf03"
+  },
+  {
+    "id": 49,
+    "split": "validation",
+    "strings": [
+      "PRODUCT LABEL",
+      "SAMPLE ID: 0049",
+      "MODEL: Q686-X",
+      "SERIAL: 551975",
+      "RATING: 12 V / 2 A",
+      "CHECK CODE: 8944"
+    ],
+    "seed": 302,
+    "source": "original procedural render; no physical sensor",
+    "image_sha256": "496e7003a2b315d2164d6a9c09aa2cade422e73e798446994c6c11a24cd352bc"
+  },
+  {
+    "id": 50,
+    "split": "validation",
+    "strings": [
+      "CAMPUS CAFE",
+      "SAMPLE ID: 0050",
+      "COFFEE     $5.67",
+      "SANDWICH   $25.17",
+      "JUICE      $19.21",
+      "CHECK CODE: 8743"
+    ],
+    "seed": 303,
+    "source": "original procedural render; no physical sensor",
+    "image_sha256": "79cecd6a8bd398d16539a836cdf61ece428c7f628e3d6781b9a62d5d89af0808"
+  },
+  {
+    "id": 51,
+    "split": "validation",
+    "strings": [
+      "ECE 253 MARKET",
+      "SAMPLE ID: 0051",
+      "FILTER     $16.80",
+      "CAMERA     $16.17",
+      "CABLE      $19.12",
+      "CHECK CODE: 1887"
+    ],
+    "seed": 304,
+    "source": "original procedural render; no physical sensor",
+    "image_sha256": "36b3af764795c5187b27fcc9e174fcf4c35f0876a9cf59e4b2484f99fa6ed6dd"
+  },
+  {
+    "id": 52,
+    "split": "validation",
+    "strings": [
+      "PRODUCT LABEL",
+      "SAMPLE ID: 0052",
+      "MODEL: Q791-X",
+      "SERIAL: 186416",
+      "RATING: 12 V / 2 A",
+      "CHECK CODE: 4364"
+    ],
+    "seed": 305,
+    "source": "original procedural render; no physical sensor",
+    "image_sha256": "43c156e065883c2f3e0e753585da76fa0ba54909c4f80da6a94702dc77fef377"
+  },
+  {
+    "id": 53,
+    "split": "validation",
+    "strings": [
+      "CAMPUS CAFE",
+      "SAMPLE ID: 0053",
+      "COFFEE     $7.85",
+      "SANDWICH   $16.73",
+      "JUICE      $2.83",
+      "CHECK CODE: 5611"
+    ],
+    "seed": 306,
+    "source": "original procedural render; no physical sensor",
+    "image_sha256": "c31de4cac210c4faf164579270e6e2a59c400decddf9790da8a0d6b89e83a61e"
+  },
+  {
+    "id": 54,
+    "split": "validation",
+    "strings": [
+      "ECE 253 MARKET",
+      "SAMPLE ID: 0054",
+      "FILTER     $23.83",
+      "CAMERA     $5.28",
+      "CABLE      $10.85",
+      "CHECK CODE: 5420"
+    ],
+    "seed": 307,
+    "source": "original procedural render; no physical sensor",
+    "image_sha256": "59e8a89c0d6ba4004ba6264f24682d89be30e1ed54cf91a966dfee676b69fca1"
+  },
+  {
+    "id": 55,
+    "split": "validation",
+    "strings": [
+      "PRODUCT LABEL",
+      "SAMPLE ID: 0055",
+      "MODEL: Q908-X",
+      "SERIAL: 997047",
+      "RATING: 12 V / 2 A",
+      "CHECK CODE: 4931"
+    ],
+    "seed": 308,
+    "source": "original procedural render; no physical sensor",
+    "image_sha256": "7bcf4b195167475357cc16163f404968c8f09f9686edd3dc1b769b684b7d6920"
+  },
+  {
+    "id": 56,
+    "split": "validation",
+    "strings": [
+      "CAMPUS CAFE",
+      "SAMPLE ID: 0056",
+      "COFFEE     $3.59",
+      "SANDWICH   $9.46",
+      "JUICE      $6.42",
+      "CHECK CODE: 3168"
+    ],
+    "seed": 309,
+    "source": "original procedural render; no physical sensor",
+    "image_sha256": "70379a65a9f647a886e972e50dedbf4b629ef19cd7dbd8b3fc2bde326e080c79"
+  },
+  {
+    "id": 57,
+    "split": "validation",
+    "strings": [
+      "ECE 253 MARKET",
+      "SAMPLE ID: 0057",
+      "FILTER     $16.66",
+      "CAMERA     $18.84",
+      "CABLE      $25.89",
+      "CHECK CODE: 8556"
+    ],
+    "seed": 310,
+    "source": "original procedural render; no physical sensor",
+    "image_sha256": "71818dc240cd5f11981bb53591bc0687a6bb4de3b235117ad9f41385824a017b"
+  },
+  {
+    "id": 58,
+    "split": "validation",
+    "strings": [
+      "PRODUCT LABEL",
+      "SAMPLE ID: 0058",
+      "MODEL: Q902-X",
+      "SERIAL: 984005",
+      "RATING: 12 V / 2 A",
+      "CHECK CODE: 3611"
+    ],
+    "seed": 311,
+    "source": "original procedural render; no physical sensor",
+    "image_sha256": "506760cc9b7a237f66855300a69291931a530ae15c721e71cb45de89b7af0239"
+  },
+  {
+    "id": 59,
+    "split": "validation",
+    "strings": [
+      "CAMPUS CAFE",
+      "SAMPLE ID: 0059",
+      "COFFEE     $27.22",
+      "SANDWICH   $22.97",
+      "JUICE      $7.68",
+      "CHECK CODE: 7776"
+    ],
+    "seed": 312,
+    "source": "original procedural render; no physical sensor",
+    "image_sha256": "8b285e37db2012082f5009afdb1e59df0b684f3c9e22b823714cb1ed1e6673dc"
+  },
+  {
+    "id": 60,
+    "split": "validation",
+    "strings": [
+      "ECE 253 MARKET",
+      "SAMPLE ID: 0060",
+      "FILTER     $22.84",
+      "CAMERA     $17.26",
+      "CABLE      $26.77",
+      "CHECK CODE: 5423"
+    ],
+    "seed": 313,
+    "source": "original procedural render; no physical sensor",
+    "image_sha256": "54ee0552e2872c6334db6e0686602eff4adada8df8313ce2d3165c325d9b15c8"
+  },
+  {
+    "id": 61,
+    "split": "validation",
+    "strings": [
+      "PRODUCT LABEL",
+      "SAMPLE ID: 0061",
+      "MODEL: Q704-X",
+      "SERIAL: 165753",
+      "RATING: 12 V / 2 A",
+      "CHECK CODE: 3337"
+    ],
+    "seed": 314,
+    "source": "original procedural render; no physical sensor",
+    "image_sha256": "bf21aef08dc9c7da1f6f5be595458be39986f475c5d179f949c6dbb84f62763d"
+  },
+  {
+    "id": 62,
+    "split": "test",
+    "strings": [
+      "CAMPUS CAFE",
+      "SAMPLE ID: 0062",
+      "COFFEE     $25.94",
+      "SANDWICH   $29.72",
+      "JUICE      $18.56",
+      "CHECK CODE: 8186"
+    ],
+    "seed": 315,
+    "source": "original procedural render; no physical sensor",
+    "image_sha256": "3f81f22b942587c5f86503b2079efa5af3cf8e84f8291a301674cf5f618247c9"
+  },
+  {
+    "id": 63,
+    "split": "test",
+    "strings": [
+      "ECE 253 MARKET",
+      "SAMPLE ID: 0063",
+      "FILTER     $2.95",
+      "CAMERA     $25.44",
+      "CABLE      $2.91",
+      "CHECK CODE: 6975"
+    ],
+    "seed": 316,
+    "source": "original procedural render; no physical sensor",
+    "image_sha256": "d29537809dfc44c93b79dd906bbabcc239ffa21c97574f55451d1edc988f21a8"
+  },
+  {
+    "id": 64,
+    "split": "test",
+    "strings": [
+      "PRODUCT LABEL",
+      "SAMPLE ID: 0064",
+      "MODEL: Q582-X",
+      "SERIAL: 526330",
+      "RATING: 12 V / 2 A",
+      "CHECK CODE: 3572"
+    ],
+    "seed": 317,
+    "source": "original procedural render; no physical sensor",
+    "image_sha256": "e4f3424f18057709bb0c6b6a2b20cb52e571c9a59874cb76d1ccb6455ee78587"
+  },
+  {
+    "id": 65,
+    "split": "test",
+    "strings": [
+      "CAMPUS CAFE",
+      "SAMPLE ID: 0065",
+      "COFFEE     $16.83",
+      "SANDWICH   $5.17",
+      "JUICE      $17.95",
+      "CHECK CODE: 5493"
+    ],
+    "seed": 318,
+    "source": "original procedural render; no physical sensor",
+    "image_sha256": "d9359ba7ae3751bdd46c6d60b258ad12e23832ce6572ed952122fd294380c0cf"
+  },
+  {
+    "id": 66,
+    "split": "test",
+    "strings": [
+      "ECE 253 MARKET",
+      "SAMPLE ID: 0066",
+      "FILTER     $15.78",
+      "CAMERA     $19.59",
+      "CABLE      $26.67",
+      "CHECK CODE: 5580"
+    ],
+    "seed": 319,
+    "source": "original procedural render; no physical sensor",
+    "image_sha256": "479ebb6433788530cbb1758faf4b378a4b4ae766db0fefd074c2d3d74560e7f3"
+  },
+  {
+    "id": 67,
+    "split": "test",
+    "strings": [
+      "PRODUCT LABEL",
+      "SAMPLE ID: 0067",
+      "MODEL: Q850-X",
+      "SERIAL: 455481",
+      "RATING: 12 V / 2 A",
+      "CHECK CODE: 5115"
+    ],
+    "seed": 320,
+    "source": "original procedural render; no physical sensor",
+    "image_sha256": "55e3bdb22ef75ebae8aedb48bbfd9c70868c19319052c3209e2e5f669f95804f"
+  },
+  {
+    "id": 68,
+    "split": "test",
+    "strings": [
+      "CAMPUS CAFE",
+      "SAMPLE ID: 0068",
+      "COFFEE     $16.21",
+      "SANDWICH   $14.38",
+      "JUICE      $8.08",
+      "CHECK CODE: 2321"
+    ],
+    "seed": 321,
+    "source": "original procedural render; no physical sensor",
+    "image_sha256": "cfa40139fd71b86905e5b6907d7d097712168d22b1494f7f77a1409f0294b572"
+  },
+  {
+    "id": 69,
+    "split": "test",
+    "strings": [
+      "ECE 253 MARKET",
+      "SAMPLE ID: 0069",
+      "FILTER     $19.87",
+      "CAMERA     $15.91",
+      "CABLE      $22.22",
+      "CHECK CODE: 3379"
+    ],
+    "seed": 322,
+    "source": "original procedural render; no physical sensor",
+    "image_sha256": "8731e53fb00a3dd1ebf4fe03c5716f5519c467752bc9d5dfc8187236a295240a"
+  },
+  {
+    "id": 70,
+    "split": "test",
+    "strings": [
+      "PRODUCT LABEL",
+      "SAMPLE ID: 0070",
+      "MODEL: Q188-X",
+      "SERIAL: 423975",
+      "RATING: 12 V / 2 A",
+      "CHECK CODE: 6099"
+    ],
+    "seed": 323,
+    "source": "original procedural render; no physical sensor",
+    "image_sha256": "a04655b21dff570d89ded28dc0e09428b7d9134883a582e8ff3979b905b31011"
+  },
+  {
+    "id": 71,
+    "split": "test",
+    "strings": [
+      "CAMPUS CAFE",
+      "SAMPLE ID: 0071",
+      "COFFEE     $20.18",
+      "SANDWICH   $22.65",
+      "JUICE      $7.69",
+      "CHECK CODE: 5032"
+    ],
+    "seed": 324,
+    "source": "original procedural render; no physical sensor",
+    "image_sha256": "4258ae56031c8873e6d4cb912211f2c670a39d5e2bbb170d94d0fff36d21c43a"
+  },
+  {
+    "id": 72,
+    "split": "test",
+    "strings": [
+      "ECE 253 MARKET",
+      "SAMPLE ID: 0072",
+      "FILTER     $28.98",
+      "CAMERA     $19.43",
+      "CABLE      $18.01",
+      "CHECK CODE: 4292"
+    ],
+    "seed": 325,
+    "source": "original procedural render; no physical sensor",
+    "image_sha256": "7e40afd7b12f07090e6ac0a6786f3b414447e43593094a5bdbaf6fdf64625aa9"
+  },
+  {
+    "id": 73,
+    "split": "test",
+    "strings": [
+      "PRODUCT LABEL",
+      "SAMPLE ID: 0073",
+      "MODEL: Q282-X",
+      "SERIAL: 804847",
+      "RATING: 12 V / 2 A",
+      "CHECK CODE: 4543"
+    ],
+    "seed": 326,
+    "source": "original procedural render; no physical sensor",
+    "image_sha256": "c2dbb9783c8f89d529327ffa754c572920c8c0c4fd696e028169cbb8da857eb2"
+  },
+  {
+    "id": 74,
+    "split": "test",
+    "strings": [
+      "CAMPUS CAFE",
+      "SAMPLE ID: 0074",
+      "COFFEE     $25.77",
+      "SANDWICH   $2.68",
+      "JUICE      $2.01",
+      "CHECK CODE: 3194"
+    ],
+    "seed": 327,
+    "source": "original procedural render; no physical sensor",
+    "image_sha256": "a41a2351e2af3f0aaf856023638148e23e249d28f75f77f60411e9faa3dd9edd"
+  },
+  {
+    "id": 75,
+    "split": "test",
+    "strings": [
+      "ECE 253 MARKET",
+      "SAMPLE ID: 0075",
+      "FILTER     $19.41",
+      "CAMERA     $10.48",
+      "CABLE      $23.44",
+      "CHECK CODE: 6254"
+    ],
+    "seed": 328,
+    "source": "original procedural render; no physical sensor",
+    "image_sha256": "5276876a2ecedc910628a682dbe346b75e6a001eb89a0aada58d07c5b3a66721"
+  },
+  {
+    "id": 76,
+    "split": "test",
+    "strings": [
+      "PRODUCT LABEL",
+      "SAMPLE ID: 0076",
+      "MODEL: Q585-X",
+      "SERIAL: 256745",
+      "RATING: 12 V / 2 A",
+      "CHECK CODE: 8439"
+    ],
+    "seed": 329,
+    "source": "original procedural render; no physical sensor",
+    "image_sha256": "ba2efaaa75c6a1f1f557bef41071747dc747c0fdd9febda1d87a8f49e0d87750"
+  },
+  {
+    "id": 77,
+    "split": "test",
+    "strings": [
+      "CAMPUS CAFE",
+      "SAMPLE ID: 0077",
+      "COFFEE     $2.84",
+      "SANDWICH   $9.00",
+      "JUICE      $26.39",
+      "CHECK CODE: 3590"
+    ],
+    "seed": 330,
+    "source": "original procedural render; no physical sensor",
+    "image_sha256": "38440dec980b4f2e4cf70388c4c15a42cd88f1e6f4d25e4ebdf018ed826711e5"
+  },
+  {
+    "id": 78,
+    "split": "test",
+    "strings": [
+      "ECE 253 MARKET",
+      "SAMPLE ID: 0078",
+      "FILTER     $18.48",
+      "CAMERA     $21.91",
+      "CABLE      $21.80",
+      "CHECK CODE: 1495"
+    ],
+    "seed": 331,
+    "source": "original procedural render; no physical sensor",
+    "image_sha256": "7ff4bcde194b10c9b6bca8ee751cade24192c84a878b462fd2480d0d71aab301"
+  },
+  {
+    "id": 79,
+    "split": "test",
+    "strings": [
+      "PRODUCT LABEL",
+      "SAMPLE ID: 0079",
+      "MODEL: Q983-X",
+      "SERIAL: 836353",
+      "RATING: 12 V / 2 A",
+      "CHECK CODE: 5597"
+    ],
+    "seed": 332,
+    "source": "original procedural render; no physical sensor",
+    "image_sha256": "ae61d2ab24e7cd4fc7b5375b6b6d8037a2361d1049c5a3152ae7bec8a6fd063e"
+  },
+  {
+    "id": 80,
+    "split": "test",
+    "strings": [
+      "CAMPUS CAFE",
+      "SAMPLE ID: 0080",
+      "COFFEE     $24.53",
+      "SANDWICH   $8.28",
+      "JUICE      $8.33",
+      "CHECK CODE: 3150"
+    ],
+    "seed": 333,
+    "source": "original procedural render; no physical sensor",
+    "image_sha256": "3362b7d47a066010c27208e4f79aa7e7e338457cd4978676d29eb464f3d990f7"
+  },
+  {
+    "id": 81,
+    "split": "test",
+    "strings": [
+      "ECE 253 MARKET",
+      "SAMPLE ID: 0081",
+      "FILTER     $26.33",
+      "CAMERA     $24.71",
+      "CABLE      $14.51",
+      "CHECK CODE: 1467"
+    ],
+    "seed": 334,
+    "source": "original procedural render; no physical sensor",
+    "image_sha256": "21cbd763dfd7f367b1c57f4664501513a63446f825cec8a032bea175c38437f5"
+  },
+  {
+    "id": 82,
+    "split": "test",
+    "strings": [
+      "PRODUCT LABEL",
+      "SAMPLE ID: 0082",
+      "MODEL: Q490-X",
+      "SERIAL: 787027",
+      "RATING: 12 V / 2 A",
+      "CHECK CODE: 2127"
+    ],
+    "seed": 335,
+    "source": "original procedural render; no physical sensor",
+    "image_sha256": "190c50c89bf2d056f3ed06c2fb091380cff281b77d83b95aa764f44913ede417"
+  },
+  {
+    "id": 83,
+    "split": "test",
+    "strings": [
+      "CAMPUS CAFE",
+      "SAMPLE ID: 0083",
+      "COFFEE     $19.33",
+      "SANDWICH   $4.04",
+      "JUICE      $19.29",
+      "CHECK CODE: 6419"
+    ],
+    "seed": 336,
+    "source": "original procedural render; no physical sensor",
+    "image_sha256": "969cd01c28c9eb86e8768f78eb6300683123bcd308335f8c468b1d98c99539a8"
+  },
+  {
+    "id": 84,
+    "split": "test",
+    "strings": [
+      "ECE 253 MARKET",
+      "SAMPLE ID: 0084",
+      "FILTER     $9.09",
+      "CAMERA     $15.68",
+      "CABLE      $7.46",
+      "CHECK CODE: 7861"
+    ],
+    "seed": 337,
+    "source": "original procedural render; no physical sensor",
+    "image_sha256": "f3767d090860c31d97eab67c8dc25f3e865cb061d72d476252ed4139dd3aff7b"
+  },
+  {
+    "id": 85,
+    "split": "test",
+    "strings": [
+      "PRODUCT LABEL",
+      "SAMPLE ID: 0085",
+      "MODEL: Q204-X",
+      "SERIAL: 688678",
+      "RATING: 12 V / 2 A",
+      "CHECK CODE: 7734"
+    ],
+    "seed": 338,
+    "source": "original procedural render; no physical sensor",
+    "image_sha256": "eebeadda32c4c792618a82e1e6b79523316343aca7948b230f00367c268224d9"
+  },
+  {
+    "id": 86,
+    "split": "test",
+    "strings": [
+      "CAMPUS CAFE",
+      "SAMPLE ID: 0086",
+      "COFFEE     $26.17",
+      "SANDWICH   $22.44",
+      "JUICE      $20.50",
+      "CHECK CODE: 3769"
+    ],
+    "seed": 339,
+    "source": "original procedural render; no physical sensor",
+    "image_sha256": "fc75186202d5ebd2878bbe63df4ac517493524d86d541a840e3c724a4ac27b4b"
+  },
+  {
+    "id": 87,
+    "split": "test",
+    "strings": [
+      "ECE 253 MARKET",
+      "SAMPLE ID: 0087",
+      "FILTER     $3.04",
+      "CAMERA     $23.77",
+      "CABLE      $9.07",
+      "CHECK CODE: 2265"
+    ],
+    "seed": 340,
+    "source": "original procedural render; no physical sensor",
+    "image_sha256": "2c316194fccc1f63c6162580cba510f0e70aa36628b13182d13af5add6941d98"
+  },
+  {
+    "id": 88,
+    "split": "test",
+    "strings": [
+      "PRODUCT LABEL",
+      "SAMPLE ID: 0088",
+      "MODEL: Q846-X",
+      "SERIAL: 893774",
+      "RATING: 12 V / 2 A",
+      "CHECK CODE: 8736"
+    ],
+    "seed": 341,
+    "source": "original procedural render; no physical sensor",
+    "image_sha256": "7730b25d73d2451410d94f4ad03dcf613ec1f7c6cdf19a590ec2d6be0674d6ea"
+  },
+  {
+    "id": 89,
+    "split": "test",
+    "strings": [
+      "CAMPUS CAFE",
+      "SAMPLE ID: 0089",
+      "COFFEE     $10.76",
+      "SANDWICH   $16.58",
+      "JUICE      $27.27",
+      "CHECK CODE: 2378"
+    ],
+    "seed": 342,
+    "source": "original procedural render; no physical sensor",
+    "image_sha256": "0825fb3b156c87e8a2fc129e1e3d629901eaae274ca3ebf982f991a0225c8249"
+  },
+  {
+    "id": 90,
+    "split": "test",
+    "strings": [
+      "ECE 253 MARKET",
+      "SAMPLE ID: 0090",
+      "FILTER     $24.85",
+      "CAMERA     $28.44",
+      "CABLE      $16.30",
+      "CHECK CODE: 7517"
+    ],
+    "seed": 343,
+    "source": "original procedural render; no physical sensor",
+    "image_sha256": "34e9c052ab576dbb883fda56ea605a3fa8142291c88c9a3d91bdea7a2aa97686"
+  },
+  {
+    "id": 91,
+    "split": "test",
+    "strings": [
+      "PRODUCT LABEL",
+      "SAMPLE ID: 0091",
+      "MODEL: Q179-X",
+      "SERIAL: 518110",
+      "RATING: 12 V / 2 A",
+      "CHECK CODE: 8263"
+    ],
+    "seed": 344,
+    "source": "original procedural render; no physical sensor",
+    "image_sha256": "b1750786c45aed61e6bcdd6c87d087b08dcf8a416bed5d9eb5767b900f9492e5"
+  },
+  {
+    "id": 92,
+    "split": "test",
+    "strings": [
+      "CAMPUS CAFE",
+      "SAMPLE ID: 0092",
+      "COFFEE     $12.80",
+      "SANDWICH   $26.30",
+      "JUICE      $26.79",
+      "CHECK CODE: 9138"
+    ],
+    "seed": 345,
+    "source": "original procedural render; no physical sensor",
+    "image_sha256": "576e36b1018b31436a28718d7a9e49b3be116a96efbe1dd74b17cfd78293acb3"
+  },
+  {
+    "id": 93,
+    "split": "test",
+    "strings": [
+      "ECE 253 MARKET",
+      "SAMPLE ID: 0093",
+      "FILTER     $2.62",
+      "CAMERA     $19.01",
+      "CABLE      $13.75",
+      "CHECK CODE: 6399"
+    ],
+    "seed": 346,
+    "source": "original procedural render; no physical sensor",
+    "image_sha256": "95774997773b1c32abafbe774f1b513739c64dbd2b96abb09ba8dbd919e70ddf"
+  },
+  {
+    "id": 94,
+    "split": "test",
+    "strings": [
+      "PRODUCT LABEL",
+      "SAMPLE ID: 0094",
+      "MODEL: Q754-X",
+      "SERIAL: 339695",
+      "RATING: 12 V / 2 A",
+      "CHECK CODE: 6056"
+    ],
+    "seed": 347,
+    "source": "original procedural render; no physical sensor",
+    "image_sha256": "81703566120dca2d191c9844b64ba7da8fc8efd511ff85d5ab3188a3ad819be9"
+  },
+  {
+    "id": 95,
+    "split": "test",
+    "strings": [
+      "CAMPUS CAFE",
+      "SAMPLE ID: 0095",
+      "COFFEE     $27.08",
+      "SANDWICH   $15.56",
+      "JUICE      $8.19",
+      "CHECK CODE: 6646"
+    ],
+    "seed": 348,
+    "source": "original procedural render; no physical sensor",
+    "image_sha256": "b2191e9c19647fa7ec55f311d451bb85e5e7b21afc7f0d8432535d0394471ca8"
+  },
+  {
+    "id": 96,
+    "split": "test",
+    "strings": [
+      "ECE 253 MARKET",
+      "SAMPLE ID: 0096",
+      "FILTER     $24.21",
+      "CAMERA     $12.50",
+      "CABLE      $15.87",
+      "CHECK CODE: 1889"
+    ],
+    "seed": 349,
+    "source": "original procedural render; no physical sensor",
+    "image_sha256": "8b0177966f2a9bed9ffa5b3ba35f0796834871ce0a87375c80326d9e4157a321"
+  },
+  {
+    "id": 97,
+    "split": "test",
+    "strings": [
+      "PRODUCT LABEL",
+      "SAMPLE ID: 0097",
+      "MODEL: Q394-X",
+      "SERIAL: 694556",
+      "RATING: 12 V / 2 A",
+      "CHECK CODE: 4132"
+    ],
+    "seed": 350,
+    "source": "original procedural render; no physical sensor",
+    "image_sha256": "67854037a15e2fad0895e2a3a68ca6ef6253d6a9029f4a27fce0863b6e5b9de2"
+  },
+  {
+    "id": 98,
+    "split": "test",
+    "strings": [
+      "CAMPUS CAFE",
+      "SAMPLE ID: 0098",
+      "COFFEE     $27.91",
+      "SANDWICH   $8.89",
+      "JUICE      $14.11",
+      "CHECK CODE: 2183"
+    ],
+    "seed": 351,
+    "source": "original procedural render; no physical sensor",
+    "image_sha256": "8e7e115e887ca600e163c23e823d7414cf341a75f10abd20df96e249c2fb5f4d"
+  },
+  {
+    "id": 99,
+    "split": "test",
+    "strings": [
+      "ECE 253 MARKET",
+      "SAMPLE ID: 0099",
+      "FILTER     $20.36",
+      "CAMERA     $15.08",
+      "CABLE      $8.43",
+      "CHECK CODE: 1503"
+    ],
+    "seed": 352,
+    "source": "original procedural render; no physical sensor",
+    "image_sha256": "b209c1ab793ad7f169aa0a8e9950c34a20a4dcbfe7da64eed5a27227325c0f42"
+  },
+  {
+    "id": 100,
+    "split": "test",
+    "strings": [
+      "PRODUCT LABEL",
+      "SAMPLE ID: 0100",
+      "MODEL: Q363-X",
+      "SERIAL: 478703",
+      "RATING: 12 V / 2 A",
+      "CHECK CODE: 7438"
+    ],
+    "seed": 353,
+    "source": "original procedural render; no physical sensor",
+    "image_sha256": "100b072f0c834b17f990ae91dfcc6a1dd931aaefc089ad34eb21a4cf1590f3fc"
+  },
+  {
+    "id": 101,
+    "split": "test",
+    "strings": [
+      "CAMPUS CAFE",
+      "SAMPLE ID: 0101",
+      "COFFEE     $15.05",
+      "SANDWICH   $28.74",
+      "JUICE      $18.25",
+      "CHECK CODE: 3322"
+    ],
+    "seed": 354,
+    "source": "original procedural render; no physical sensor",
+    "image_sha256": "57535133ab51d08162861dba3f3f4275400b9b882e67ad78db2207bb53aa0483"
+  },
+  {
+    "id": 102,
+    "split": "test",
+    "strings": [
+      "ECE 253 MARKET",
+      "SAMPLE ID: 0102",
+      "FILTER     $20.51",
+      "CAMERA     $11.75",
+      "CABLE      $8.11",
+      "CHECK CODE: 8342"
+    ],
+    "seed": 355,
+    "source": "original procedural render; no physical sensor",
+    "image_sha256": "006ed86777f3bb6307be08f6c62e1a47e3effdd83bb1de34b56b8d6fd0a25212"
+  },
+  {
+    "id": 103,
+    "split": "test",
+    "strings": [
+      "PRODUCT LABEL",
+      "SAMPLE ID: 0103",
+      "MODEL: Q565-X",
+      "SERIAL: 151247",
+      "RATING: 12 V / 2 A",
+      "CHECK CODE: 7045"
+    ],
+    "seed": 356,
+    "source": "original procedural render; no physical sensor",
+    "image_sha256": "e83dc2e53b873a24637f3a55ceea8d8ffda353a00f340d7e4ec7778421cae57e"
+  },
+  {
+    "id": 104,
+    "split": "test",
+    "strings": [
+      "CAMPUS CAFE",
+      "SAMPLE ID: 0104",
+      "COFFEE     $21.52",
+      "SANDWICH   $25.44",
+      "JUICE      $24.57",
+      "CHECK CODE: 7944"
+    ],
+    "seed": 357,
+    "source": "original procedural render; no physical sensor",
+    "image_sha256": "5100e8ac2ae5713b1225d4523919694c877c6532d53179463d26a49df3ce1894"
+  },
+  {
+    "id": 105,
+    "split": "test",
+    "strings": [
+      "ECE 253 MARKET",
+      "SAMPLE ID: 0105",
+      "FILTER     $17.96",
+      "CAMERA     $25.78",
+      "CABLE      $7.84",
+      "CHECK CODE: 6624"
+    ],
+    "seed": 358,
+    "source": "original procedural render; no physical sensor",
+    "image_sha256": "8fb89e8379641020196a976a156432fc670ce0f08ac1297cf63591da47964b66"
+  },
+  {
+    "id": 106,
+    "split": "test",
+    "strings": [
+      "PRODUCT LABEL",
+      "SAMPLE ID: 0106",
+      "MODEL: Q416-X",
+      "SERIAL: 862700",
+      "RATING: 12 V / 2 A",
+      "CHECK CODE: 4504"
+    ],
+    "seed": 359,
+    "source": "original procedural render; no physical sensor",
+    "image_sha256": "e079f9a51b57e15702b3b7947a1d591f72eb24643874c04210cdc672bae24cdc"
+  },
+  {
+    "id": 107,
+    "split": "test",
+    "strings": [
+      "CAMPUS CAFE",
+      "SAMPLE ID: 0107",
+      "COFFEE     $10.11",
+      "SANDWICH   $25.43",
+      "JUICE      $10.41",
+      "CHECK CODE: 3397"
+    ],
+    "seed": 360,
+    "source": "original procedural render; no physical sensor",
+    "image_sha256": "acd470d63927449dbf4193e4613dc37a39a2e727184e66335a23d57b6af238b2"
+  },
+  {
+    "id": 108,
+    "split": "test",
+    "strings": [
+      "ECE 253 MARKET",
+      "SAMPLE ID: 0108",
+      "FILTER     $6.68",
+      "CAMERA     $23.65",
+      "CABLE      $16.05",
+      "CHECK CODE: 3930"
+    ],
+    "seed": 361,
+    "source": "original procedural render; no physical sensor",
+    "image_sha256": "e7c78935a25ad100e8128922ac3bb58cd605711d4ba869eb29b0e0914a10bcbb"
+  },
+  {
+    "id": 109,
+    "split": "test",
+    "strings": [
+      "PRODUCT LABEL",
+      "SAMPLE ID: 0109",
+      "MODEL: Q875-X",
+      "SERIAL: 915668",
+      "RATING: 12 V / 2 A",
+      "CHECK CODE: 9507"
+    ],
+    "seed": 362,
+    "source": "original procedural render; no physical sensor",
+    "image_sha256": "1793c59c39d0dd914469c2b51f0ffa1bf35639881f6fc4293945f786edfe6bd4"
+  },
+  {
+    "id": 110,
+    "split": "test",
+    "strings": [
+      "CAMPUS CAFE",
+      "SAMPLE ID: 0110",
+      "COFFEE     $28.21",
+      "SANDWICH   $12.66",
+      "JUICE      $4.30",
+      "CHECK CODE: 8086"
+    ],
+    "seed": 363,
+    "source": "original procedural render; no physical sensor",
+    "image_sha256": "8f2b8ca4453a4a35451052eb9b6c9226eafaf2ea54285c9878351a04e6efabbc"
+  },
+  {
+    "id": 111,
+    "split": "test",
+    "strings": [
+      "ECE 253 MARKET",
+      "SAMPLE ID: 0111",
+      "FILTER     $10.85",
+      "CAMERA     $21.73",
+      "CABLE      $15.60",
+      "CHECK CODE: 6086"
+    ],
+    "seed": 364,
+    "source": "original procedural render; no physical sensor",
+    "image_sha256": "251ab3acaf205f5bfa7547eb526bd0ff10818dd20143a45b70baf591f86bb0c1"
+  },
+  {
+    "id": 112,
+    "split": "test",
+    "strings": [
+      "PRODUCT LABEL",
+      "SAMPLE ID: 0112",
+      "MODEL: Q788-X",
+      "SERIAL: 967066",
+      "RATING: 12 V / 2 A",
+      "CHECK CODE: 2988"
+    ],
+    "seed": 365,
+    "source": "original procedural render; no physical sensor",
+    "image_sha256": "ca05668a3e5d768067bdd2260912f088f3dc59644137c21a08b3e5e27b6c2731"
+  },
+  {
+    "id": 113,
+    "split": "test",
+    "strings": [
+      "CAMPUS CAFE",
+      "SAMPLE ID: 0113",
+      "COFFEE     $5.33",
+      "SANDWICH   $2.46",
+      "JUICE      $8.47",
+      "CHECK CODE: 5792"
+    ],
+    "seed": 366,
+    "source": "original procedural render; no physical sensor",
+    "image_sha256": "80ab953db48751054c4ee9437f6425aeca8370a6401df4e505835a6bf921928a"
+  },
+  {
+    "id": 114,
+    "split": "test",
+    "strings": [
+      "ECE 253 MARKET",
+      "SAMPLE ID: 0114",
+      "FILTER     $17.56",
+      "CAMERA     $18.15",
+      "CABLE      $21.04",
+      "CHECK CODE: 2670"
+    ],
+    "seed": 367,
+    "source": "original procedural render; no physical sensor",
+    "image_sha256": "746dd2038bedc33b24d2a3b051e3b96b204891fe8a5870311a6af2177e1f3394"
+  },
+  {
+    "id": 115,
+    "split": "test",
+    "strings": [
+      "PRODUCT LABEL",
+      "SAMPLE ID: 0115",
+      "MODEL: Q397-X",
+      "SERIAL: 523232",
+      "RATING: 12 V / 2 A",
+      "CHECK CODE: 1960"
+    ],
+    "seed": 368,
+    "source": "original procedural render; no physical sensor",
+    "image_sha256": "240a2baae326b4e11ffff505bf2033bac25f0d54a8a4526dd9f0fdb202c8bd31"
+  },
+  {
+    "id": 116,
+    "split": "test",
+    "strings": [
+      "CAMPUS CAFE",
+      "SAMPLE ID: 0116",
+      "COFFEE     $12.01",
+      "SANDWICH   $21.01",
+      "JUICE      $15.42",
+      "CHECK CODE: 7442"
+    ],
+    "seed": 369,
+    "source": "original procedural render; no physical sensor",
+    "image_sha256": "2f512e08593ba0cca39a611109022a15b568472461a04a429fed6a89d2b45054"
+  },
+  {
+    "id": 117,
+    "split": "test",
+    "strings": [
+      "ECE 253 MARKET",
+      "SAMPLE ID: 0117",
+      "FILTER     $1.98",
+      "CAMERA     $23.74",
+      "CABLE      $25.78",
+      "CHECK CODE: 5089"
+    ],
+    "seed": 370,
+    "source": "original procedural render; no physical sensor",
+    "image_sha256": "3746a3eaefe4b51db9f11e4aa6d4a2cbc048bfbbfa6e5d930e1459311c5de399"
+  },
+  {
+    "id": 118,
+    "split": "test",
+    "strings": [
+      "PRODUCT LABEL",
+      "SAMPLE ID: 0118",
+      "MODEL: Q697-X",
+      "SERIAL: 972572",
+      "RATING: 12 V / 2 A",
+      "CHECK CODE: 8948"
+    ],
+    "seed": 371,
+    "source": "original procedural render; no physical sensor",
+    "image_sha256": "27537861141668d92dc7616447c241274fb0f5ff3dee035e02222a6fdf2ea5e2"
+  },
+  {
+    "id": 119,
+    "split": "test",
+    "strings": [
+      "CAMPUS CAFE",
+      "SAMPLE ID: 0119",
+      "COFFEE     $24.55",
+      "SANDWICH   $23.62",
+      "JUICE      $17.81",
+      "CHECK CODE: 1868"
+    ],
+    "seed": 372,
+    "source": "original procedural render; no physical sensor",
+    "image_sha256": "29798bd313eb50749b74fce76efe3b8513af32c1d075e18fde93560c38995814"
+  },
+  {
+    "id": 120,
+    "split": "test",
+    "strings": [
+      "ECE 253 MARKET",
+      "SAMPLE ID: 0120",
+      "FILTER     $3.58",
+      "CAMERA     $28.30",
+      "CABLE      $27.96",
+      "CHECK CODE: 3973"
+    ],
+    "seed": 373,
+    "source": "original procedural render; no physical sensor",
+    "image_sha256": "518f6d9e56b60a1772a83c6363aad4213e33bdb193df6c92097bbfa420a44861"
+  },
+  {
+    "id": 121,
+    "split": "test",
+    "strings": [
+      "PRODUCT LABEL",
+      "SAMPLE ID: 0121",
+      "MODEL: Q461-X",
+      "SERIAL: 922129",
+      "RATING: 12 V / 2 A",
+      "CHECK CODE: 2493"
+    ],
+    "seed": 374,
+    "source": "original procedural render; no physical sensor",
+    "image_sha256": "b9f590808f867a2567317251a2278d22db875b1b274d7fb98149832a8fa6d11d"
+  },
+  {
+    "id": 122,
+    "split": "test",
+    "strings": [
+      "CAMPUS CAFE",
+      "SAMPLE ID: 0122",
+      "COFFEE     $22.63",
+      "SANDWICH   $13.52",
+      "JUICE      $8.36",
+      "CHECK CODE: 4798"
+    ],
+    "seed": 375,
+    "source": "original procedural render; no physical sensor",
+    "image_sha256": "1881e6f51656922d9f870e9d351ddc42d02e049f8f3e2870073a33ae2380c689"
+  },
+  {
+    "id": 123,
+    "split": "test",
+    "strings": [
+      "ECE 253 MARKET",
+      "SAMPLE ID: 0123",
+      "FILTER     $6.58",
+      "CAMERA     $23.95",
+      "CABLE      $3.32",
+      "CHECK CODE: 7211"
+    ],
+    "seed": 376,
+    "source": "original procedural render; no physical sensor",
+    "image_sha256": "ea775b7f75fab93521aab51137411f5cda6a85cdea3a315484ac96ac87578809"
+  },
+  {
+    "id": 124,
+    "split": "test",
+    "strings": [
+      "PRODUCT LABEL",
+      "SAMPLE ID: 0124",
+      "MODEL: Q653-X",
+      "SERIAL: 942249",
+      "RATING: 12 V / 2 A",
+      "CHECK CODE: 1200"
+    ],
+    "seed": 377,
+    "source": "original procedural render; no physical sensor",
+    "image_sha256": "5145ac305a7be63e0efdad0f35b321a728aa486db6b5cb97e2dfe759ea2e3bbe"
+  },
+  {
+    "id": 125,
+    "split": "test",
+    "strings": [
+      "CAMPUS CAFE",
+      "SAMPLE ID: 0125",
+      "COFFEE     $9.12",
+      "SANDWICH   $19.44",
+      "JUICE      $27.89",
+      "CHECK CODE: 4880"
+    ],
+    "seed": 378,
+    "source": "original procedural render; no physical sensor",
+    "image_sha256": "a5e2de50a3fb30d3a4cf75e580271a84741f352af2f1312dcb9fb1a9f20cb7cf"
+  },
+  {
+    "id": 126,
+    "split": "test",
+    "strings": [
+      "ECE 253 MARKET",
+      "SAMPLE ID: 0126",
+      "FILTER     $3.94",
+      "CAMERA     $4.22",
+      "CABLE      $25.99",
+      "CHECK CODE: 5157"
+    ],
+    "seed": 379,
+    "source": "original procedural render; no physical sensor",
+    "image_sha256": "4869b9dd99a24fe2088e61a0eb8a74af94b23db127c04720728b4adbfd09fae9"
+  },
+  {
+    "id": 127,
+    "split": "test",
+    "strings": [
+      "PRODUCT LABEL",
+      "SAMPLE ID: 0127",
+      "MODEL: Q855-X",
+      "SERIAL: 166903",
+      "RATING: 12 V / 2 A",
+      "CHECK CODE: 8031"
+    ],
+    "seed": 380,
+    "source": "original procedural render; no physical sensor",
+    "image_sha256": "7d5c7942990ef73eb64412defa637c5af7ba20af08633def87ea226aa312cee8"
+  },
+  {
+    "id": 128,
+    "split": "test",
+    "strings": [
+      "CAMPUS CAFE",
+      "SAMPLE ID: 0128",
+      "COFFEE     $23.94",
+      "SANDWICH   $9.19",
+      "JUICE      $8.94",
+      "CHECK CODE: 4503"
+    ],
+    "seed": 381,
+    "source": "original procedural render; no physical sensor",
+    "image_sha256": "d99b90ce3a0a04b13dba2b1d794b27decfb0c9c0f30fba9b2630dd7aa76943e1"
+  },
+  {
+    "id": 129,
+    "split": "test",
+    "strings": [
+      "ECE 253 MARKET",
+      "SAMPLE ID: 0129",
+      "FILTER     $23.33",
+      "CAMERA     $20.77",
+      "CABLE      $1.91",
+      "CHECK CODE: 3498"
+    ],
+    "seed": 382,
+    "source": "original procedural render; no physical sensor",
+    "image_sha256": "06bd041db4daf53913c9261eab6ee275d28161af51b52ffed27b266b33cb678b"
+  },
+  {
+    "id": 130,
+    "split": "test",
+    "strings": [
+      "PRODUCT LABEL",
+      "SAMPLE ID: 0130",
+      "MODEL: Q777-X",
+      "SERIAL: 674239",
+      "RATING: 12 V / 2 A",
+      "CHECK CODE: 3311"
+    ],
+    "seed": 383,
+    "source": "original procedural render; no physical sensor",
+    "image_sha256": "44d0c29ee5c266fb8519ad375f290110ec39f46bf69105dcd3f6bd64f9c2b15c"
+  },
+  {
+    "id": 131,
+    "split": "test",
+    "strings": [
+      "CAMPUS CAFE",
+      "SAMPLE ID: 0131",
+      "COFFEE     $14.71",
+      "SANDWICH   $27.21",
+      "JUICE      $10.54",
+      "CHECK CODE: 3308"
+    ],
+    "seed": 384,
+    "source": "original procedural render; no physical sensor",
+    "image_sha256": "8908e4ef266ed76a9044e5a44033b2ff0bd06ebdd23709f11ca06d167a095db9"
+  },
+  {
+    "id": 132,
+    "split": "test",
+    "strings": [
+      "ECE 253 MARKET",
+      "SAMPLE ID: 0132",
+      "FILTER     $29.05",
+      "CAMERA     $19.08",
+      "CABLE      $4.73",
+      "CHECK CODE: 7682"
+    ],
+    "seed": 385,
+    "source": "original procedural render; no physical sensor",
+    "image_sha256": "cce43fea2446238253a7f8c0efce8cecac3f4574db98399fb0b7090f75d50a7f"
+  },
+  {
+    "id": 133,
+    "split": "test",
+    "strings": [
+      "PRODUCT LABEL",
+      "SAMPLE ID: 0133",
+      "MODEL: Q580-X",
+      "SERIAL: 857415",
+      "RATING: 12 V / 2 A",
+      "CHECK CODE: 5658"
+    ],
+    "seed": 386,
+    "source": "original procedural render; no physical sensor",
+    "image_sha256": "80d6d36caa2cdebfaa8dfdcd5fe1a82020f6f1d12e46dbbfa662d9be63608671"
+  },
+  {
+    "id": 134,
+    "split": "test",
+    "strings": [
+      "CAMPUS CAFE",
+      "SAMPLE ID: 0134",
+      "COFFEE     $13.88",
+      "SANDWICH   $16.73",
+      "JUICE      $28.05",
+      "CHECK CODE: 6406"
+    ],
+    "seed": 387,
+    "source": "original procedural render; no physical sensor",
+    "image_sha256": "3f7d354f10f722b9454b40a6826f8375b573d5af11386f908ded3325e4e97526"
+  },
+  {
+    "id": 135,
+    "split": "test",
+    "strings": [
+      "ECE 253 MARKET",
+      "SAMPLE ID: 0135",
+      "FILTER     $2.16",
+      "CAMERA     $15.41",
+      "CABLE      $12.23",
+      "CHECK CODE: 9192"
+    ],
+    "seed": 388,
+    "source": "original procedural render; no physical sensor",
+    "image_sha256": "af83ac58770b94d8213902ef00af70d4a7e3223041fe24cc7e846b6daa227137"
+  },
+  {
+    "id": 136,
+    "split": "test",
+    "strings": [
+      "PRODUCT LABEL",
+      "SAMPLE ID: 0136",
+      "MODEL: Q399-X",
+      "SERIAL: 116193",
+      "RATING: 12 V / 2 A",
+      "CHECK CODE: 9350"
+    ],
+    "seed": 389,
+    "source": "original procedural render; no physical sensor",
+    "image_sha256": "2eb7d6681d69a55102fb0a12ef67dd5f0f24b5c4e30819436c8a7c263eaa59e7"
+  },
+  {
+    "id": 137,
+    "split": "test",
+    "strings": [
+      "CAMPUS CAFE",
+      "SAMPLE ID: 0137",
+      "COFFEE     $11.47",
+      "SANDWICH   $8.96",
+      "JUICE      $17.94",
+      "CHECK CODE: 5337"
+    ],
+    "seed": 390,
+    "source": "original procedural render; no physical sensor",
+    "image_sha256": "c126d2df9d236d093bca61e23ff78e6ae56e22823e0d2b3d64f648bd9290f02f"
+  },
+  {
+    "id": 138,
+    "split": "test",
+    "strings": [
+      "ECE 253 MARKET",
+      "SAMPLE ID: 0138",
+      "FILTER     $22.71",
+      "CAMERA     $17.56",
+      "CABLE      $23.67",
+      "CHECK CODE: 4932"
+    ],
+    "seed": 391,
+    "source": "original procedural render; no physical sensor",
+    "image_sha256": "fc7fb9951f54308a33f6e21f89538b292ec31fc366f3073db3bd2ced02901c40"
+  },
+  {
+    "id": 139,
+    "split": "test",
+    "strings": [
+      "PRODUCT LABEL",
+      "SAMPLE ID: 0139",
+      "MODEL: Q584-X",
+      "SERIAL: 645668",
+      "RATING: 12 V / 2 A",
+      "CHECK CODE: 1148"
+    ],
+    "seed": 392,
+    "source": "original procedural render; no physical sensor",
+    "image_sha256": "d6da0c521cd21b84059bc58c121914f4078d9d44fd0592c3b452c4b893966641"
+  },
+  {
+    "id": 140,
+    "split": "test",
+    "strings": [
+      "CAMPUS CAFE",
+      "SAMPLE ID: 0140",
+      "COFFEE     $9.11",
+      "SANDWICH   $19.65",
+      "JUICE      $17.40",
+      "CHECK CODE: 9906"
+    ],
+    "seed": 393,
+    "source": "original procedural render; no physical sensor",
+    "image_sha256": "abb17389ae460d702b1f65831c3bc7cb32025c65755829b28421823aa0bb19de"
+  },
+  {
+    "id": 141,
+    "split": "test",
+    "strings": [
+      "ECE 253 MARKET",
+      "SAMPLE ID: 0141",
+      "FILTER     $6.97",
+      "CAMERA     $19.02",
+      "CABLE      $9.84",
+      "CHECK CODE: 2957"
+    ],
+    "seed": 394,
+    "source": "original procedural render; no physical sensor",
+    "image_sha256": "393c66e6542dab99c957dbb3f5cc18a7fb9127d78a46ab9f328d127aab59ebba"
+  },
+  {
+    "id": 142,
+    "split": "test",
+    "strings": [
+      "PRODUCT LABEL",
+      "SAMPLE ID: 0142",
+      "MODEL: Q390-X",
+      "SERIAL: 203398",
+      "RATING: 12 V / 2 A",
+      "CHECK CODE: 7853"
+    ],
+    "seed": 395,
+    "source": "original procedural render; no physical sensor",
+    "image_sha256": "c735778e21e7986a816f7d3b3bcb8f6688660649352af08764e68c02d5ac764d"
+  },
+  {
+    "id": 143,
+    "split": "test",
+    "strings": [
+      "CAMPUS CAFE",
+      "SAMPLE ID: 0143",
+      "COFFEE     $3.87",
+      "SANDWICH   $3.07",
+      "JUICE      $16.75",
+      "CHECK CODE: 6581"
+    ],
+    "seed": 396,
+    "source": "original procedural render; no physical sensor",
+    "image_sha256": "7f2af608df6452e906fcf0564e3923753bcba9f0e08136364d0cf4d75b61c100"
+  },
+  {
+    "id": 144,
+    "split": "test",
+    "strings": [
+      "ECE 253 MARKET",
+      "SAMPLE ID: 0144",
+      "FILTER     $10.47",
+      "CAMERA     $21.18",
+      "CABLE      $25.80",
+      "CHECK CODE: 2819"
+    ],
+    "seed": 397,
+    "source": "original procedural render; no physical sensor",
+    "image_sha256": "95f06a09a91a09182f20efdff31c94fa344dd2d0f23b8f0a7ef68a569b7c5c58"
+  },
+  {
+    "id": 145,
+    "split": "test",
+    "strings": [
+      "PRODUCT LABEL",
+      "SAMPLE ID: 0145",
+      "MODEL: Q316-X",
+      "SERIAL: 762571",
+      "RATING: 12 V / 2 A",
+      "CHECK CODE: 4620"
+    ],
+    "seed": 398,
+    "source": "original procedural render; no physical sensor",
+    "image_sha256": "50596499bd70b14cb249d6ff0a205911dc97f1dd00b49b5883cc89442aa89753"
+  },
+  {
+    "id": 146,
+    "split": "test",
+    "strings": [
+      "CAMPUS CAFE",
+      "SAMPLE ID: 0146",
+      "COFFEE     $21.48",
+      "SANDWICH   $21.11",
+      "JUICE      $9.57",
+      "CHECK CODE: 9693"
+    ],
+    "seed": 399,
+    "source": "original procedural render; no physical sensor",
+    "image_sha256": "670f108c1c844177a44fc006c129e90e10cd66b5f697ad7b6d45b597ab9f1f12"
+  },
+  {
+    "id": 147,
+    "split": "test",
+    "strings": [
+      "ECE 253 MARKET",
+      "SAMPLE ID: 0147",
+      "FILTER     $4.30",
+      "CAMERA     $22.02",
+      "CABLE      $26.81",
+      "CHECK CODE: 4320"
+    ],
+    "seed": 400,
+    "source": "original procedural render; no physical sensor",
+    "image_sha256": "22e281736bb6ab99c71587f2fbaa3dcc1f9d858ce8106c1fc9fcf9bedaee9fc1"
+  },
+  {
+    "id": 148,
+    "split": "test",
+    "strings": [
+      "PRODUCT LABEL",
+      "SAMPLE ID: 0148",
+      "MODEL: Q394-X",
+      "SERIAL: 987727",
+      "RATING: 12 V / 2 A",
+      "CHECK CODE: 9921"
+    ],
+    "seed": 401,
+    "source": "original procedural render; no physical sensor",
+    "image_sha256": "e253af2f203d4cc1716ad006792e0c9ec079690cdfb6d125188d1c54488b532d"
+  },
+  {
+    "id": 149,
+    "split": "test",
+    "strings": [
+      "CAMPUS CAFE",
+      "SAMPLE ID: 0149",
+      "COFFEE     $10.37",
+      "SANDWICH   $7.83",
+      "JUICE      $17.34",
+      "CHECK CODE: 3776"
+    ],
+    "seed": 402,
+    "source": "original procedural render; no physical sensor",
+    "image_sha256": "eb391b088ba86ebb08290cbc450e92e80720a074b7ef35cd79900aa2fb531d39"
+  },
+  {
+    "id": 150,
+    "split": "test",
+    "strings": [
+      "ECE 253 MARKET",
+      "SAMPLE ID: 0150",
+      "FILTER     $28.91",
+      "CAMERA     $13.12",
+      "CABLE      $18.60",
+      "CHECK CODE: 5998"
+    ],
+    "seed": 403,
+    "source": "original procedural render; no physical sensor",
+    "image_sha256": "79ef8e31a4e7b94c67bd7d3553e8f6cff083485244b8e9029c1e4784e3a54c71"
+  },
+  {
+    "id": 151,
+    "split": "test",
+    "strings": [
+      "PRODUCT LABEL",
+      "SAMPLE ID: 0151",
+      "MODEL: Q645-X",
+      "SERIAL: 904173",
+      "RATING: 12 V / 2 A",
+      "CHECK CODE: 9163"
+    ],
+    "seed": 404,
+    "source": "original procedural render; no physical sensor",
+    "image_sha256": "09786ce9491597515b059d86f164173cc54566ca3a3dccc92a46f66930cb35ea"
+  },
+  {
+    "id": 152,
+    "split": "test",
+    "strings": [
+      "CAMPUS CAFE",
+      "SAMPLE ID: 0152",
+      "COFFEE     $20.70",
+      "SANDWICH   $21.78",
+      "JUICE      $2.78",
+      "CHECK CODE: 2683"
+    ],
+    "seed": 405,
+    "source": "original procedural render; no physical sensor",
+    "image_sha256": "0cefa8cc3ae9d42c8a626a7b2cdb1782fc34fa14706cd7621ff42c162cfccbf9"
+  },
+  {
+    "id": 153,
+    "split": "test",
+    "strings": [
+      "ECE 253 MARKET",
+      "SAMPLE ID: 0153",
+      "FILTER     $7.75",
+      "CAMERA     $12.17",
+      "CABLE      $4.53",
+      "CHECK CODE: 3591"
+    ],
+    "seed": 406,
+    "source": "original procedural render; no physical sensor",
+    "image_sha256": "9224c95186b639aaf1b028af608c382573157f31cdfd2f6fe2b899c468a9223b"
+  },
+  {
+    "id": 154,
+    "split": "test",
+    "strings": [
+      "PRODUCT LABEL",
+      "SAMPLE ID: 0154",
+      "MODEL: Q811-X",
+      "SERIAL: 474929",
+      "RATING: 12 V / 2 A",
+      "CHECK CODE: 9236"
+    ],
+    "seed": 407,
+    "source": "original procedural render; no physical sensor",
+    "image_sha256": "54d8a7cc09fbda1c2c4ca906f01602236b296196a0519f95e1f7af4f010484cf"
+  },
+  {
+    "id": 155,
+    "split": "test",
+    "strings": [
+      "CAMPUS CAFE",
+      "SAMPLE ID: 0155",
+      "COFFEE     $25.24",
+      "SANDWICH   $12.74",
+      "JUICE      $10.30",
+      "CHECK CODE: 9374"
+    ],
+    "seed": 408,
+    "source": "original procedural render; no physical sensor",
+    "image_sha256": "5fcb2e658f8b79e2ec9c44dd17e50d6252818a5f8c05389f29bae88043f1d74a"
+  },
+  {
+    "id": 156,
+    "split": "test",
+    "strings": [
+      "ECE 253 MARKET",
+      "SAMPLE ID: 0156",
+      "FILTER     $16.63",
+      "CAMERA     $19.25",
+      "CABLE      $27.25",
+      "CHECK CODE: 8536"
+    ],
+    "seed": 409,
+    "source": "original procedural render; no physical sensor",
+    "image_sha256": "340f1296fde82248ffdd1f06a6f266186b3a886163fb569fc08eb273224afb1c"
+  },
+  {
+    "id": 157,
+    "split": "test",
+    "strings": [
+      "PRODUCT LABEL",
+      "SAMPLE ID: 0157",
+      "MODEL: Q145-X",
+      "SERIAL: 448120",
+      "RATING: 12 V / 2 A",
+      "CHECK CODE: 1760"
+    ],
+    "seed": 410,
+    "source": "original procedural render; no physical sensor",
+    "image_sha256": "bf47dfc513672939bcdc8ea1906f0c8a7ac61c63b32ed8e6cc48f2e22f3c56ca"
+  },
+  {
+    "id": 158,
+    "split": "test",
+    "strings": [
+      "CAMPUS CAFE",
+      "SAMPLE ID: 0158",
+      "COFFEE     $15.51",
+      "SANDWICH   $8.01",
+      "JUICE      $2.27",
+      "CHECK CODE: 6303"
+    ],
+    "seed": 411,
+    "source": "original procedural render; no physical sensor",
+    "image_sha256": "75cef83c226408b7a8ba697dbee27663c4cc5108ef61657ad731ef2b30685993"
+  },
+  {
+    "id": 159,
+    "split": "test",
+    "strings": [
+      "ECE 253 MARKET",
+      "SAMPLE ID: 0159",
+      "FILTER     $29.49",
+      "CAMERA     $22.48",
+      "CABLE      $5.20",
+      "CHECK CODE: 8531"
+    ],
+    "seed": 412,
+    "source": "original procedural render; no physical sensor",
+    "image_sha256": "7f192376bbfc01eb182670e5231c41c72de210d555de32744d72139761f679d7"
+  },
+  {
+    "id": 160,
+    "split": "test",
+    "strings": [
+      "PRODUCT LABEL",
+      "SAMPLE ID: 0160",
+      "MODEL: Q960-X",
+      "SERIAL: 687218",
+      "RATING: 12 V / 2 A",
+      "CHECK CODE: 2640"
+    ],
+    "seed": 413,
+    "source": "original procedural render; no physical sensor",
+    "image_sha256": "6a3b2a6e1596baf1a81bb54a7b2e39d5fb43dea69b60b158e152e4e7c90bb1dc"
+  },
+  {
+    "id": 161,
+    "split": "test",
+    "strings": [
+      "CAMPUS CAFE",
+      "SAMPLE ID: 0161",
+      "COFFEE     $21.84",
+      "SANDWICH   $4.38",
+      "JUICE      $28.39",
+      "CHECK CODE: 5319"
+    ],
+    "seed": 414,
+    "source": "original procedural render; no physical sensor",
+    "image_sha256": "e56e52a00fa135a1577b93ffdd7b65457b22b1c26872dd91804f062dc69dc9e9"
+  },
+  {
+    "id": 162,
+    "split": "test",
+    "strings": [
+      "ECE 253 MARKET",
+      "SAMPLE ID: 0162",
+      "FILTER     $10.39",
+      "CAMERA     $21.90",
+      "CABLE      $24.20",
+      "CHECK CODE: 3760"
+    ],
+    "seed": 415,
+    "source": "original procedural render; no physical sensor",
+    "image_sha256": "c31983633131f2bab409cfb07719067961b816075020aa4550ad83ad99296c6c"
+  },
+  {
+    "id": 163,
+    "split": "test",
+    "strings": [
+      "PRODUCT LABEL",
+      "SAMPLE ID: 0163",
+      "MODEL: Q116-X",
+      "SERIAL: 315321",
+      "RATING: 12 V / 2 A",
+      "CHECK CODE: 7725"
+    ],
+    "seed": 416,
+    "source": "original procedural render; no physical sensor",
+    "image_sha256": "2ef74ef336db473c62689239bcb5bf823ea7cd555b4262a3ffa3bcd1a85c85af"
+  },
+  {
+    "id": 164,
+    "split": "test",
+    "strings": [
+      "CAMPUS CAFE",
+      "SAMPLE ID: 0164",
+      "COFFEE     $25.72",
+      "SANDWICH   $22.46",
+      "JUICE      $6.19",
+      "CHECK CODE: 3771"
+    ],
+    "seed": 417,
+    "source": "original procedural render; no physical sensor",
+    "image_sha256": "344d0ed902d46b57eb103f26292b4554f8b947e839a3522ea9aa5f81b09335c2"
+  },
+  {
+    "id": 165,
+    "split": "test",
+    "strings": [
+      "ECE 253 MARKET",
+      "SAMPLE ID: 0165",
+      "FILTER     $12.66",
+      "CAMERA     $12.98",
+      "CABLE      $26.96",
+      "CHECK CODE: 6350"
+    ],
+    "seed": 418,
+    "source": "original procedural render; no physical sensor",
+    "image_sha256": "4143f80f1889273fc0122476ccf06f996d22899cc663762f38a04557726cf6e1"
+  },
+  {
+    "id": 166,
+    "split": "test",
+    "strings": [
+      "PRODUCT LABEL",
+      "SAMPLE ID: 0166",
+      "MODEL: Q751-X",
+      "SERIAL: 727236",
+      "RATING: 12 V / 2 A",
+      "CHECK CODE: 2603"
+    ],
+    "seed": 419,
+    "source": "original procedural render; no physical sensor",
+    "image_sha256": "404afb2814395c302ed6a7668cbf0cb9a1930dde3de83abbc2d93fdbbcf870af"
+  },
+  {
+    "id": 167,
+    "split": "test",
+    "strings": [
+      "CAMPUS CAFE",
+      "SAMPLE ID: 0167",
+      "COFFEE     $11.38",
+      "SANDWICH   $6.70",
+      "JUICE      $5.87",
+      "CHECK CODE: 1171"
+    ],
+    "seed": 420,
+    "source": "original procedural render; no physical sensor",
+    "image_sha256": "c1d39b247fd4d6be6a2c2caba2337f2163ae279eb171e3a1a23aff275859eae2"
+  },
+  {
+    "id": 168,
+    "split": "test",
+    "strings": [
+      "ECE 253 MARKET",
+      "SAMPLE ID: 0168",
+      "FILTER     $16.51",
+      "CAMERA     $29.62",
+      "CABLE      $26.87",
+      "CHECK CODE: 7265"
+    ],
+    "seed": 421,
+    "source": "original procedural render; no physical sensor",
+    "image_sha256": "8dc898edb854bb363d8caf3f56151dd8ea267dc1595d52722c1f02f069dd5c64"
+  },
+  {
+    "id": 169,
+    "split": "test",
+    "strings": [
+      "PRODUCT LABEL",
+      "SAMPLE ID: 0169",
+      "MODEL: Q651-X",
+      "SERIAL: 684158",
+      "RATING: 12 V / 2 A",
+      "CHECK CODE: 7754"
+    ],
+    "seed": 422,
+    "source": "original procedural render; no physical sensor",
+    "image_sha256": "775c9ba369bcd06d08c7954478b1fd4e543f266bb1a0d14cbc4ba06fe41a35d6"
+  },
+  {
+    "id": 170,
+    "split": "test",
+    "strings": [
+      "CAMPUS CAFE",
+      "SAMPLE ID: 0170",
+      "COFFEE     $12.36",
+      "SANDWICH   $2.80",
+      "JUICE      $9.23",
+      "CHECK CODE: 9163"
+    ],
+    "seed": 423,
+    "source": "original procedural render; no physical sensor",
+    "image_sha256": "8e7637a8c1f5c912633d1a6b55fd7f77574919ed313de4035dd93b214b1ffc6a"
+  },
+  {
+    "id": 171,
+    "split": "test",
+    "strings": [
+      "ECE 253 MARKET",
+      "SAMPLE ID: 0171",
+      "FILTER     $6.89",
+      "CAMERA     $6.34",
+      "CABLE      $2.40",
+      "CHECK CODE: 7884"
+    ],
+    "seed": 424,
+    "source": "original procedural render; no physical sensor",
+    "image_sha256": "0d765396823a9a7e47bb4a0a4acba0cf7fa4dc9e2d2dc2336dd1b09ccc352ff1"
+  },
+  {
+    "id": 172,
+    "split": "test",
+    "strings": [
+      "PRODUCT LABEL",
+      "SAMPLE ID: 0172",
+      "MODEL: Q157-X",
+      "SERIAL: 997914",
+      "RATING: 12 V / 2 A",
+      "CHECK CODE: 8499"
+    ],
+    "seed": 425,
+    "source": "original procedural render; no physical sensor",
+    "image_sha256": "b664c5ac262c747bf2ca8fca83bb8fa14b968b8c09b573018a628d7a35ca3a4c"
+  },
+  {
+    "id": 173,
+    "split": "test",
+    "strings": [
+      "CAMPUS CAFE",
+      "SAMPLE ID: 0173",
+      "COFFEE     $14.74",
+      "SANDWICH   $26.04",
+      "JUICE      $20.60",
+      "CHECK CODE: 7576"
+    ],
+    "seed": 426,
+    "source": "original procedural render; no physical sensor",
+    "image_sha256": "7911cee90bbb65d9ce21bb1437a008e2ca7dde01c07fdd0c36928eea69549f9c"
+  },
+  {
+    "id": 174,
+    "split": "test",
+    "strings": [
+      "ECE 253 MARKET",
+      "SAMPLE ID: 0174",
+      "FILTER     $16.65",
+      "CAMERA     $9.87",
+      "CABLE      $18.38",
+      "CHECK CODE: 4036"
+    ],
+    "seed": 427,
+    "source": "original procedural render; no physical sensor",
+    "image_sha256": "624c46d2431cfaaf3b0535c27a1afb98688c3bb157d22bfeed9cbe8b456f822f"
+  },
+  {
+    "id": 175,
+    "split": "test",
+    "strings": [
+      "PRODUCT LABEL",
+      "SAMPLE ID: 0175",
+      "MODEL: Q256-X",
+      "SERIAL: 511230",
+      "RATING: 12 V / 2 A",
+      "CHECK CODE: 3690"
+    ],
+    "seed": 428,
+    "source": "original procedural render; no physical sensor",
+    "image_sha256": "e1149ba95fd9800d29c3a2c86261df1e7bda042055d1c85fe442a770983f32d8"
+  },
+  {
+    "id": 176,
+    "split": "test",
+    "strings": [
+      "CAMPUS CAFE",
+      "SAMPLE ID: 0176",
+      "COFFEE     $8.27",
+      "SANDWICH   $6.44",
+      "JUICE      $26.56",
+      "CHECK CODE: 8460"
+    ],
+    "seed": 429,
+    "source": "original procedural render; no physical sensor",
+    "image_sha256": "3baf756721e3e46c0ebc6ccaccc35adae8b077e286f65f93320c07ec10ba047b"
+  },
+  {
+    "id": 177,
+    "split": "test",
+    "strings": [
+      "ECE 253 MARKET",
+      "SAMPLE ID: 0177",
+      "FILTER     $28.81",
+      "CAMERA     $15.57",
+      "CABLE      $3.42",
+      "CHECK CODE: 9920"
+    ],
+    "seed": 430,
+    "source": "original procedural render; no physical sensor",
+    "image_sha256": "1a425a9bfd1ff11df0608536a76cbd862d197daf7dda414c1f7f3a735b5b86e4"
+  },
+  {
+    "id": 178,
+    "split": "test",
+    "strings": [
+      "PRODUCT LABEL",
+      "SAMPLE ID: 0178",
+      "MODEL: Q896-X",
+      "SERIAL: 419342",
+      "RATING: 12 V / 2 A",
+      "CHECK CODE: 3962"
+    ],
+    "seed": 431,
+    "source": "original procedural render; no physical sensor",
+    "image_sha256": "8328c4949babaa835f4c630a9bf46353e9ec86f8a080ad64aa0d0a9bfb2af8cd"
+  },
+  {
+    "id": 179,
+    "split": "test",
+    "strings": [
+      "CAMPUS CAFE",
+      "SAMPLE ID: 0179",
+      "COFFEE     $17.27",
+      "SANDWICH   $22.68",
+      "JUICE      $8.87",
+      "CHECK CODE: 9181"
+    ],
+    "seed": 432,
+    "source": "original procedural render; no physical sensor",
+    "image_sha256": "4c55299a4dea55da8e79fd0aa819f54116518bc82f2b8bf49dd56aec8a4c18e0"
+  },
+  {
+    "id": 180,
+    "split": "test",
+    "strings": [
+      "ECE 253 MARKET",
+      "SAMPLE ID: 0180",
+      "FILTER     $3.28",
+      "CAMERA     $6.55",
+      "CABLE      $17.85",
+      "CHECK CODE: 9160"
+    ],
+    "seed": 433,
+    "source": "original procedural render; no physical sensor",
+    "image_sha256": "cf20999e9c60fd998162910d97e44b34be68a81e8c39f8df812228bb13c69460"
+  },
+  {
+    "id": 181,
+    "split": "test",
+    "strings": [
+      "PRODUCT LABEL",
+      "SAMPLE ID: 0181",
+      "MODEL: Q478-X",
+      "SERIAL: 317491",
+      "RATING: 12 V / 2 A",
+      "CHECK CODE: 7940"
+    ],
+    "seed": 434,
+    "source": "original procedural render; no physical sensor",
+    "image_sha256": "fa913af3a22c04bf6d7f3ab40b7f6b3a220af237bf6af3c2a7d21372f0a517a6"
+  },
+  {
+    "id": 182,
+    "split": "test",
+    "strings": [
+      "CAMPUS CAFE",
+      "SAMPLE ID: 0182",
+      "COFFEE     $10.50",
+      "SANDWICH   $18.34",
+      "JUICE      $10.39",
+      "CHECK CODE: 2330"
+    ],
+    "seed": 435,
+    "source": "original procedural render; no physical sensor",
+    "image_sha256": "54e4d8f365df25c805155e04ca067dd7b8f179f554a484876f906fc185098e8e"
+  },
+  {
+    "id": 183,
+    "split": "test",
+    "strings": [
+      "ECE 253 MARKET",
+      "SAMPLE ID: 0183",
+      "FILTER     $14.75",
+      "CAMERA     $17.27",
+      "CABLE      $29.80",
+      "CHECK CODE: 4858"
+    ],
+    "seed": 436,
+    "source": "original procedural render; no physical sensor",
+    "image_sha256": "6c4736bda9d6f43a9172a29201706fda465aef520c7b4bbdb3ea561be47d5fc1"
+  },
+  {
+    "id": 184,
+    "split": "test",
+    "strings": [
+      "PRODUCT LABEL",
+      "SAMPLE ID: 0184",
+      "MODEL: Q623-X",
+      "SERIAL: 818726",
+      "RATING: 12 V / 2 A",
+      "CHECK CODE: 2821"
+    ],
+    "seed": 437,
+    "source": "original procedural render; no physical sensor",
+    "image_sha256": "60b82fffc4c42af0ac5c91c642b8565747fa92fe55cb3e9af6e048a6f8a5328e"
+  },
+  {
+    "id": 185,
+    "split": "test",
+    "strings": [
+      "CAMPUS CAFE",
+      "SAMPLE ID: 0185",
+      "COFFEE     $6.01",
+      "SANDWICH   $26.14",
+      "JUICE      $6.92",
+      "CHECK CODE: 9827"
+    ],
+    "seed": 438,
+    "source": "original procedural render; no physical sensor",
+    "image_sha256": "b938cfc3a27039a9e635dd789d61794c824c792dbf359f792b0db6a0d7dc20ce"
+  },
+  {
+    "id": 186,
+    "split": "test",
+    "strings": [
+      "ECE 253 MARKET",
+      "SAMPLE ID: 0186",
+      "FILTER     $25.26",
+      "CAMERA     $11.23",
+      "CABLE      $20.08",
+      "CHECK CODE: 9588"
+    ],
+    "seed": 439,
+    "source": "original procedural render; no physical sensor",
+    "image_sha256": "27371b08af877b83d2a41dafad64b1c37a3cc010191b1d75cf8397cb15dec3fc"
+  },
+  {
+    "id": 187,
+    "split": "test",
+    "strings": [
+      "PRODUCT LABEL",
+      "SAMPLE ID: 0187",
+      "MODEL: Q533-X",
+      "SERIAL: 145356",
+      "RATING: 12 V / 2 A",
+      "CHECK CODE: 4408"
+    ],
+    "seed": 440,
+    "source": "original procedural render; no physical sensor",
+    "image_sha256": "98e3860b697fc102db5f55c16de515bb679660af774930a41acf29e834b12945"
+  },
+  {
+    "id": 188,
+    "split": "test",
+    "strings": [
+      "CAMPUS CAFE",
+      "SAMPLE ID: 0188",
+      "COFFEE     $19.35",
+      "SANDWICH   $24.61",
+      "JUICE      $21.29",
+      "CHECK CODE: 3861"
+    ],
+    "seed": 441,
+    "source": "original procedural render; no physical sensor",
+    "image_sha256": "1199eefd308c5cd8a2e8dda0aea502cd21a15ce7a4fca347c2fbd26fcdd68d86"
+  },
+  {
+    "id": 189,
+    "split": "test",
+    "strings": [
+      "ECE 253 MARKET",
+      "SAMPLE ID: 0189",
+      "FILTER     $4.63",
+      "CAMERA     $8.97",
+      "CABLE      $22.07",
+      "CHECK CODE: 9931"
+    ],
+    "seed": 442,
+    "source": "original procedural render; no physical sensor",
+    "image_sha256": "f7411d546a3a88bfa8763ae538b67a081f77bbea7a51967a64191846c6cb1080"
+  }
+]

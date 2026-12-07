@@ -1,0 +1,50 @@
+[
+  {
+    "title": "Project introduction",
+    "speaker": "Zanyi Wang",
+    "seconds": 30,
+    "text": "Hi everyone. I'm Zanyi, and this is Max. We worked on low-light enhancement and motion deblurring for images containing text. We used receipts, labels, and menus because we could check whether the letters and numbers were read correctly after processing. I'll explain the setup and low-light results. Max will go through motion blur and the images with both problems."
+  },
+  {
+    "title": "Methods and evaluation",
+    "speaker": "Zanyi Wang",
+    "seconds": 55,
+    "text": "We measured PSNR and SSIM against the clean image, and character error rate against the correct text. Character error counts missing, extra, and incorrect characters. A lower value means fewer reading errors. This diagram shows how we choose a result. We run several methods on the same input, then let Tesseract read each output. We also include the original input, in case processing makes it worse. The first selection rule uses mean OCR confidence, weighted by character count. The second uses the total instead of the mean. We call that coverage selection because it gives a higher score when more text is found. Neither rule sees the correct answer when choosing an image."
+  },
+  {
+    "title": "Dataset",
+    "speaker": "Zanyi Wang",
+    "seconds": 60,
+    "text": "We generated one hundred and sixty original images. They contain different receipt items, labels, prices, and menu text. Thirty-two images were used to choose the parameters. The other one hundred and twenty-eight were used for testing. For each original, we made three levels of low light, three levels of blur, and three levels with both. This gives three hundred and eighty-four test images for each setting. All versions of one original stay in the same split. We also used three LOL images and two GoPro pairs as small checks on public data. We did not finish the camera collection, so our own dataset is computer-generated. The result figures show the first test image at medium severity."
+  },
+  {
+    "title": "Low-light results",
+    "speaker": "Zanyi Wang",
+    "seconds": 70,
+    "text": "Here we compared MSRCR, gamma correction, and gamma with a small Gaussian denoising step. The gamma exponent was 0.7. The last column is character error rate. The input has 11.2 percent error, and the blue row, mean-confidence selection, gives 7.5 percent. There is also a difference between the two gamma methods. Denoising raises PSNR, but its character error is 10.8 percent, compared with 9.5 percent without denoising. So smoothing the noise did not improve reading in this test. Coverage selection was much worse, at 59.3 percent. It could prefer an image where OCR found extra, incorrect characters. The images below are the same crop after each method. Even on the clean images, OCR makes about 6.8 percent error. Max will cover motion blur next."
+  },
+  {
+    "title": "Motion-blur results",
+    "speaker": "Max Huang",
+    "seconds": 70,
+    "text": "For motion blur, we used Wiener filtering and Richardson-Lucy. Both use a kernel that describes how the image was blurred. Wiener applies a regularized inverse filter. Richardson-Lucy updates the image repeatedly; we used 32 iterations, chosen on validation data. The table uses the true kernel from our simulator. The input character error is 62.0 percent, and mean-confidence selection reduces it to 15.8 percent. Wiener gives fewer reading errors than Richardson-Lucy on average, although Richardson-Lucy has higher SSIM. Below is a GoPro example where we had to estimate the kernel. You can see extra edges around the flowers after processing. Our kernel search uses sharpness, so it can favor this ringing. On both GoPro pairs, the restored images had worse average PSNR and SSIM than the inputs."
+  },
+  {
+    "title": "Combined-artifact results",
+    "speaker": "Max Huang",
+    "seconds": 90,
+    "text": "For this test, we blurred the image first, then made it darker and added noise. We compared enhancement before deblurring with enhancement after deblurring. E here means denoising followed by gamma correction. The order changes the result because gamma also changes the noise that the deblurring method receives. For example, enhancement followed by Richardson-Lucy gives 47.0 percent character error. Reversing that order gives 51.0 percent. Enhancement followed by Richardson-Lucy was the best fixed pipeline in this test. Choosing separately for each image using mean confidence gives 45.9 percent, which is only a little better. The unprocessed input gives 67.6 percent. In the images below, some strokes become clearer, but others are still missing or distorted. This remains a difficult case even after processing. The coverage rule gives 59.6 percent, so it is again worse than mean confidence."
+  },
+  {
+    "title": "Selection errors",
+    "speaker": "Max Huang",
+    "seconds": 65,
+    "text": "These plots separate the results by severity. In the low-light plot, the coverage rule gets much worse as the images become darker. Both selection rules see the same processed images. The difference is whether we divide the total confidence by the number of characters. Without that division, a long output can receive a high score even when it contains many wrong characters. We checked the output lengths after the test. In the combined case, 8.3 percent of coverage-selected outputs were over one and a half times the correct length. That supports the explanation, though it does not account for every error. We have only tested three generated layout families and one OCR engine. We still need camera images and more varied text to check these results."
+  },
+  {
+    "title": "Conclusion and responsibilities",
+    "speaker": "Max Huang",
+    "seconds": 40,
+    "text": "These are the before-and-after character error rates for the three tests. Mean-confidence selection gave the lowest average in each case. The coverage rule did not work as we hoped. For the combined case, enhancement followed by Richardson-Lucy was the best fixed order. We would next collect camera images and improve kernel estimation. The editing model from our proposal was not implemented. Zanyi covers low light, I cover motion blur, and we share the combined tests and report. Thank you."
+  }
+]

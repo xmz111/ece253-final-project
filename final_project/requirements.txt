@@ -1,0 +1,11 @@
+numpy
+scipy
+Pillow
+scikit-image
+python-pptx
+python-docx
+PyMuPDF
+fonttools
+lxml
+matplotlib
+reportlab

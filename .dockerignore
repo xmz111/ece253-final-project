@@ -1,0 +1,9 @@
+.git
+.venv
+**/__pycache__
+final_project/tools/runtime
+final_project/results/images
+final_project/results/ocr_cache
+final_project/results/test_cache
+final_project/results/tuning_cache
+artifacts

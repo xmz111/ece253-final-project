@@ -1,0 +1,13 @@
+{
+  "id": 36,
+  "split": "validation",
+  "severity": "severe",
+  "angle": 26.504702446691585,
+  "gamma": 2.9,
+  "beta": 0.25,
+  "read_noise": 0.015,
+  "length": 31,
+  "low_seed": 10615,
+  "blur_seed": 15615,
+  "combined_seed": 20615
+}

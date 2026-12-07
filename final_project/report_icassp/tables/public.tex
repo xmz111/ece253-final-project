@@ -1,0 +1,16 @@
+\begin{tabular}{@{}llrr@{}}
+\toprule
+Setting & Method & PSNR & SSIM \\
+\midrule
+Blur & Input & 25.34 & 0.818 \\
+Blur & Wiener & 12.88 & 0.173 \\
+Blur & Richardson--Lucy & 17.66 & 0.435 \\
+Blur + low light & Input & 8.43 & 0.237 \\
+Blur + low light & Enhancement only & 18.44 & 0.652 \\
+Blur + low light & $E \rightarrow W$ & 12.42 & 0.112 \\
+Blur + low light & $W \rightarrow E$ & 13.86 & 0.144 \\
+Blur + low light & $E \rightarrow RL$ & 15.58 & 0.313 \\
+Blur + low light & $RL \rightarrow E$ & 14.20 & 0.315 \\
+Blur + low light & MSRCR $\rightarrow W$ & 8.41 & 0.045 \\
+\bottomrule
+\end{tabular}

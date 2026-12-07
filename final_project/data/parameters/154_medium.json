@@ -1,0 +1,13 @@
+{
+  "id": 154,
+  "split": "test",
+  "severity": "medium",
+  "angle": 104.34465102383544,
+  "gamma": 2.1,
+  "beta": 0.48,
+  "read_noise": 0.008,
+  "length": 17,
+  "low_seed": 11794,
+  "blur_seed": 16794,
+  "combined_seed": 21794
+}
