@@ -1,0 +1,56 @@
+{
+  "parser_version": 2,
+  "raw_tsv": "level\tpage_num\tblock_num\tpar_num\tline_num\tword_num\tleft\ttop\twidth\theight\tconf\ttext\n1\t1\t0\t0\t0\t0\t0\t0\t397\t72\t-1\t\n2\t1\t1\t0\t0\t0\t0\t0\t382\t72\t-1\t\n3\t1\t1\t1\t0\t0\t0\t0\t394\t72\t-1\t\n4\t1\t1\t1\t1\t0\t0\t24\t359\t21\t-1\t\n5\t1\t1\t1\t1\t1\t0\t24\t23\t21\t29.130409\tye\n5\t1\t1\t1\t1\t2\t69\t31\t47\t6\t8.237526\t\u2014\u2014s\n5\t1\t1\t1\t1\t3\t149\t24\t108\t14\t40.160084\tSee\n5\t1\t1\t1\t1\t4\t201\t20\t14\t22\t5.199287\t1\n5\t1\t1\t1\t1\t5\t240\t20\t28\t22\t32.784126\ter\n4\t1\t1\t1\t2\t0\t13\t0\t308\t72\t-1\t\n5\t1\t1\t1\t2\t1\t13\t0\t308\t72\t26.324471\tes\n4\t1\t1\t1\t3\t0\t32\t56\t350\t16\t-1\t\n5\t1\t1\t1\t3\t1\t32\t57\t66\t15\t46.881927\tLE\n5\t1\t1\t1\t3\t2\t107\t56\t61\t16\t7.577942\tLO\n5\t1\t1\t1\t3\t3\t179\t65\t30\t6\t42.456928\tA\n5\t1\t1\t1\t3\t4\t238\t52\t59\t20\t7.608200\tIODA\n5\t1\t1\t1\t3\t5\t323\t58\t49\t14\t11.146660\tARAL\n",
+  "text": "ye \u2014\u2014s See 1 er es LE LO A IODA ARAL",
+  "normalized": "YESSEE1ERESLELOAIODAARAL",
+  "characters": 24,
+  "confidence_mass": 5.36791183,
+  "confidence": 0.22366299291666666,
+  "seconds": 0.24836747000000514,
+  "words": [
+    {
+      "text": "ye",
+      "confidence": 29.130409
+    },
+    {
+      "text": "\u2014\u2014s",
+      "confidence": 8.237526
+    },
+    {
+      "text": "See",
+      "confidence": 40.160084
+    },
+    {
+      "text": "1",
+      "confidence": 5.199287
+    },
+    {
+      "text": "er",
+      "confidence": 32.784126
+    },
+    {
+      "text": "es",
+      "confidence": 26.324471
+    },
+    {
+      "text": "LE",
+      "confidence": 46.881927
+    },
+    {
+      "text": "LO",
+      "confidence": 7.577942
+    },
+    {
+      "text": "A",
+      "confidence": 42.456928
+    },
+    {
+      "text": "IODA",
+      "confidence": 7.6082
+    },
+    {
+      "text": "ARAL",
+      "confidence": 11.14666
+    }
+  ]
+}

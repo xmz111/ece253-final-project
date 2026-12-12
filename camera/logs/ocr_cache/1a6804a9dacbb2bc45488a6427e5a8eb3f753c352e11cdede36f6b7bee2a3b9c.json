@@ -1,0 +1,20 @@
+{
+  "parser_version": 2,
+  "raw_tsv": "level\tpage_num\tblock_num\tpar_num\tline_num\tword_num\tleft\ttop\twidth\theight\tconf\ttext\n1\t1\t0\t0\t0\t0\t0\t0\t284\t60\t-1\t\n2\t1\t1\t0\t0\t0\t27\t0\t257\t56\t-1\t\n3\t1\t1\t1\t0\t0\t27\t0\t257\t56\t-1\t\n4\t1\t1\t1\t1\t0\t27\t0\t257\t56\t-1\t\n5\t1\t1\t1\t1\t1\t27\t0\t103\t52\t43.648052\tFOLD\n5\t1\t1\t1\t1\t2\t143\t0\t141\t56\t0.000000\tUzA08\u00b0\n",
+  "text": "FOLD UzA08\u00b0",
+  "normalized": "FOLDUZA08",
+  "characters": 9,
+  "confidence_mass": 1.74592208,
+  "confidence": 0.19399134222222222,
+  "seconds": 0.10261267900000348,
+  "words": [
+    {
+      "text": "FOLD",
+      "confidence": 43.648052
+    },
+    {
+      "text": "UzA08\u00b0",
+      "confidence": 0.0
+    }
+  ]
+}

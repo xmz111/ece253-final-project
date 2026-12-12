@@ -1,0 +1,16 @@
+{
+  "parser_version": 2,
+  "raw_tsv": "level\tpage_num\tblock_num\tpar_num\tline_num\tword_num\tleft\ttop\twidth\theight\tconf\ttext\n1\t1\t0\t0\t0\t0\t0\t0\t394\t78\t-1\t\n2\t1\t1\t0\t0\t0\t0\t0\t394\t78\t-1\t\n3\t1\t1\t1\t0\t0\t0\t0\t394\t78\t-1\t\n4\t1\t1\t1\t1\t0\t0\t0\t394\t78\t-1\t\n5\t1\t1\t1\t1\t1\t0\t0\t394\t78\t2.726044\tOVARIAN\n",
+  "text": "OVARIAN",
+  "normalized": "OVARIAN",
+  "characters": 7,
+  "confidence_mass": 0.19082307999999998,
+  "confidence": 0.027260439999999997,
+  "seconds": 0.10978228800001943,
+  "words": [
+    {
+      "text": "OVARIAN",
+      "confidence": 2.726044
+    }
+  ]
+}

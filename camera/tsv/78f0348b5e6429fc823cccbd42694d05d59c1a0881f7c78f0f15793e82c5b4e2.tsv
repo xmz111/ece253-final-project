@@ -1,0 +1,8 @@
+level	page_num	block_num	par_num	line_num	word_num	left	top	width	height	conf	text
+1	1	0	0	0	0	0	0	301	51	-1	
+2	1	1	0	0	0	24	9	252	23	-1	
+3	1	1	1	0	0	24	9	252	23	-1	
+4	1	1	1	1	0	24	9	252	23	-1	
+5	1	1	1	1	1	20	5	63	31	32.744675	Bosry
+5	1	1	1	1	2	97	5	73	31	0.000000	Moncs
+5	1	1	1	1	3	182	5	97	31	0.000000	Mebsay

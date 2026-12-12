@@ -1,0 +1,441 @@
+split,id,product,condition,box,target,method,selected,ocr,confidence,mass,errors,cer,exact,length,angle,invert
+development,1920,Cocoa,Bright,"[398, 791, 688, 842]",Nutrition Facts,Input,Input,(utrition Facts,0.5437597484615385,7.06887673,1,0.07142857142857142,0,9,60,False
+development,1920,Cocoa,Bright,"[398, 791, 688, 842]",Nutrition Facts,EnhanceOnly,EnhanceOnly,(ytrition Facts,0.5491875630769231,7.13943832,2,0.14285714285714285,0,9,60,False
+development,1920,Cocoa,Bright,"[398, 791, 688, 842]",Nutrition Facts,EnhanceThenWiener,EnhanceThenWiener,(Gaiisiesert tata ttre es,0.005564000952380953,0.11684402,17,1.2142857142857142,0,9,60,False
+development,1920,Cocoa,Bright,"[398, 791, 688, 842]",Nutrition Facts,WienerThenEnhance,WienerThenEnhance,aitzipereirmie trees,0.04613017105263158,0.87647325,15,1.0714285714285714,0,9,60,False
+development,1920,Cocoa,Bright,"[398, 791, 688, 842]",Nutrition Facts,EnhanceThenRL,EnhanceThenRL,iutrition Facts,0.2862710142857143,4.0077942,1,0.07142857142857142,0,9,60,False
+development,1920,Cocoa,Bright,"[398, 791, 688, 842]",Nutrition Facts,RLThenEnhance,RLThenEnhance,Hutrition Facts,0.2985171714285714,4.1792404,1,0.07142857142857142,0,9,60,False
+development,1920,Cocoa,Bright,"[398, 791, 688, 842]",Nutrition Facts,MSRCRThenWiener,MSRCRThenWiener,(ge Preeelrs eee,0.14882834307692308,1.9347684600000001,13,0.9285714285714286,0,9,60,False
+development,1920,Cocoa,Bright,"[398, 791, 688, 842]",Nutrition Facts,Polarity,Polarity,(utrition Facts,0.5437597484615385,7.06887673,1,0.07142857142857142,0,9,60,False
+development,1920,Cocoa,Bright,"[398, 791, 688, 842]",Nutrition Facts,Mean,EnhanceOnly,(ytrition Facts,0.5491875630769231,7.13943832,2,0.14285714285714285,0,9,60,False
+development,1920,Cocoa,Bright,"[398, 791, 688, 842]",Nutrition Facts,Coverage,EnhanceOnly,(ytrition Facts,0.5491875630769231,7.13943832,2,0.14285714285714285,0,9,60,False
+development,1920,Cocoa,Bright,"[398, 791, 688, 842]",Nutrition Facts,Fallback,Input,(utrition Facts,0.5437597484615385,7.06887673,1,0.07142857142857142,0,9,60,False
+development,1923,Cocoa,Blur,"[403, 778, 685, 827]",Nutrition Facts,Input,Input,ee ee SS,0.32492157,1.94952942,13,0.9285714285714286,0,9,60,False
+development,1923,Cocoa,Blur,"[403, 778, 685, 827]",Nutrition Facts,EnhanceOnly,EnhanceOnly,“getrtims —ec= —— a __—_——-,0.011203505454545454,0.12323856,9,0.6428571428571429,0,9,60,False
+development,1923,Cocoa,Blur,"[403, 778, 685, 827]",Nutrition Facts,EnhanceThenWiener,EnhanceThenWiener,pr — ee aS SSS ———————,0.2569335788888889,2.31240221,12,0.8571428571428571,0,9,60,False
+development,1923,Cocoa,Blur,"[403, 778, 685, 827]",Nutrition Facts,WienerThenEnhance,WienerThenEnhance,ee SS,0.28451229,1.13804916,13,0.9285714285714286,0,9,60,False
+development,1923,Cocoa,Blur,"[403, 778, 685, 827]",Nutrition Facts,EnhanceThenRL,EnhanceThenRL,——- 2 ee,0.26562131333333333,0.79686394,14,1.0,0,9,60,False
+development,1923,Cocoa,Blur,"[403, 778, 685, 827]",Nutrition Facts,RLThenEnhance,RLThenEnhance,See ee =,0.35422541999999996,1.7711270999999997,14,1.0,0,9,60,False
+development,1923,Cocoa,Blur,"[403, 778, 685, 827]",Nutrition Facts,MSRCRThenWiener,MSRCRThenWiener,SSS,0.50886559,1.5265967699999998,13,0.9285714285714286,0,9,60,False
+development,1923,Cocoa,Blur,"[403, 778, 685, 827]",Nutrition Facts,Polarity,Polarity,ee ee SS,0.32492157,1.94952942,13,0.9285714285714286,0,9,60,False
+development,1923,Cocoa,Blur,"[403, 778, 685, 827]",Nutrition Facts,Mean,MSRCRThenWiener,SSS,0.50886559,1.5265967699999998,13,0.9285714285714286,0,9,60,False
+development,1923,Cocoa,Blur,"[403, 778, 685, 827]",Nutrition Facts,Coverage,EnhanceThenWiener,pr — ee aS SSS ———————,0.2569335788888889,2.31240221,12,0.8571428571428571,0,9,60,False
+development,1923,Cocoa,Blur,"[403, 778, 685, 827]",Nutrition Facts,Fallback,Input,ee ee SS,0.32492157,1.94952942,13,0.9285714285714286,0,9,60,False
+development,1925,Cocoa,Dim,"[463, 714, 755, 765]",Nutrition Facts,Input,Input,Nutrition Facts,0.8041220071428572,11.2577081,0,0.0,1,9,120,False
+development,1925,Cocoa,Dim,"[463, 714, 755, 765]",Nutrition Facts,EnhanceOnly,EnhanceOnly,Nutrition Facts,0.9195094014285713,12.873131619999999,0,0.0,1,9,120,False
+development,1925,Cocoa,Dim,"[463, 714, 755, 765]",Nutrition Facts,EnhanceThenWiener,EnhanceThenWiener,SSS  Wessse Pest Te  estte Petits SS,0.11415660571428572,3.19638496,24,1.7142857142857142,0,9,120,False
+development,1925,Cocoa,Dim,"[463, 714, 755, 765]",Nutrition Facts,WienerThenEnhance,WienerThenEnhance,<<,0.0,0.0,14,1.0,0,9,120,False
+development,1925,Cocoa,Dim,"[463, 714, 755, 765]",Nutrition Facts,EnhanceThenRL,EnhanceThenRL,,0.0,0,14,1.0,0,9,120,False
+development,1925,Cocoa,Dim,"[463, 714, 755, 765]",Nutrition Facts,RLThenEnhance,RLThenEnhance,‘Nutrition Facts,0.7817556292857143,10.94457881,0,0.0,1,9,120,False
+development,1925,Cocoa,Dim,"[463, 714, 755, 765]",Nutrition Facts,MSRCRThenWiener,MSRCRThenWiener,,0.0,0,14,1.0,0,9,120,False
+development,1925,Cocoa,Dim,"[463, 714, 755, 765]",Nutrition Facts,Polarity,Polarity,Nutrition Facts,0.8041220071428572,11.2577081,0,0.0,1,9,120,False
+development,1925,Cocoa,Dim,"[463, 714, 755, 765]",Nutrition Facts,Mean,EnhanceOnly,Nutrition Facts,0.9195094014285713,12.873131619999999,0,0.0,1,9,120,False
+development,1925,Cocoa,Dim,"[463, 714, 755, 765]",Nutrition Facts,Coverage,EnhanceOnly,Nutrition Facts,0.9195094014285713,12.873131619999999,0,0.0,1,9,120,False
+development,1925,Cocoa,Dim,"[463, 714, 755, 765]",Nutrition Facts,Fallback,Input,Nutrition Facts,0.8041220071428572,11.2577081,0,0.0,1,9,120,False
+development,1927,Cocoa,Both,"[572, 799, 811, 841]",Nutrition Facts,Input,Input,i,0.26691811,0.26691811,13,0.9285714285714286,0,9,90,True
+development,1927,Cocoa,Both,"[572, 799, 811, 841]",Nutrition Facts,EnhanceOnly,EnhanceOnly,a 22 =,0.31954241333333333,0.95862724,13,0.9285714285714286,0,9,90,True
+development,1927,Cocoa,Both,"[572, 799, 811, 841]",Nutrition Facts,EnhanceThenWiener,EnhanceThenWiener,——_ ———— Se,0.05388527,0.10777054,14,1.0,0,9,90,True
+development,1927,Cocoa,Both,"[572, 799, 811, 841]",Nutrition Facts,WienerThenEnhance,WienerThenEnhance,a ———————— ee,0.42681172333333334,1.28043517,13,0.9285714285714286,0,9,90,True
+development,1927,Cocoa,Both,"[572, 799, 811, 841]",Nutrition Facts,EnhanceThenRL,EnhanceThenRL,a eee,0.23092292999999997,0.9236917199999999,13,0.9285714285714286,0,9,90,True
+development,1927,Cocoa,Both,"[572, 799, 811, 841]",Nutrition Facts,RLThenEnhance,RLThenEnhance,—,0.0,0.0,14,1.0,0,9,90,True
+development,1927,Cocoa,Both,"[572, 799, 811, 841]",Nutrition Facts,MSRCRThenWiener,MSRCRThenWiener,sere aa nee,0.21755801111111112,1.9580221,12,0.8571428571428571,0,9,90,True
+development,1927,Cocoa,Both,"[572, 799, 811, 841]",Nutrition Facts,Polarity,Polarity,i,0.23396515,0.23396515,13,0.9285714285714286,0,9,90,True
+development,1927,Cocoa,Both,"[572, 799, 811, 841]",Nutrition Facts,Mean,WienerThenEnhance,a ———————— ee,0.42681172333333334,1.28043517,13,0.9285714285714286,0,9,90,True
+development,1927,Cocoa,Both,"[572, 799, 811, 841]",Nutrition Facts,Coverage,MSRCRThenWiener,sere aa nee,0.21755801111111112,1.9580221,12,0.8571428571428571,0,9,90,True
+development,1927,Cocoa,Both,"[572, 799, 811, 841]",Nutrition Facts,Fallback,Input,i,0.26691811,0.26691811,13,0.9285714285714286,0,9,90,True
+development,1928,Noodles,Bright,"[493, 977, 953, 1035]",With Shrimp,Input,Input,with SHRIMP |,0.7362329259999999,7.362329259999999,0,0.0,1,9,120,False
+development,1928,Noodles,Bright,"[493, 977, 953, 1035]",With Shrimp,EnhanceOnly,EnhanceOnly,wirny SHRIMP |,0.5262373363636363,5.7886106999999996,3,0.3,0,9,120,False
+development,1928,Noodles,Bright,"[493, 977, 953, 1035]",With Shrimp,EnhanceThenWiener,EnhanceThenWiener,wie SHREYS,0.36235005333333337,3.2611504800000004,5,0.5,0,9,120,False
+development,1928,Noodles,Bright,"[493, 977, 953, 1035]",With Shrimp,WienerThenEnhance,WienerThenEnhance,,0.0,0,10,1.0,0,9,120,False
+development,1928,Noodles,Bright,"[493, 977, 953, 1035]",With Shrimp,EnhanceThenRL,EnhanceThenRL,_wira SHRIMP _,0.7710164199999999,7.7101641999999995,2,0.2,0,9,120,False
+development,1928,Noodles,Bright,"[493, 977, 953, 1035]",With Shrimp,RLThenEnhance,RLThenEnhance,wira SHRIMP _,0.710653872,7.10653872,2,0.2,0,9,120,False
+development,1928,Noodles,Bright,"[493, 977, 953, 1035]",With Shrimp,MSRCRThenWiener,MSRCRThenWiener,hire SGPine ==,0.112052336,1.12052336,7,0.7,0,9,120,False
+development,1928,Noodles,Bright,"[493, 977, 953, 1035]",With Shrimp,Polarity,Polarity,with SHRIMP |,0.7362329259999999,7.362329259999999,0,0.0,1,9,120,False
+development,1928,Noodles,Bright,"[493, 977, 953, 1035]",With Shrimp,Mean,EnhanceThenRL,_wira SHRIMP _,0.7710164199999999,7.7101641999999995,2,0.2,0,9,120,False
+development,1928,Noodles,Bright,"[493, 977, 953, 1035]",With Shrimp,Coverage,EnhanceThenRL,_wira SHRIMP _,0.7710164199999999,7.7101641999999995,2,0.2,0,9,120,False
+development,1928,Noodles,Bright,"[493, 977, 953, 1035]",With Shrimp,Fallback,Input,with SHRIMP |,0.7362329259999999,7.362329259999999,0,0.0,1,9,120,False
+development,1930,Noodles,Blur,"[504, 947, 968, 1008]",With Shrimp,Input,Input,,0.0,0,10,1.0,0,9,90,False
+development,1930,Noodles,Blur,"[504, 947, 968, 1008]",With Shrimp,EnhanceOnly,EnhanceOnly,wo S= 26S,0.2799436083333333,1.67966165,8,0.8,0,9,90,False
+development,1930,Noodles,Blur,"[504, 947, 968, 1008]",With Shrimp,EnhanceThenWiener,EnhanceThenWiener,———,0.0,0.0,10,1.0,0,9,90,False
+development,1930,Noodles,Blur,"[504, 947, 968, 1008]",With Shrimp,WienerThenEnhance,WienerThenEnhance,,0.0,0,10,1.0,0,9,90,False
+development,1930,Noodles,Blur,"[504, 947, 968, 1008]",With Shrimp,EnhanceThenRL,EnhanceThenRL,,0.0,0,10,1.0,0,9,90,False
+development,1930,Noodles,Blur,"[504, 947, 968, 1008]",With Shrimp,RLThenEnhance,RLThenEnhance,ie os ~ i _ — 7a SS —~ “,0.35262563,3.17363067,8,0.8,0,9,90,False
+development,1930,Noodles,Blur,"[504, 947, 968, 1008]",With Shrimp,MSRCRThenWiener,MSRCRThenWiener,,0.0,0,10,1.0,0,9,90,False
+development,1930,Noodles,Blur,"[504, 947, 968, 1008]",With Shrimp,Polarity,Polarity,,0.0,0,10,1.0,0,9,90,False
+development,1930,Noodles,Blur,"[504, 947, 968, 1008]",With Shrimp,Mean,RLThenEnhance,ie os ~ i _ — 7a SS —~ “,0.35262563,3.17363067,8,0.8,0,9,90,False
+development,1930,Noodles,Blur,"[504, 947, 968, 1008]",With Shrimp,Coverage,RLThenEnhance,ie os ~ i _ — 7a SS —~ “,0.35262563,3.17363067,8,0.8,0,9,90,False
+development,1930,Noodles,Blur,"[504, 947, 968, 1008]",With Shrimp,Fallback,RLThenEnhance,ie os ~ i _ — 7a SS —~ “,0.35262563,3.17363067,8,0.8,0,9,90,False
+development,1942,Noodles,Dim,"[518, 883, 969, 944]",With Shrimp,Input,Input,,0.0,0,10,1.0,0,9,120,True
+development,1942,Noodles,Dim,"[518, 883, 969, 944]",With Shrimp,EnhanceOnly,EnhanceOnly,,0.0,0,10,1.0,0,9,120,True
+development,1942,Noodles,Dim,"[518, 883, 969, 944]",With Shrimp,EnhanceThenWiener,EnhanceThenWiener,wis SSRENS-,0.19854047,1.78686423,6,0.6,0,9,120,True
+development,1942,Noodles,Dim,"[518, 883, 969, 944]",With Shrimp,WienerThenEnhance,WienerThenEnhance,wes SHRENS -,0.32695699,2.9426129100000002,6,0.6,0,9,120,True
+development,1942,Noodles,Dim,"[518, 883, 969, 944]",With Shrimp,EnhanceThenRL,EnhanceThenRL,win SHRIMP,0.5426708333333333,4.8840375,2,0.2,0,9,120,True
+development,1942,Noodles,Dim,"[518, 883, 969, 944]",With Shrimp,RLThenEnhance,RLThenEnhance,,0.0,0,10,1.0,0,9,120,True
+development,1942,Noodles,Dim,"[518, 883, 969, 944]",With Shrimp,MSRCRThenWiener,MSRCRThenWiener,Ss SERS SS,0.42442216,3.39537728,8,0.8,0,9,120,True
+development,1942,Noodles,Dim,"[518, 883, 969, 944]",With Shrimp,Polarity,Polarity,,0.0,0,10,1.0,0,9,120,True
+development,1942,Noodles,Dim,"[518, 883, 969, 944]",With Shrimp,Mean,EnhanceThenRL,win SHRIMP,0.5426708333333333,4.8840375,2,0.2,0,9,120,True
+development,1942,Noodles,Dim,"[518, 883, 969, 944]",With Shrimp,Coverage,EnhanceThenRL,win SHRIMP,0.5426708333333333,4.8840375,2,0.2,0,9,120,True
+development,1942,Noodles,Dim,"[518, 883, 969, 944]",With Shrimp,Fallback,EnhanceThenRL,win SHRIMP,0.5426708333333333,4.8840375,2,0.2,0,9,120,True
+development,1943,Noodles,Both,"[445, 808, 895, 862]",With Shrimp,Input,Input,,0.0,0,10,1.0,0,9,120,True
+development,1943,Noodles,Both,"[445, 808, 895, 862]",With Shrimp,EnhanceOnly,EnhanceOnly,,0.0,0,10,1.0,0,9,120,True
+development,1943,Noodles,Both,"[445, 808, 895, 862]",With Shrimp,EnhanceThenWiener,EnhanceThenWiener,,0.0,0,10,1.0,0,9,120,True
+development,1943,Noodles,Both,"[445, 808, 895, 862]",With Shrimp,WienerThenEnhance,WienerThenEnhance,es SSRs,0.020929463333333332,0.12557678,8,0.8,0,9,120,True
+development,1943,Noodles,Both,"[445, 808, 895, 862]",With Shrimp,EnhanceThenRL,EnhanceThenRL,wes SHRIMP,0.7273653699999999,6.546288329999999,3,0.3,0,9,120,True
+development,1943,Noodles,Both,"[445, 808, 895, 862]",With Shrimp,RLThenEnhance,RLThenEnhance,,0.0,0,10,1.0,0,9,120,True
+development,1943,Noodles,Both,"[445, 808, 895, 862]",With Shrimp,MSRCRThenWiener,MSRCRThenWiener,,0.0,0,10,1.0,0,9,120,True
+development,1943,Noodles,Both,"[445, 808, 895, 862]",With Shrimp,Polarity,Polarity,,0.0,0,10,1.0,0,9,120,True
+development,1943,Noodles,Both,"[445, 808, 895, 862]",With Shrimp,Mean,EnhanceThenRL,wes SHRIMP,0.7273653699999999,6.546288329999999,3,0.3,0,9,120,True
+development,1943,Noodles,Both,"[445, 808, 895, 862]",With Shrimp,Coverage,EnhanceThenRL,wes SHRIMP,0.7273653699999999,6.546288329999999,3,0.3,0,9,120,True
+development,1943,Noodles,Both,"[445, 808, 895, 862]",With Shrimp,Fallback,EnhanceThenRL,wes SHRIMP,0.7273653699999999,6.546288329999999,3,0.3,0,9,120,True
+development,1950,Pepper,Bright,"[514, 818, 908, 896]",Coarse Ground,Input,Input,COARSE-GROUND,0.01362457,0.16349484,0,0.0,1,9,0,True
+development,1950,Pepper,Bright,"[514, 818, 908, 896]",Coarse Ground,EnhanceOnly,EnhanceOnly,COARSE:GROUND,0.19078505999999998,2.28942072,0,0.0,1,9,0,True
+development,1950,Pepper,Bright,"[514, 818, 908, 896]",Coarse Ground,EnhanceThenWiener,EnhanceThenWiener,,0.0,0,12,1.0,0,9,0,True
+development,1950,Pepper,Bright,"[514, 818, 908, 896]",Coarse Ground,WienerThenEnhance,WienerThenEnhance,OVARIAN,0.027260439999999997,0.19082307999999998,9,0.75,0,9,0,True
+development,1950,Pepper,Bright,"[514, 818, 908, 896]",Coarse Ground,EnhanceThenRL,EnhanceThenRL,,0.0,0,12,1.0,0,9,0,True
+development,1950,Pepper,Bright,"[514, 818, 908, 896]",Coarse Ground,RLThenEnhance,RLThenEnhance,,0.0,0,12,1.0,0,9,0,True
+development,1950,Pepper,Bright,"[514, 818, 908, 896]",Coarse Ground,MSRCRThenWiener,MSRCRThenWiener,,0.0,0,12,1.0,0,9,0,True
+development,1950,Pepper,Bright,"[514, 818, 908, 896]",Coarse Ground,Polarity,Polarity,COARSE-GROUND,0.04802101,0.57625212,0,0.0,1,9,0,True
+development,1950,Pepper,Bright,"[514, 818, 908, 896]",Coarse Ground,Mean,EnhanceOnly,COARSE:GROUND,0.19078505999999998,2.28942072,0,0.0,1,9,0,True
+development,1950,Pepper,Bright,"[514, 818, 908, 896]",Coarse Ground,Coverage,EnhanceOnly,COARSE:GROUND,0.19078505999999998,2.28942072,0,0.0,1,9,0,True
+development,1950,Pepper,Bright,"[514, 818, 908, 896]",Coarse Ground,Fallback,Input,COARSE-GROUND,0.01362457,0.16349484,0,0.0,1,9,0,True
+development,1956,Pepper,Blur,"[514, 752, 911, 824]",Coarse Ground,Input,Input,,0.0,0,12,1.0,0,9,60,True
+development,1956,Pepper,Blur,"[514, 752, 911, 824]",Coarse Ground,EnhanceOnly,EnhanceOnly,,0.0,0,12,1.0,0,9,60,True
+development,1956,Pepper,Blur,"[514, 752, 911, 824]",Coarse Ground,EnhanceThenWiener,EnhanceThenWiener,ee De pepo sod SS —<entese. = pas aot = 2 SBE ee ee Op IEA AAR,0.200123806097561,8.20507605,36,3.0,0,9,60,True
+development,1956,Pepper,Blur,"[514, 752, 911, 824]",Coarse Ground,WienerThenEnhance,WienerThenEnhance,ye ——s See 1 er es LE LO A IODA ARAL,0.22366299291666666,5.36791183,20,1.6666666666666667,0,9,60,True
+development,1956,Pepper,Blur,"[514, 752, 911, 824]",Coarse Ground,EnhanceThenRL,EnhanceThenRL,oF rok ZS Ss.,0.39726472444444444,3.57538252,10,0.8333333333333334,0,9,60,True
+development,1956,Pepper,Blur,"[514, 752, 911, 824]",Coarse Ground,RLThenEnhance,RLThenEnhance,,0.0,0,12,1.0,0,9,60,True
+development,1956,Pepper,Blur,"[514, 752, 911, 824]",Coarse Ground,MSRCRThenWiener,MSRCRThenWiener,ie rete ee,0.2439224225,1.95137938,10,0.8333333333333334,0,9,60,True
+development,1956,Pepper,Blur,"[514, 752, 911, 824]",Coarse Ground,Polarity,Polarity,,0.0,0,12,1.0,0,9,60,True
+development,1956,Pepper,Blur,"[514, 752, 911, 824]",Coarse Ground,Mean,EnhanceThenRL,oF rok ZS Ss.,0.39726472444444444,3.57538252,10,0.8333333333333334,0,9,60,True
+development,1956,Pepper,Blur,"[514, 752, 911, 824]",Coarse Ground,Coverage,EnhanceThenWiener,ee De pepo sod SS —<entese. = pas aot = 2 SBE ee ee Op IEA AAR,0.200123806097561,8.20507605,36,3.0,0,9,60,True
+development,1956,Pepper,Blur,"[514, 752, 911, 824]",Coarse Ground,Fallback,EnhanceThenRL,oF rok ZS Ss.,0.39726472444444444,3.57538252,10,0.8333333333333334,0,9,60,True
+development,1960,Pepper,Dim,"[597, 859, 956, 934]",Coarse Ground,Input,Input,COARSE GROUND:,0.885104675,10.6212561,0,0.0,1,9,0,True
+development,1960,Pepper,Dim,"[597, 859, 956, 934]",Coarse Ground,EnhanceOnly,EnhanceOnly,,0.0,0,12,1.0,0,9,0,True
+development,1960,Pepper,Dim,"[597, 859, 956, 934]",Coarse Ground,EnhanceThenWiener,EnhanceThenWiener,COATS HLA RENIN,0.03440020769230769,0.4472027,8,0.6666666666666666,0,9,0,True
+development,1960,Pepper,Dim,"[597, 859, 956, 934]",Coarse Ground,WienerThenEnhance,WienerThenEnhance,,0.0,0,12,1.0,0,9,0,True
+development,1960,Pepper,Dim,"[597, 859, 956, 934]",Coarse Ground,EnhanceThenRL,EnhanceThenRL,COURSECG ROUND),0.0,0.0,2,0.16666666666666666,0,9,0,True
+development,1960,Pepper,Dim,"[597, 859, 956, 934]",Coarse Ground,RLThenEnhance,RLThenEnhance,,0.0,0,12,1.0,0,9,0,True
+development,1960,Pepper,Dim,"[597, 859, 956, 934]",Coarse Ground,MSRCRThenWiener,MSRCRThenWiener,LOSES ON AD,0.18764880666666667,1.68883926,7,0.5833333333333334,0,9,0,True
+development,1960,Pepper,Dim,"[597, 859, 956, 934]",Coarse Ground,Polarity,Polarity,COARSE GROUND:,0.8897449499999999,10.676939399999998,0,0.0,1,9,0,True
+development,1960,Pepper,Dim,"[597, 859, 956, 934]",Coarse Ground,Mean,Input,COARSE GROUND:,0.885104675,10.6212561,0,0.0,1,9,0,True
+development,1960,Pepper,Dim,"[597, 859, 956, 934]",Coarse Ground,Coverage,Input,COARSE GROUND:,0.885104675,10.6212561,0,0.0,1,9,0,True
+development,1960,Pepper,Dim,"[597, 859, 956, 934]",Coarse Ground,Fallback,Input,COARSE GROUND:,0.885104675,10.6212561,0,0.0,1,9,0,True
+development,1965,Pepper,Both,"[704, 858, 1067, 935]",Coarse Ground,Input,Input,,0.0,0,12,1.0,0,9,120,True
+development,1965,Pepper,Both,"[704, 858, 1067, 935]",Coarse Ground,EnhanceOnly,EnhanceOnly,- 6 A ae is 5) VrhoOL ORLY:,0.11714929,1.99153793,13,1.0833333333333333,0,9,120,True
+development,1965,Pepper,Both,"[704, 858, 1067, 935]",Coarse Ground,EnhanceThenWiener,EnhanceThenWiener,Seee ee oii 5 a een a,0.17408853333333332,2.611328,13,1.0833333333333333,0,9,120,True
+development,1965,Pepper,Both,"[704, 858, 1067, 935]",Coarse Ground,WienerThenEnhance,WienerThenEnhance,Se ee ee ae,0.28966881,2.31735048,10,0.8333333333333334,0,9,120,True
+development,1965,Pepper,Both,"[704, 858, 1067, 935]",Coarse Ground,EnhanceThenRL,EnhanceThenRL,,0.0,0,12,1.0,0,9,120,True
+development,1965,Pepper,Both,"[704, 858, 1067, 935]",Coarse Ground,RLThenEnhance,RLThenEnhance,So —— eee,0.045690004,0.22845002,10,0.8333333333333334,0,9,120,True
+development,1965,Pepper,Both,"[704, 858, 1067, 935]",Coarse Ground,MSRCRThenWiener,MSRCRThenWiener,S ee Retna ee ireetts bavmton vce en a ate NN wi,0.15328128918918918,5.6714077,32,2.6666666666666665,0,9,120,True
+development,1965,Pepper,Both,"[704, 858, 1067, 935]",Coarse Ground,Polarity,Polarity,,0.0,0,12,1.0,0,9,120,True
+development,1965,Pepper,Both,"[704, 858, 1067, 935]",Coarse Ground,Mean,WienerThenEnhance,Se ee ee ae,0.28966881,2.31735048,10,0.8333333333333334,0,9,120,True
+development,1965,Pepper,Both,"[704, 858, 1067, 935]",Coarse Ground,Coverage,MSRCRThenWiener,S ee Retna ee ireetts bavmton vce en a ate NN wi,0.15328128918918918,5.6714077,32,2.6666666666666665,0,9,120,True
+development,1965,Pepper,Both,"[704, 858, 1067, 935]",Coarse Ground,Fallback,WienerThenEnhance,Se ee ee ae,0.28966881,2.31735048,10,0.8333333333333334,0,9,120,True
+development,1969,Box,Bright,"[518, 967, 979, 1033]","Smart Mobile, Smooth Life",Input,Input,"Smart Mobile, Smooth Life",0.960323900952381,20.16680192,0,0.0,1,9,150,True
+development,1969,Box,Bright,"[518, 967, 979, 1033]","Smart Mobile, Smooth Life",EnhanceOnly,EnhanceOnly,"Smart Mobile, Smooth Life",0.9650030166666665,20.26506335,0,0.0,1,9,150,True
+development,1969,Box,Bright,"[518, 967, 979, 1033]","Smart Mobile, Smooth Life",EnhanceThenWiener,EnhanceThenWiener,,0.0,0,21,1.0,0,9,150,True
+development,1969,Box,Bright,"[518, 967, 979, 1033]","Smart Mobile, Smooth Life",WienerThenEnhance,WienerThenEnhance,SSRIS ANS,0.17307262375000002,1.3845809900000001,17,0.8095238095238095,0,9,150,True
+development,1969,Box,Bright,"[518, 967, 979, 1033]","Smart Mobile, Smooth Life",EnhanceThenRL,EnhanceThenRL,SHartMobils Smoott lite:,0.09551026857142857,2.00571564,4,0.19047619047619047,0,9,150,True
+development,1969,Box,Bright,"[518, 967, 979, 1033]","Smart Mobile, Smooth Life",RLThenEnhance,RLThenEnhance,"‘Stari Mobils, Smooth Lie",0.09908200800000001,1.9816401600000002,4,0.19047619047619047,0,9,150,True
+development,1969,Box,Bright,"[518, 967, 979, 1033]","Smart Mobile, Smooth Life",MSRCRThenWiener,MSRCRThenWiener,"Sis aie UG Tehaers my,",0.1687669817647059,2.86903869,19,0.9047619047619048,0,9,150,True
+development,1969,Box,Bright,"[518, 967, 979, 1033]","Smart Mobile, Smooth Life",Polarity,Polarity,"Smart Mobile, Smooth Life",0.9604357257142857,20.16915024,0,0.0,1,9,150,True
+development,1969,Box,Bright,"[518, 967, 979, 1033]","Smart Mobile, Smooth Life",Mean,EnhanceOnly,"Smart Mobile, Smooth Life",0.9650030166666665,20.26506335,0,0.0,1,9,150,True
+development,1969,Box,Bright,"[518, 967, 979, 1033]","Smart Mobile, Smooth Life",Coverage,EnhanceOnly,"Smart Mobile, Smooth Life",0.9650030166666665,20.26506335,0,0.0,1,9,150,True
+development,1969,Box,Bright,"[518, 967, 979, 1033]","Smart Mobile, Smooth Life",Fallback,Input,"Smart Mobile, Smooth Life",0.960323900952381,20.16680192,0,0.0,1,9,150,True
+development,1971,Box,Blur,"[510, 969, 956, 1035]","Smart Mobile, Smooth Life",Input,Input,"Smart Mobile, Smooth Life",0.8674192304761904,18.21580384,0,0.0,1,9,120,True
+development,1971,Box,Blur,"[510, 969, 956, 1035]","Smart Mobile, Smooth Life",EnhanceOnly,EnhanceOnly,"Smart Mobile, Smooth Life",0.9199774980952381,19.31952746,0,0.0,1,9,120,True
+development,1971,Box,Blur,"[510, 969, 956, 1035]","Smart Mobile, Smooth Life",EnhanceThenWiener,EnhanceThenWiener,a =a ees Eee SSS SSS oa SS —————— ee,0.3126719725,6.25343945,18,0.8571428571428571,0,9,120,True
+development,1971,Box,Blur,"[510, 969, 956, 1035]","Smart Mobile, Smooth Life",WienerThenEnhance,WienerThenEnhance,a = = = —— ——— SESS,0.35141586399999997,1.75707932,18,0.8571428571428571,0,9,120,True
+development,1971,Box,Blur,"[510, 969, 956, 1035]","Smart Mobile, Smooth Life",EnhanceThenRL,EnhanceThenRL,,0.0,0,21,1.0,0,9,120,True
+development,1971,Box,Blur,"[510, 969, 956, 1035]","Smart Mobile, Smooth Life",RLThenEnhance,RLThenEnhance,,0.0,0,21,1.0,0,9,120,True
+development,1971,Box,Blur,"[510, 969, 956, 1035]","Smart Mobile, Smooth Life",MSRCRThenWiener,MSRCRThenWiener,Se te a a a a ee | ee => SS an ee,0.29746103444444444,5.35429862,17,0.8095238095238095,0,9,120,True
+development,1971,Box,Blur,"[510, 969, 956, 1035]","Smart Mobile, Smooth Life",Polarity,Polarity,"Smart Mobile, Smooth Life",0.79718657,16.74091797,0,0.0,1,9,120,True
+development,1971,Box,Blur,"[510, 969, 956, 1035]","Smart Mobile, Smooth Life",Mean,EnhanceOnly,"Smart Mobile, Smooth Life",0.9199774980952381,19.31952746,0,0.0,1,9,120,True
+development,1971,Box,Blur,"[510, 969, 956, 1035]","Smart Mobile, Smooth Life",Coverage,EnhanceOnly,"Smart Mobile, Smooth Life",0.9199774980952381,19.31952746,0,0.0,1,9,120,True
+development,1971,Box,Blur,"[510, 969, 956, 1035]","Smart Mobile, Smooth Life",Fallback,Input,"Smart Mobile, Smooth Life",0.8674192304761904,18.21580384,0,0.0,1,9,120,True
+development,1977,Box,Dim,"[549, 973, 979, 1041]","Smart Mobile, Smooth Life",Input,Input,"Smart Mobile, Smooth Life",0.9617945423809524,20.19768539,0,0.0,1,9,150,True
+development,1977,Box,Dim,"[549, 973, 979, 1041]","Smart Mobile, Smooth Life",EnhanceOnly,EnhanceOnly,"Smart Mobile, Smooth Life",0.9605172419047618,20.17086208,0,0.0,1,9,150,True
+development,1977,Box,Dim,"[549, 973, 979, 1041]","Smart Mobile, Smooth Life",EnhanceThenWiener,EnhanceThenWiener,,0.0,0,21,1.0,0,9,150,True
+development,1977,Box,Dim,"[549, 973, 979, 1041]","Smart Mobile, Smooth Life",WienerThenEnhance,WienerThenEnhance,AUS,0.25656479,0.76969437,19,0.9047619047619048,0,9,150,True
+development,1977,Box,Dim,"[549, 973, 979, 1041]","Smart Mobile, Smooth Life",EnhanceThenRL,EnhanceThenRL,SmareMobdils) Smooth its,0.28018559000000004,5.8838973900000004,6,0.2857142857142857,0,9,150,True
+development,1977,Box,Dim,"[549, 973, 979, 1041]","Smart Mobile, Smooth Life",RLThenEnhance,RLThenEnhance,"Smart Mobiles, Smooth Lite",0.6698586845454545,14.73689106,2,0.09523809523809523,0,9,150,True
+development,1977,Box,Dim,"[549, 973, 979, 1041]","Smart Mobile, Smooth Life",MSRCRThenWiener,MSRCRThenWiener,SS,0.48202702000000003,0.9640540400000001,19,0.9047619047619048,0,9,150,True
+development,1977,Box,Dim,"[549, 973, 979, 1041]","Smart Mobile, Smooth Life",Polarity,Polarity,"Smart Mobile, Smooth Life",0.9617945423809524,20.19768539,0,0.0,1,9,150,True
+development,1977,Box,Dim,"[549, 973, 979, 1041]","Smart Mobile, Smooth Life",Mean,Input,"Smart Mobile, Smooth Life",0.9617945423809524,20.19768539,0,0.0,1,9,150,True
+development,1977,Box,Dim,"[549, 973, 979, 1041]","Smart Mobile, Smooth Life",Coverage,Input,"Smart Mobile, Smooth Life",0.9617945423809524,20.19768539,0,0.0,1,9,150,True
+development,1977,Box,Dim,"[549, 973, 979, 1041]","Smart Mobile, Smooth Life",Fallback,Input,"Smart Mobile, Smooth Life",0.9617945423809524,20.19768539,0,0.0,1,9,150,True
+development,1981,Box,Both,"[511, 986, 929, 1050]","Smart Mobile, Smooth Life",Input,Input,"Smart Mobile, Smooth Life",0.9179406976190476,19.27675465,0,0.0,1,9,0,True
+development,1981,Box,Both,"[511, 986, 929, 1050]","Smart Mobile, Smooth Life",EnhanceOnly,EnhanceOnly,"Smart Mobile, Smooth Life",0.9675310495238095,20.31815204,0,0.0,1,9,0,True
+development,1981,Box,Both,"[511, 986, 929, 1050]","Smart Mobile, Smooth Life",EnhanceThenWiener,EnhanceThenWiener,BCPC ceSSLUULULLLL CLONE,0.0416515990909091,0.9163351800000001,20,0.9523809523809523,0,9,0,True
+development,1981,Box,Both,"[511, 986, 929, 1050]","Smart Mobile, Smooth Life",WienerThenEnhance,WienerThenEnhance,OBR SLT,0.234243965,1.40546379,17,0.8095238095238095,0,9,0,True
+development,1981,Box,Both,"[511, 986, 929, 1050]","Smart Mobile, Smooth Life",EnhanceThenRL,EnhanceThenRL,"Smart htobite, Smooth Life",0.7625783690909089,16.776724119999997,3,0.14285714285714285,0,9,0,True
+development,1981,Box,Both,"[511, 986, 929, 1050]","Smart Mobile, Smooth Life",RLThenEnhance,RLThenEnhance,"Smart htobite, Smooth Life",0.8467543313636363,18.62859529,3,0.14285714285714285,0,9,0,True
+development,1981,Box,Both,"[511, 986, 929, 1050]","Smart Mobile, Smooth Life",MSRCRThenWiener,MSRCRThenWiener,HAVahhe sass ease ro Suan,0.07390391047619047,1.55198212,19,0.9047619047619048,0,9,0,True
+development,1981,Box,Both,"[511, 986, 929, 1050]","Smart Mobile, Smooth Life",Polarity,Polarity,"Smart Mobile, Smooth Life",0.9229454033333333,19.38185347,0,0.0,1,9,0,True
+development,1981,Box,Both,"[511, 986, 929, 1050]","Smart Mobile, Smooth Life",Mean,EnhanceOnly,"Smart Mobile, Smooth Life",0.9675310495238095,20.31815204,0,0.0,1,9,0,True
+development,1981,Box,Both,"[511, 986, 929, 1050]","Smart Mobile, Smooth Life",Coverage,EnhanceOnly,"Smart Mobile, Smooth Life",0.9675310495238095,20.31815204,0,0.0,1,9,0,True
+development,1981,Box,Both,"[511, 986, 929, 1050]","Smart Mobile, Smooth Life",Fallback,Input,"Smart Mobile, Smooth Life",0.9179406976190476,19.27675465,0,0.0,1,9,0,True
+development,1982,Case,Bright,"[611, 1041, 937, 1097]",Sony Honda Mobility,Input,Input,Sony Honda Mobility,0.962886438235294,16.369069449999998,0,0.0,1,9,150,True
+development,1982,Case,Bright,"[611, 1041, 937, 1097]",Sony Honda Mobility,EnhanceOnly,EnhanceOnly,Sony Honda Mobility,0.9625771147058825,16.36381095,0,0.0,1,9,150,True
+development,1982,Case,Bright,"[611, 1041, 937, 1097]",Sony Honda Mobility,EnhanceThenWiener,EnhanceThenWiener,RRR,0.44055962,1.32167886,17,1.0,0,9,150,True
+development,1982,Case,Bright,"[611, 1041, 937, 1097]",Sony Honda Mobility,WienerThenEnhance,WienerThenEnhance,RWI,0.29899895000000004,0.8969968500000001,16,0.9411764705882353,0,9,150,True
+development,1982,Case,Bright,"[611, 1041, 937, 1097]",Sony Honda Mobility,EnhanceThenRL,EnhanceThenRL,Sony Honus Wadility:,0.3360407788235294,5.71269324,5,0.29411764705882354,0,9,150,True
+development,1982,Case,Bright,"[611, 1041, 937, 1097]",Sony Honda Mobility,RLThenEnhance,RLThenEnhance,Sony Honia hiobility,0.33289810000000003,5.9921658,3,0.17647058823529413,0,9,150,True
+development,1982,Case,Bright,"[611, 1041, 937, 1097]",Sony Honda Mobility,MSRCRThenWiener,MSRCRThenWiener,,0.0,0,17,1.0,0,9,150,True
+development,1982,Case,Bright,"[611, 1041, 937, 1097]",Sony Honda Mobility,Polarity,Polarity,Sony Honda Mobility,0.9639374841176471,16.38693723,0,0.0,1,9,150,True
+development,1982,Case,Bright,"[611, 1041, 937, 1097]",Sony Honda Mobility,Mean,Input,Sony Honda Mobility,0.962886438235294,16.369069449999998,0,0.0,1,9,150,True
+development,1982,Case,Bright,"[611, 1041, 937, 1097]",Sony Honda Mobility,Coverage,Input,Sony Honda Mobility,0.962886438235294,16.369069449999998,0,0.0,1,9,150,True
+development,1982,Case,Bright,"[611, 1041, 937, 1097]",Sony Honda Mobility,Fallback,Input,Sony Honda Mobility,0.962886438235294,16.369069449999998,0,0.0,1,9,150,True
+development,1994,Case,Blur,"[677, 961, 1002, 1016]",Sony Honda Mobility,Input,Input,Sery Honds Wobiity,0.61260693,9.80171088,5,0.29411764705882354,0,9,120,True
+development,1994,Case,Blur,"[677, 961, 1002, 1016]",Sony Honda Mobility,EnhanceOnly,EnhanceOnly,Sery Honda Mobility,0.4583733829411765,7.792347510000001,2,0.11764705882352941,0,9,120,True
+development,1994,Case,Blur,"[677, 961, 1002, 1016]",Sony Honda Mobility,EnhanceThenWiener,EnhanceThenWiener,,0.0,0,17,1.0,0,9,120,True
+development,1994,Case,Blur,"[677, 961, 1002, 1016]",Sony Honda Mobility,WienerThenEnhance,WienerThenEnhance,—— ——— — Se,0.33582375,0.6716475,16,0.9411764705882353,0,9,120,True
+development,1994,Case,Blur,"[677, 961, 1002, 1016]",Sony Honda Mobility,EnhanceThenRL,EnhanceThenRL,,0.0,0,17,1.0,0,9,120,True
+development,1994,Case,Blur,"[677, 961, 1002, 1016]",Sony Honda Mobility,RLThenEnhance,RLThenEnhance,,0.0,0,17,1.0,0,9,120,True
+development,1994,Case,Blur,"[677, 961, 1002, 1016]",Sony Honda Mobility,MSRCRThenWiener,MSRCRThenWiener,,0.0,0,17,1.0,0,9,120,True
+development,1994,Case,Blur,"[677, 961, 1002, 1016]",Sony Honda Mobility,Polarity,Polarity,Sery Honds Wobiity,0.61260693,9.80171088,5,0.29411764705882354,0,9,120,True
+development,1994,Case,Blur,"[677, 961, 1002, 1016]",Sony Honda Mobility,Mean,Input,Sery Honds Wobiity,0.61260693,9.80171088,5,0.29411764705882354,0,9,120,True
+development,1994,Case,Blur,"[677, 961, 1002, 1016]",Sony Honda Mobility,Coverage,Input,Sery Honds Wobiity,0.61260693,9.80171088,5,0.29411764705882354,0,9,120,True
+development,1994,Case,Blur,"[677, 961, 1002, 1016]",Sony Honda Mobility,Fallback,Input,Sery Honds Wobiity,0.61260693,9.80171088,5,0.29411764705882354,0,9,120,True
+development,2002,Case,Dim,"[583, 1041, 919, 1097]",Sony Honda Mobility,Input,Input,Sony Honda Mobility,0.9552470711764706,16.23920021,0,0.0,1,9,0,True
+development,2002,Case,Dim,"[583, 1041, 919, 1097]",Sony Honda Mobility,EnhanceOnly,EnhanceOnly,Sony Honda Mobility,0.9597643088235293,16.31599325,0,0.0,1,9,0,True
+development,2002,Case,Dim,"[583, 1041, 919, 1097]",Sony Honda Mobility,EnhanceThenWiener,EnhanceThenWiener,isseaesan yyy CnAA RANT EANADNEL,0.0008126285714285714,0.0227536,23,1.3529411764705883,0,9,0,True
+development,2002,Case,Dim,"[583, 1041, 919, 1097]",Sony Honda Mobility,WienerThenEnhance,WienerThenEnhance,ssSeapaayyy UN nae AULT NEL?,0.047473966956521736,1.0919012399999999,19,1.1176470588235294,0,9,0,True
+development,2002,Case,Dim,"[583, 1041, 919, 1097]",Sony Honda Mobility,EnhanceThenRL,EnhanceThenRL,Sony Honda Ilobilily,0.47321013944444446,8.51778251,3,0.17647058823529413,0,9,0,True
+development,2002,Case,Dim,"[583, 1041, 919, 1097]",Sony Honda Mobility,RLThenEnhance,RLThenEnhance,Sony Hondas Jilodilily,0.373448441,7.468968820000001,6,0.35294117647058826,0,9,0,True
+development,2002,Case,Dim,"[583, 1041, 919, 1097]",Sony Honda Mobility,MSRCRThenWiener,MSRCRThenWiener,PROPIONATE,0.0,0.0,13,0.7647058823529411,0,9,0,True
+development,2002,Case,Dim,"[583, 1041, 919, 1097]",Sony Honda Mobility,Polarity,Polarity,Sony Honda Mobility,0.9636528729411765,16.38209884,0,0.0,1,9,0,True
+development,2002,Case,Dim,"[583, 1041, 919, 1097]",Sony Honda Mobility,Mean,EnhanceOnly,Sony Honda Mobility,0.9597643088235293,16.31599325,0,0.0,1,9,0,True
+development,2002,Case,Dim,"[583, 1041, 919, 1097]",Sony Honda Mobility,Coverage,EnhanceOnly,Sony Honda Mobility,0.9597643088235293,16.31599325,0,0.0,1,9,0,True
+development,2002,Case,Dim,"[583, 1041, 919, 1097]",Sony Honda Mobility,Fallback,Input,Sony Honda Mobility,0.9552470711764706,16.23920021,0,0.0,1,9,0,True
+development,2034,Case,Both,"[649, 1045, 950, 1096]",Sony Honda Mobility,Input,Input,Sony Honda Mobility,0.9211508894117647,15.65956512,0,0.0,1,9,90,True
+development,2034,Case,Both,"[649, 1045, 950, 1096]",Sony Honda Mobility,EnhanceOnly,EnhanceOnly,Sony Honda Mobility,0.9317191211764706,15.83922506,0,0.0,1,9,90,True
+development,2034,Case,Both,"[649, 1045, 950, 1096]",Sony Honda Mobility,EnhanceThenWiener,EnhanceThenWiener,,0.0,0,17,1.0,0,9,90,True
+development,2034,Case,Both,"[649, 1045, 950, 1096]",Sony Honda Mobility,WienerThenEnhance,WienerThenEnhance,,0.0,0,17,1.0,0,9,90,True
+development,2034,Case,Both,"[649, 1045, 950, 1096]",Sony Honda Mobility,EnhanceThenRL,EnhanceThenRL,Doery Monts Moteey,0.153267079375,2.45227327,11,0.6470588235294118,0,9,90,True
+development,2034,Case,Both,"[649, 1045, 950, 1096]",Sony Honda Mobility,RLThenEnhance,RLThenEnhance,Bosry Moncs Mebsay,0.102327109375,1.63723375,11,0.6470588235294118,0,9,90,True
+development,2034,Case,Both,"[649, 1045, 950, 1096]",Sony Honda Mobility,MSRCRThenWiener,MSRCRThenWiener,,0.0,0,17,1.0,0,9,90,True
+development,2034,Case,Both,"[649, 1045, 950, 1096]",Sony Honda Mobility,Polarity,Polarity,Sony Honda Mobility,0.9042388029411764,15.372059649999999,0,0.0,1,9,90,True
+development,2034,Case,Both,"[649, 1045, 950, 1096]",Sony Honda Mobility,Mean,EnhanceOnly,Sony Honda Mobility,0.9317191211764706,15.83922506,0,0.0,1,9,90,True
+development,2034,Case,Both,"[649, 1045, 950, 1096]",Sony Honda Mobility,Coverage,EnhanceOnly,Sony Honda Mobility,0.9317191211764706,15.83922506,0,0.0,1,9,90,True
+development,2034,Case,Both,"[649, 1045, 950, 1096]",Sony Honda Mobility,Fallback,Input,Sony Honda Mobility,0.9211508894117647,15.65956512,0,0.0,1,9,90,True
+test,2176,Leads,Bright,"[752, 894, 1040, 951]",GOLD LEADS,Input,Input,GOLD U=A0s:,0.46302719000000003,3.7042175200000003,3,0.3333333333333333,0,9,0,True
+test,2176,Leads,Bright,"[752, 894, 1040, 951]",GOLD LEADS,EnhanceOnly,EnhanceOnly,GOLD U=A0s:,0.45093502,3.60748016,3,0.3333333333333333,0,9,0,True
+test,2176,Leads,Bright,"[752, 894, 1040, 951]",GOLD LEADS,EnhanceThenWiener,EnhanceThenWiener,ACCUSAM,0.0,0.0,8,0.8888888888888888,0,9,0,True
+test,2176,Leads,Bright,"[752, 894, 1040, 951]",GOLD LEADS,WienerThenEnhance,WienerThenEnhance,ECU SaS ssi,0.041289519999999996,0.37160568,9,1.0,0,9,0,True
+test,2176,Leads,Bright,"[752, 894, 1040, 951]",GOLD LEADS,EnhanceThenRL,EnhanceThenRL,GOD ness;,0.24917509428571427,1.74422566,4,0.4444444444444444,0,9,0,True
+test,2176,Leads,Bright,"[752, 894, 1040, 951]",GOLD LEADS,RLThenEnhance,RLThenEnhance,COND) AOS;,0.3105612214285714,2.17392855,5,0.5555555555555556,0,9,0,True
+test,2176,Leads,Bright,"[752, 894, 1040, 951]",GOLD LEADS,MSRCRThenWiener,MSRCRThenWiener,LCN NN sa uss,0.24389661299999998,2.43896613,8,0.8888888888888888,0,9,0,True
+test,2176,Leads,Bright,"[752, 894, 1040, 951]",GOLD LEADS,Polarity,Polarity,GOLD U=A0s:,0.46410484500000004,3.7128387600000003,3,0.3333333333333333,0,9,0,True
+test,2176,Leads,Bright,"[752, 894, 1040, 951]",GOLD LEADS,Mean,Input,GOLD U=A0s:,0.46302719000000003,3.7042175200000003,3,0.3333333333333333,0,9,0,True
+test,2176,Leads,Bright,"[752, 894, 1040, 951]",GOLD LEADS,Coverage,Input,GOLD U=A0s:,0.46302719000000003,3.7042175200000003,3,0.3333333333333333,0,9,0,True
+test,2176,Leads,Bright,"[752, 894, 1040, 951]",GOLD LEADS,Fallback,Input,GOLD U=A0s:,0.46302719000000003,3.7042175200000003,3,0.3333333333333333,0,9,0,True
+test,2179,Leads,Blur,"[771, 909, 1065, 971]",GOLD LEADS,Input,Input,"GOLD W405""",0.59067173,4.72537384,5,0.5555555555555556,0,9,0,True
+test,2179,Leads,Blur,"[771, 909, 1065, 971]",GOLD LEADS,EnhanceOnly,EnhanceOnly,GOLD UAos,0.45659752,3.65278016,3,0.3333333333333333,0,9,0,True
+test,2179,Leads,Blur,"[771, 909, 1065, 971]",GOLD LEADS,EnhanceThenWiener,EnhanceThenWiener,CCT Nase,0.09580169714285715,0.67061188,8,0.8888888888888888,0,9,0,True
+test,2179,Leads,Blur,"[771, 909, 1065, 971]",GOLD LEADS,WienerThenEnhance,WienerThenEnhance,{CRAIC ieee,0.12203872777777779,1.09834855,9,1.0,0,9,0,True
+test,2179,Leads,Blur,"[771, 909, 1065, 971]",GOLD LEADS,EnhanceThenRL,EnhanceThenRL,GOD) 105),0.195550385,1.17330231,6,0.6666666666666666,0,9,0,True
+test,2179,Leads,Blur,"[771, 909, 1065, 971]",GOLD LEADS,RLThenEnhance,RLThenEnhance,GOD uO;,0.026240843999999996,0.13120421999999998,6,0.6666666666666666,0,9,0,True
+test,2179,Leads,Blur,"[771, 909, 1065, 971]",GOLD LEADS,MSRCRThenWiener,MSRCRThenWiener,,0.0,0,9,1.0,0,9,0,True
+test,2179,Leads,Blur,"[771, 909, 1065, 971]",GOLD LEADS,Polarity,Polarity,GOLD LAs:,0.6542103142857144,4.5794722000000005,2,0.2222222222222222,0,9,0,True
+test,2179,Leads,Blur,"[771, 909, 1065, 971]",GOLD LEADS,Mean,Input,"GOLD W405""",0.59067173,4.72537384,5,0.5555555555555556,0,9,0,True
+test,2179,Leads,Blur,"[771, 909, 1065, 971]",GOLD LEADS,Coverage,Input,"GOLD W405""",0.59067173,4.72537384,5,0.5555555555555556,0,9,0,True
+test,2179,Leads,Blur,"[771, 909, 1065, 971]",GOLD LEADS,Fallback,Input,"GOLD W405""",0.59067173,4.72537384,5,0.5555555555555556,0,9,0,True
+test,2184,Leads,Dim,"[743, 935, 1027, 995]",GOLD LEADS,Input,Input,FOLD U2A08°,0.17701246666666667,1.5931122,5,0.5555555555555556,0,9,0,True
+test,2184,Leads,Dim,"[743, 935, 1027, 995]",GOLD LEADS,EnhanceOnly,EnhanceOnly,GOLD U240s,0.4138044888888889,3.7242404,4,0.4444444444444444,0,9,0,True
+test,2184,Leads,Dim,"[743, 935, 1027, 995]",GOLD LEADS,EnhanceThenWiener,EnhanceThenWiener,{AUC NG SaS sss,0.18578717181818183,2.04365889,9,1.0,0,9,0,True
+test,2184,Leads,Dim,"[743, 935, 1027, 995]",GOLD LEADS,WienerThenEnhance,WienerThenEnhance,{AIS 3,0.0876209825,0.35048393,8,0.8888888888888888,0,9,0,True
+test,2184,Leads,Dim,"[743, 935, 1027, 995]",GOLD LEADS,EnhanceThenRL,EnhanceThenRL,GOLD uso:,0.39892691428571425,2.7924884,5,0.5555555555555556,0,9,0,True
+test,2184,Leads,Dim,"[743, 935, 1027, 995]",GOLD LEADS,RLThenEnhance,RLThenEnhance,GOLD uso:,0.30300674285714285,2.1210472,5,0.5555555555555556,0,9,0,True
+test,2184,Leads,Dim,"[743, 935, 1027, 995]",GOLD LEADS,MSRCRThenWiener,MSRCRThenWiener,{OST Nses sss,0.163782027,1.63782027,8,0.8888888888888888,0,9,0,True
+test,2184,Leads,Dim,"[743, 935, 1027, 995]",GOLD LEADS,Polarity,Polarity,FOLD UzA08°,0.19399134222222222,1.74592208,5,0.5555555555555556,0,9,0,True
+test,2184,Leads,Dim,"[743, 935, 1027, 995]",GOLD LEADS,Mean,EnhanceOnly,GOLD U240s,0.4138044888888889,3.7242404,4,0.4444444444444444,0,9,0,True
+test,2184,Leads,Dim,"[743, 935, 1027, 995]",GOLD LEADS,Coverage,EnhanceOnly,GOLD U240s,0.4138044888888889,3.7242404,4,0.4444444444444444,0,9,0,True
+test,2184,Leads,Dim,"[743, 935, 1027, 995]",GOLD LEADS,Fallback,Input,FOLD U2A08°,0.17701246666666667,1.5931122,5,0.5555555555555556,0,9,0,True
+test,2187,Leads,Both,"[680, 924, 955, 978]",GOLD LEADS,Input,Input,GOLD ta,0.65949707,3.95698242,4,0.4444444444444444,0,9,120,True
+test,2187,Leads,Both,"[680, 924, 955, 978]",GOLD LEADS,EnhanceOnly,EnhanceOnly,,0.0,0,9,1.0,0,9,120,True
+test,2187,Leads,Both,"[680, 924, 955, 978]",GOLD LEADS,EnhanceThenWiener,EnhanceThenWiener,,0.0,0,9,1.0,0,9,120,True
+test,2187,Leads,Both,"[680, 924, 955, 978]",GOLD LEADS,WienerThenEnhance,WienerThenEnhance,geote Sh =,0.022548588571428572,0.15784012,7,0.7777777777777778,0,9,120,True
+test,2187,Leads,Both,"[680, 924, 955, 978]",GOLD LEADS,EnhanceThenRL,EnhanceThenRL,,0.0,0,9,1.0,0,9,120,True
+test,2187,Leads,Both,"[680, 924, 955, 978]",GOLD LEADS,RLThenEnhance,RLThenEnhance,,0.0,0,9,1.0,0,9,120,True
+test,2187,Leads,Both,"[680, 924, 955, 978]",GOLD LEADS,MSRCRThenWiener,MSRCRThenWiener,,0.0,0,9,1.0,0,9,120,True
+test,2187,Leads,Both,"[680, 924, 955, 978]",GOLD LEADS,Polarity,Polarity,GOLD a>,0.807159374,4.03579687,4,0.4444444444444444,0,9,120,True
+test,2187,Leads,Both,"[680, 924, 955, 978]",GOLD LEADS,Mean,Input,GOLD ta,0.65949707,3.95698242,4,0.4444444444444444,0,9,120,True
+test,2187,Leads,Both,"[680, 924, 955, 978]",GOLD LEADS,Coverage,Input,GOLD ta,0.65949707,3.95698242,4,0.4444444444444444,0,9,120,True
+test,2187,Leads,Both,"[680, 924, 955, 978]",GOLD LEADS,Fallback,Input,GOLD ta,0.65949707,3.95698242,4,0.4444444444444444,0,9,120,True
+test,2188,AirTag,Bright,"[659, 726, 881, 825]",AirTag,Input,Input,Airlag,0.42882445999999996,2.5729467599999998,1,0.16666666666666666,0,9,60,False
+test,2188,AirTag,Bright,"[659, 726, 881, 825]",AirTag,EnhanceOnly,EnhanceOnly,AirTag,0.43416946000000006,2.6050167600000003,0,0.0,1,9,60,False
+test,2188,AirTag,Bright,"[659, 726, 881, 825]",AirTag,EnhanceThenWiener,EnhanceThenWiener,,0.0,0,6,1.0,0,9,60,False
+test,2188,AirTag,Bright,"[659, 726, 881, 825]",AirTag,WienerThenEnhance,WienerThenEnhance,,0.0,0,6,1.0,0,9,60,False
+test,2188,AirTag,Bright,"[659, 726, 881, 825]",AirTag,EnhanceThenRL,EnhanceThenRL,Airlag,0.28170212,1.6902127200000001,1,0.16666666666666666,0,9,60,False
+test,2188,AirTag,Bright,"[659, 726, 881, 825]",AirTag,RLThenEnhance,RLThenEnhance,AirTag,0.6802413900000001,4.081448340000001,0,0.0,1,9,60,False
+test,2188,AirTag,Bright,"[659, 726, 881, 825]",AirTag,MSRCRThenWiener,MSRCRThenWiener,"Aes,",0.35700821,1.07102463,5,0.8333333333333334,0,9,60,False
+test,2188,AirTag,Bright,"[659, 726, 881, 825]",AirTag,Polarity,Polarity,Airlag,0.42882445999999996,2.5729467599999998,1,0.16666666666666666,0,9,60,False
+test,2188,AirTag,Bright,"[659, 726, 881, 825]",AirTag,Mean,RLThenEnhance,AirTag,0.6802413900000001,4.081448340000001,0,0.0,1,9,60,False
+test,2188,AirTag,Bright,"[659, 726, 881, 825]",AirTag,Coverage,RLThenEnhance,AirTag,0.6802413900000001,4.081448340000001,0,0.0,1,9,60,False
+test,2188,AirTag,Bright,"[659, 726, 881, 825]",AirTag,Fallback,Input,Airlag,0.42882445999999996,2.5729467599999998,1,0.16666666666666666,0,9,60,False
+test,2190,AirTag,Blur,"[666, 713, 888, 811]",AirTag,Input,Input,AirTag,0.7402574199999999,4.44154452,0,0.0,1,9,90,False
+test,2190,AirTag,Blur,"[666, 713, 888, 811]",AirTag,EnhanceOnly,EnhanceOnly,AirTag,0.38754391,2.32526346,0,0.0,1,9,90,False
+test,2190,AirTag,Blur,"[666, 713, 888, 811]",AirTag,EnhanceThenWiener,EnhanceThenWiener,,0.0,0,6,1.0,0,9,90,False
+test,2190,AirTag,Blur,"[666, 713, 888, 811]",AirTag,WienerThenEnhance,WienerThenEnhance,B=,0.0,0.0,6,1.0,0,9,90,False
+test,2190,AirTag,Blur,"[666, 713, 888, 811]",AirTag,EnhanceThenRL,EnhanceThenRL,,0.0,0,6,1.0,0,9,90,False
+test,2190,AirTag,Blur,"[666, 713, 888, 811]",AirTag,RLThenEnhance,RLThenEnhance,,0.0,0,6,1.0,0,9,90,False
+test,2190,AirTag,Blur,"[666, 713, 888, 811]",AirTag,MSRCRThenWiener,MSRCRThenWiener,=~ es,0.21471481,0.42942962,6,1.0,0,9,90,False
+test,2190,AirTag,Blur,"[666, 713, 888, 811]",AirTag,Polarity,Polarity,AirTag,0.7402574199999999,4.44154452,0,0.0,1,9,90,False
+test,2190,AirTag,Blur,"[666, 713, 888, 811]",AirTag,Mean,Input,AirTag,0.7402574199999999,4.44154452,0,0.0,1,9,90,False
+test,2190,AirTag,Blur,"[666, 713, 888, 811]",AirTag,Coverage,Input,AirTag,0.7402574199999999,4.44154452,0,0.0,1,9,90,False
+test,2190,AirTag,Blur,"[666, 713, 888, 811]",AirTag,Fallback,Input,AirTag,0.7402574199999999,4.44154452,0,0.0,1,9,90,False
+test,2197,AirTag,Dim,"[637, 769, 845, 864]",AirTag,Input,Input,AirTag,0.9250416599999999,5.5502499599999995,0,0.0,1,9,60,False
+test,2197,AirTag,Dim,"[637, 769, 845, 864]",AirTag,EnhanceOnly,EnhanceOnly,AirTag,0.91617149,5.49702894,0,0.0,1,9,60,False
+test,2197,AirTag,Dim,"[637, 769, 845, 864]",AirTag,EnhanceThenWiener,EnhanceThenWiener,,0.0,0,6,1.0,0,9,60,False
+test,2197,AirTag,Dim,"[637, 769, 845, 864]",AirTag,WienerThenEnhance,WienerThenEnhance,,0.0,0,6,1.0,0,9,60,False
+test,2197,AirTag,Dim,"[637, 769, 845, 864]",AirTag,EnhanceThenRL,EnhanceThenRL,AirTag,0.59924133,3.5954479800000003,0,0.0,1,9,60,False
+test,2197,AirTag,Dim,"[637, 769, 845, 864]",AirTag,RLThenEnhance,RLThenEnhance,Airtag,0.17523178000000003,1.0513906800000001,0,0.0,1,9,60,False
+test,2197,AirTag,Dim,"[637, 769, 845, 864]",AirTag,MSRCRThenWiener,MSRCRThenWiener,BES,0.41460072,1.24380216,6,1.0,0,9,60,False
+test,2197,AirTag,Dim,"[637, 769, 845, 864]",AirTag,Polarity,Polarity,AirTag,0.9250416599999999,5.5502499599999995,0,0.0,1,9,60,False
+test,2197,AirTag,Dim,"[637, 769, 845, 864]",AirTag,Mean,Input,AirTag,0.9250416599999999,5.5502499599999995,0,0.0,1,9,60,False
+test,2197,AirTag,Dim,"[637, 769, 845, 864]",AirTag,Coverage,Input,AirTag,0.9250416599999999,5.5502499599999995,0,0.0,1,9,60,False
+test,2197,AirTag,Dim,"[637, 769, 845, 864]",AirTag,Fallback,Input,AirTag,0.9250416599999999,5.5502499599999995,0,0.0,1,9,60,False
+test,2200,AirTag,Both,"[580, 741, 794, 838]",AirTag,Input,Input,Arise,0.5368618000000001,2.6843090000000003,4,0.6666666666666666,0,9,90,True
+test,2200,AirTag,Both,"[580, 741, 794, 838]",AirTag,EnhanceOnly,EnhanceOnly,Arise,0.32997887,1.6498943499999998,4,0.6666666666666666,0,9,90,True
+test,2200,AirTag,Both,"[580, 741, 794, 838]",AirTag,EnhanceThenWiener,EnhanceThenWiener,,0.0,0,6,1.0,0,9,90,True
+test,2200,AirTag,Both,"[580, 741, 794, 838]",AirTag,WienerThenEnhance,WienerThenEnhance,,0.0,0,6,1.0,0,9,90,True
+test,2200,AirTag,Both,"[580, 741, 794, 838]",AirTag,EnhanceThenRL,EnhanceThenRL,alts,0.38497292,1.53989168,4,0.6666666666666666,0,9,90,True
+test,2200,AirTag,Both,"[580, 741, 794, 838]",AirTag,RLThenEnhance,RLThenEnhance,alts,0.24916771000000001,0.9966708400000001,4,0.6666666666666666,0,9,90,True
+test,2200,AirTag,Both,"[580, 741, 794, 838]",AirTag,MSRCRThenWiener,MSRCRThenWiener,B==sS — ———,0.0,0.0,6,1.0,0,9,90,True
+test,2200,AirTag,Both,"[580, 741, 794, 838]",AirTag,Polarity,Polarity,Arise,0.53596424,2.6798212,4,0.6666666666666666,0,9,90,True
+test,2200,AirTag,Both,"[580, 741, 794, 838]",AirTag,Mean,Input,Arise,0.5368618000000001,2.6843090000000003,4,0.6666666666666666,0,9,90,True
+test,2200,AirTag,Both,"[580, 741, 794, 838]",AirTag,Coverage,Input,Arise,0.5368618000000001,2.6843090000000003,4,0.6666666666666666,0,9,90,True
+test,2200,AirTag,Both,"[580, 741, 794, 838]",AirTag,Fallback,Input,Arise,0.5368618000000001,2.6843090000000003,4,0.6666666666666666,0,9,90,True
+test,2202,Wipes,Bright,"[485, 915, 971, 1004]",75% Alcohol Wipes,Input,Input,75% Alcohol Wipes,0.9495889242857143,13.29424494,0,0.0,1,9,0,False
+test,2202,Wipes,Bright,"[485, 915, 971, 1004]",75% Alcohol Wipes,EnhanceOnly,EnhanceOnly,75% Alcohol Wipes,0.9455453042857143,13.23763426,0,0.0,1,9,0,False
+test,2202,Wipes,Bright,"[485, 915, 971, 1004]",75% Alcohol Wipes,EnhanceThenWiener,EnhanceThenWiener,,0.0,0,14,1.0,0,9,0,False
+test,2202,Wipes,Bright,"[485, 915, 971, 1004]",75% Alcohol Wipes,WienerThenEnhance,WienerThenEnhance,DS Te Moco ies:,0.17954544545454548,1.9749999000000003,9,0.6428571428571429,0,9,0,False
+test,2202,Wipes,Bright,"[485, 915, 971, 1004]",75% Alcohol Wipes,EnhanceThenRL,EnhanceThenRL,75%s Micohol Wines,0.32197143666666667,4.82957155,4,0.2857142857142857,0,9,0,False
+test,2202,Wipes,Bright,"[485, 915, 971, 1004]",75% Alcohol Wipes,RLThenEnhance,RLThenEnhance,757%o Mcohol Wines,0.5812953013333334,8.71942952,4,0.2857142857142857,0,9,0,False
+test,2202,Wipes,Bright,"[485, 915, 971, 1004]",75% Alcohol Wipes,MSRCRThenWiener,MSRCRThenWiener,TDS Ts MC ONRT NOE Nie:,0.23735513000000003,4.0350372100000005,14,1.0,0,9,0,False
+test,2202,Wipes,Bright,"[485, 915, 971, 1004]",75% Alcohol Wipes,Polarity,Polarity,75% Alcohol Wipes,0.9495889242857143,13.29424494,0,0.0,1,9,0,False
+test,2202,Wipes,Bright,"[485, 915, 971, 1004]",75% Alcohol Wipes,Mean,Input,75% Alcohol Wipes,0.9495889242857143,13.29424494,0,0.0,1,9,0,False
+test,2202,Wipes,Bright,"[485, 915, 971, 1004]",75% Alcohol Wipes,Coverage,Input,75% Alcohol Wipes,0.9495889242857143,13.29424494,0,0.0,1,9,0,False
+test,2202,Wipes,Bright,"[485, 915, 971, 1004]",75% Alcohol Wipes,Fallback,Input,75% Alcohol Wipes,0.9495889242857143,13.29424494,0,0.0,1,9,0,False
+test,2205,Wipes,Blur,"[492, 935, 988, 1022]",75% Alcohol Wipes,Input,Input,75% Alcohol Wipes,0.8188917242857142,11.46448414,0,0.0,1,9,30,False
+test,2205,Wipes,Blur,"[492, 935, 988, 1022]",75% Alcohol Wipes,EnhanceOnly,EnhanceOnly,75% Alcohol Wipes,0.796892232857143,11.156491260000001,0,0.0,1,9,30,False
+test,2205,Wipes,Blur,"[492, 935, 988, 1022]",75% Alcohol Wipes,EnhanceThenWiener,EnhanceThenWiener,Vs coo) Wives,0.578763547,5.78763547,7,0.5,0,9,30,False
+test,2205,Wipes,Blur,"[492, 935, 988, 1022]",75% Alcohol Wipes,WienerThenEnhance,WienerThenEnhance,,0.0,0,14,1.0,0,9,30,False
+test,2205,Wipes,Blur,"[492, 935, 988, 1022]",75% Alcohol Wipes,EnhanceThenRL,EnhanceThenRL,75% bicohol Wipes,0.5085105907142856,7.119148269999999,2,0.14285714285714285,0,9,30,False
+test,2205,Wipes,Blur,"[492, 935, 988, 1022]",75% Alcohol Wipes,RLThenEnhance,RLThenEnhance,75% Kcohol Wines,0.47423705923076925,6.1650817700000005,3,0.21428571428571427,0,9,30,False
+test,2205,Wipes,Blur,"[492, 935, 988, 1022]",75% Alcohol Wipes,MSRCRThenWiener,MSRCRThenWiener,G7 esol Wises,0.4574723327272727,5.03219566,8,0.5714285714285714,0,9,30,False
+test,2205,Wipes,Blur,"[492, 935, 988, 1022]",75% Alcohol Wipes,Polarity,Polarity,75% Alcohol Wipes,0.8188917242857142,11.46448414,0,0.0,1,9,30,False
+test,2205,Wipes,Blur,"[492, 935, 988, 1022]",75% Alcohol Wipes,Mean,Input,75% Alcohol Wipes,0.8188917242857142,11.46448414,0,0.0,1,9,30,False
+test,2205,Wipes,Blur,"[492, 935, 988, 1022]",75% Alcohol Wipes,Coverage,Input,75% Alcohol Wipes,0.8188917242857142,11.46448414,0,0.0,1,9,30,False
+test,2205,Wipes,Blur,"[492, 935, 988, 1022]",75% Alcohol Wipes,Fallback,Input,75% Alcohol Wipes,0.8188917242857142,11.46448414,0,0.0,1,9,30,False
+test,2215,Wipes,Dim,"[505, 950, 993, 1039]",75% Alcohol Wipes,Input,Input,75% Alcohol Wipes,0.9323989635714284,13.053585489999998,0,0.0,1,9,0,False
+test,2215,Wipes,Dim,"[505, 950, 993, 1039]",75% Alcohol Wipes,EnhanceOnly,EnhanceOnly,75% Alcohol Wipes,0.8532125414285715,11.944975580000001,0,0.0,1,9,0,False
+test,2215,Wipes,Dim,"[505, 950, 993, 1039]",75% Alcohol Wipes,EnhanceThenWiener,EnhanceThenWiener,TTS As Moone iwiges,0.294605353125,4.71368565,10,0.7142857142857143,0,9,0,False
+test,2215,Wipes,Dim,"[505, 950, 993, 1039]",75% Alcohol Wipes,WienerThenEnhance,WienerThenEnhance,TTS Za soos wines:,0.3065981721428571,4.29237441,9,0.6428571428571429,0,9,0,False
+test,2215,Wipes,Dim,"[505, 950, 993, 1039]",75% Alcohol Wipes,EnhanceThenRL,EnhanceThenRL,T5%Meohol Wines,0.2853174961538461,3.7091274499999995,5,0.35714285714285715,0,9,0,False
+test,2215,Wipes,Dim,"[505, 950, 993, 1039]",75% Alcohol Wipes,RLThenEnhance,RLThenEnhance,T5V%oMecohor Wines,0.243041253125,3.88866005,7,0.5,0,9,0,False
+test,2215,Wipes,Dim,"[505, 950, 993, 1039]",75% Alcohol Wipes,MSRCRThenWiener,MSRCRThenWiener,TS As NGA Mies,0.2894736190909091,3.18420981,10,0.7142857142857143,0,9,0,False
+test,2215,Wipes,Dim,"[505, 950, 993, 1039]",75% Alcohol Wipes,Polarity,Polarity,75% Alcohol Wipes,0.9323989635714284,13.053585489999998,0,0.0,1,9,0,False
+test,2215,Wipes,Dim,"[505, 950, 993, 1039]",75% Alcohol Wipes,Mean,Input,75% Alcohol Wipes,0.9323989635714284,13.053585489999998,0,0.0,1,9,0,False
+test,2215,Wipes,Dim,"[505, 950, 993, 1039]",75% Alcohol Wipes,Coverage,Input,75% Alcohol Wipes,0.9323989635714284,13.053585489999998,0,0.0,1,9,0,False
+test,2215,Wipes,Dim,"[505, 950, 993, 1039]",75% Alcohol Wipes,Fallback,Input,75% Alcohol Wipes,0.9323989635714284,13.053585489999998,0,0.0,1,9,0,False
+test,2216,Wipes,Both,"[562, 951, 1067, 1044]",75% Alcohol Wipes,Input,Input,75nd we,0.05244079666666667,0.31464478,10,0.7142857142857143,0,9,90,False
+test,2216,Wipes,Both,"[562, 951, 1067, 1044]",75% Alcohol Wipes,EnhanceOnly,EnhanceOnly,75nd to,0.15856236666666665,0.9513742,11,0.7857142857142857,0,9,90,False
+test,2216,Wipes,Both,"[562, 951, 1067, 1044]",75% Alcohol Wipes,EnhanceThenWiener,EnhanceThenWiener,,0.0,0,14,1.0,0,9,90,False
+test,2216,Wipes,Both,"[562, 951, 1067, 1044]",75% Alcohol Wipes,WienerThenEnhance,WienerThenEnhance,,0.0,0,14,1.0,0,9,90,False
+test,2216,Wipes,Both,"[562, 951, 1067, 1044]",75% Alcohol Wipes,EnhanceThenRL,EnhanceThenRL,,0.0,0,14,1.0,0,9,90,False
+test,2216,Wipes,Both,"[562, 951, 1067, 1044]",75% Alcohol Wipes,RLThenEnhance,RLThenEnhance,,0.0,0,14,1.0,0,9,90,False
+test,2216,Wipes,Both,"[562, 951, 1067, 1044]",75% Alcohol Wipes,MSRCRThenWiener,MSRCRThenWiener,,0.0,0,14,1.0,0,9,90,False
+test,2216,Wipes,Both,"[562, 951, 1067, 1044]",75% Alcohol Wipes,Polarity,Polarity,75nd we,0.05244079666666667,0.31464478,10,0.7142857142857143,0,9,90,False
+test,2216,Wipes,Both,"[562, 951, 1067, 1044]",75% Alcohol Wipes,Mean,EnhanceOnly,75nd to,0.15856236666666665,0.9513742,11,0.7857142857142857,0,9,90,False
+test,2216,Wipes,Both,"[562, 951, 1067, 1044]",75% Alcohol Wipes,Coverage,EnhanceOnly,75nd to,0.15856236666666665,0.9513742,11,0.7857142857142857,0,9,90,False
+test,2216,Wipes,Both,"[562, 951, 1067, 1044]",75% Alcohol Wipes,Fallback,Input,75nd we,0.05244079666666667,0.31464478,10,0.7142857142857143,0,9,90,False
+test,2235,Bottle,Bright,"[619, 960, 866, 1033]",Claritin,Input,Input,Claritin,0.64409149,5.15273192,0,0.0,1,9,150,True
+test,2235,Bottle,Bright,"[619, 960, 866, 1033]",Claritin,EnhanceOnly,EnhanceOnly,Claritin,0.6391707600000001,5.1133660800000005,0,0.0,1,9,150,True
+test,2235,Bottle,Bright,"[619, 960, 866, 1033]",Claritin,EnhanceThenWiener,EnhanceThenWiener,Canin,0.05729385,0.28646925,4,0.5,0,9,150,True
+test,2235,Bottle,Bright,"[619, 960, 866, 1033]",Claritin,WienerThenEnhance,WienerThenEnhance,,0.0,0,8,1.0,0,9,150,True
+test,2235,Bottle,Bright,"[619, 960, 866, 1033]",Claritin,EnhanceThenRL,EnhanceThenRL,Claritin,0.80975601,6.47804808,0,0.0,1,9,150,True
+test,2235,Bottle,Bright,"[619, 960, 866, 1033]",Claritin,RLThenEnhance,RLThenEnhance,Claritin,0.6799041,5.4392328,0,0.0,1,9,150,True
+test,2235,Bottle,Bright,"[619, 960, 866, 1033]",Claritin,MSRCRThenWiener,MSRCRThenWiener,Cena,0.08100403,0.32401612,7,0.875,0,9,150,True
+test,2235,Bottle,Bright,"[619, 960, 866, 1033]",Claritin,Polarity,Polarity,Claritin,0.7705011,6.1640088,0,0.0,1,9,150,True
+test,2235,Bottle,Bright,"[619, 960, 866, 1033]",Claritin,Mean,EnhanceThenRL,Claritin,0.80975601,6.47804808,0,0.0,1,9,150,True
+test,2235,Bottle,Bright,"[619, 960, 866, 1033]",Claritin,Coverage,EnhanceThenRL,Claritin,0.80975601,6.47804808,0,0.0,1,9,150,True
+test,2235,Bottle,Bright,"[619, 960, 866, 1033]",Claritin,Fallback,Input,Claritin,0.64409149,5.15273192,0,0.0,1,9,150,True
+test,2238,Bottle,Blur,"[561, 985, 791, 1054]",Claritin,Input,Input,Claritin,0.70218719,5.61749752,0,0.0,1,9,30,True
+test,2238,Bottle,Blur,"[561, 985, 791, 1054]",Claritin,EnhanceOnly,EnhanceOnly,Claritin,0.7169892900000001,5.735914320000001,0,0.0,1,9,30,True
+test,2238,Bottle,Blur,"[561, 985, 791, 1054]",Claritin,EnhanceThenWiener,EnhanceThenWiener,,0.0,0,8,1.0,0,9,30,True
+test,2238,Bottle,Blur,"[561, 985, 791, 1054]",Claritin,WienerThenEnhance,WienerThenEnhance,,0.0,0,8,1.0,0,9,30,True
+test,2238,Bottle,Blur,"[561, 985, 791, 1054]",Claritin,EnhanceThenRL,EnhanceThenRL,Cant,0.0,0.0,5,0.625,0,9,30,True
+test,2238,Bottle,Blur,"[561, 985, 791, 1054]",Claritin,RLThenEnhance,RLThenEnhance,Cant,0.0,0.0,5,0.625,0,9,30,True
+test,2238,Bottle,Blur,"[561, 985, 791, 1054]",Claritin,MSRCRThenWiener,MSRCRThenWiener,iin,0.28654648,0.85963944,5,0.625,0,9,30,True
+test,2238,Bottle,Blur,"[561, 985, 791, 1054]",Claritin,Polarity,Polarity,Claritin,0.40750114000000004,3.2600091200000003,0,0.0,1,9,30,True
+test,2238,Bottle,Blur,"[561, 985, 791, 1054]",Claritin,Mean,EnhanceOnly,Claritin,0.7169892900000001,5.735914320000001,0,0.0,1,9,30,True
+test,2238,Bottle,Blur,"[561, 985, 791, 1054]",Claritin,Coverage,EnhanceOnly,Claritin,0.7169892900000001,5.735914320000001,0,0.0,1,9,30,True
+test,2238,Bottle,Blur,"[561, 985, 791, 1054]",Claritin,Fallback,Input,Claritin,0.70218719,5.61749752,0,0.0,1,9,30,True
+test,2243,Bottle,Dim,"[607, 968, 824, 1035]",Claritin,Input,Input,Claritin,0.6784742,5.4277936,0,0.0,1,9,30,True
+test,2243,Bottle,Dim,"[607, 968, 824, 1035]",Claritin,EnhanceOnly,EnhanceOnly,Claritin,0.63433784,5.07470272,0,0.0,1,9,30,True
+test,2243,Bottle,Dim,"[607, 968, 824, 1035]",Claritin,EnhanceThenWiener,EnhanceThenWiener,,0.0,0,8,1.0,0,9,30,True
+test,2243,Bottle,Dim,"[607, 968, 824, 1035]",Claritin,WienerThenEnhance,WienerThenEnhance,"han,",0.41687247999999993,1.2506174399999999,6,0.75,0,9,30,True
+test,2243,Bottle,Dim,"[607, 968, 824, 1035]",Claritin,EnhanceThenRL,EnhanceThenRL,,0.0,0,8,1.0,0,9,30,True
+test,2243,Bottle,Dim,"[607, 968, 824, 1035]",Claritin,RLThenEnhance,RLThenEnhance,Claritin,0.26585907,2.12687256,0,0.0,1,9,30,True
+test,2243,Bottle,Dim,"[607, 968, 824, 1035]",Claritin,MSRCRThenWiener,MSRCRThenWiener,"he Ghai,",0.27093375999999997,1.62560256,7,0.875,0,9,30,True
+test,2243,Bottle,Dim,"[607, 968, 824, 1035]",Claritin,Polarity,Polarity,Claritin,0.46574158,3.72593264,0,0.0,1,9,30,True
+test,2243,Bottle,Dim,"[607, 968, 824, 1035]",Claritin,Mean,Input,Claritin,0.6784742,5.4277936,0,0.0,1,9,30,True
+test,2243,Bottle,Dim,"[607, 968, 824, 1035]",Claritin,Coverage,Input,Claritin,0.6784742,5.4277936,0,0.0,1,9,30,True
+test,2243,Bottle,Dim,"[607, 968, 824, 1035]",Claritin,Fallback,Input,Claritin,0.6784742,5.4277936,0,0.0,1,9,30,True
+test,2246,Bottle,Both,"[701, 977, 935, 1046]",Claritin,Input,Input,,0.0,0,8,1.0,0,9,30,True
+test,2246,Bottle,Both,"[701, 977, 935, 1046]",Claritin,EnhanceOnly,EnhanceOnly,,0.0,0,8,1.0,0,9,30,True
+test,2246,Bottle,Both,"[701, 977, 935, 1046]",Claritin,EnhanceThenWiener,EnhanceThenWiener,Gatti,0.43109077000000007,2.1554538500000002,5,0.625,0,9,30,True
+test,2246,Bottle,Both,"[701, 977, 935, 1046]",Claritin,WienerThenEnhance,WienerThenEnhance,agin,0.15440071,0.61760284,5,0.625,0,9,30,True
+test,2246,Bottle,Both,"[701, 977, 935, 1046]",Claritin,EnhanceThenRL,EnhanceThenRL,,0.0,0,8,1.0,0,9,30,True
+test,2246,Bottle,Both,"[701, 977, 935, 1046]",Claritin,RLThenEnhance,RLThenEnhance,,0.0,0,8,1.0,0,9,30,True
+test,2246,Bottle,Both,"[701, 977, 935, 1046]",Claritin,MSRCRThenWiener,MSRCRThenWiener,Cine hi fe,0.3389071475,2.71125718,7,0.875,0,9,30,True
+test,2246,Bottle,Both,"[701, 977, 935, 1046]",Claritin,Polarity,Polarity,,0.0,0,8,1.0,0,9,30,True
+test,2246,Bottle,Both,"[701, 977, 935, 1046]",Claritin,Mean,EnhanceThenWiener,Gatti,0.43109077000000007,2.1554538500000002,5,0.625,0,9,30,True
+test,2246,Bottle,Both,"[701, 977, 935, 1046]",Claritin,Coverage,MSRCRThenWiener,Cine hi fe,0.3389071475,2.71125718,7,0.875,0,9,30,True
+test,2246,Bottle,Both,"[701, 977, 935, 1046]",Claritin,Fallback,EnhanceThenWiener,Gatti,0.43109077000000007,2.1554538500000002,5,0.625,0,9,30,True
+test,2268,Sunstick,Bright,"[601, 980, 861, 1051]",Airy sunstick,Input,Input,ry sunstick,0.9266139499999999,9.2661395,2,0.16666666666666666,0,9,150,True
+test,2268,Sunstick,Bright,"[601, 980, 861, 1051]",Airy sunstick,EnhanceOnly,EnhanceOnly,iry sunstick,0.9147168509090909,10.06188536,1,0.08333333333333333,0,9,150,True
+test,2268,Sunstick,Bright,"[601, 980, 861, 1051]",Airy sunstick,EnhanceThenWiener,EnhanceThenWiener,‘\ + rr bs Licks Th,0.25819741636363636,2.84017158,10,0.8333333333333334,0,9,150,True
+test,2268,Sunstick,Bright,"[601, 980, 861, 1051]",Airy sunstick,WienerThenEnhance,WienerThenEnhance,\ RAST PARAS,0.14533181666666667,1.30798635,10,0.8333333333333334,0,9,150,True
+test,2268,Sunstick,Bright,"[601, 980, 861, 1051]",Airy sunstick,EnhanceThenRL,EnhanceThenRL,Ainyeunshcks,0.01051933,0.12623196,5,0.4166666666666667,0,9,150,True
+test,2268,Sunstick,Bright,"[601, 980, 861, 1051]",Airy sunstick,RLThenEnhance,RLThenEnhance,Ainy sunsticks,0.041188590769230767,0.53545168,2,0.16666666666666666,0,9,150,True
+test,2268,Sunstick,Bright,"[601, 980, 861, 1051]",Airy sunstick,MSRCRThenWiener,MSRCRThenWiener,(AERA,0.07403786,0.29615144,10,0.8333333333333334,0,9,150,True
+test,2268,Sunstick,Bright,"[601, 980, 861, 1051]",Airy sunstick,Polarity,Polarity,ry sunstick,0.9251773419999999,9.25177342,2,0.16666666666666666,0,9,150,True
+test,2268,Sunstick,Bright,"[601, 980, 861, 1051]",Airy sunstick,Mean,Input,ry sunstick,0.9266139499999999,9.2661395,2,0.16666666666666666,0,9,150,True
+test,2268,Sunstick,Bright,"[601, 980, 861, 1051]",Airy sunstick,Coverage,EnhanceOnly,iry sunstick,0.9147168509090909,10.06188536,1,0.08333333333333333,0,9,150,True
+test,2268,Sunstick,Bright,"[601, 980, 861, 1051]",Airy sunstick,Fallback,Input,ry sunstick,0.9266139499999999,9.2661395,2,0.16666666666666666,0,9,150,True
+test,2274,Sunstick,Blur,"[652, 983, 917, 1049]",Airy sunstick,Input,Input,Liry sunstick,0.7402911099999999,8.88349332,1,0.08333333333333333,0,9,60,True
+test,2274,Sunstick,Blur,"[652, 983, 917, 1049]",Airy sunstick,EnhanceOnly,EnhanceOnly,iry sunstick,0.8295379018181819,9.12491692,1,0.08333333333333333,0,9,60,True
+test,2274,Sunstick,Blur,"[652, 983, 917, 1049]",Airy sunstick,EnhanceThenWiener,EnhanceThenWiener,i pei a eet,0.27400912,2.19207296,10,0.8333333333333334,0,9,60,True
+test,2274,Sunstick,Blur,"[652, 983, 917, 1049]",Airy sunstick,WienerThenEnhance,WienerThenEnhance,,0.0,0,12,1.0,0,9,60,True
+test,2274,Sunstick,Blur,"[652, 983, 917, 1049]",Airy sunstick,EnhanceThenRL,EnhanceThenRL,,0.0,0,12,1.0,0,9,60,True
+test,2274,Sunstick,Blur,"[652, 983, 917, 1049]",Airy sunstick,RLThenEnhance,RLThenEnhance,,0.0,0,12,1.0,0,9,60,True
+test,2274,Sunstick,Blur,"[652, 983, 917, 1049]",Airy sunstick,MSRCRThenWiener,MSRCRThenWiener,,0.0,0,12,1.0,0,9,60,True
+test,2274,Sunstick,Blur,"[652, 983, 917, 1049]",Airy sunstick,Polarity,Polarity,Liry sunstick,0.67545639,8.10547668,1,0.08333333333333333,0,9,60,True
+test,2274,Sunstick,Blur,"[652, 983, 917, 1049]",Airy sunstick,Mean,EnhanceOnly,iry sunstick,0.8295379018181819,9.12491692,1,0.08333333333333333,0,9,60,True
+test,2274,Sunstick,Blur,"[652, 983, 917, 1049]",Airy sunstick,Coverage,EnhanceOnly,iry sunstick,0.8295379018181819,9.12491692,1,0.08333333333333333,0,9,60,True
+test,2274,Sunstick,Blur,"[652, 983, 917, 1049]",Airy sunstick,Fallback,Input,Liry sunstick,0.7402911099999999,8.88349332,1,0.08333333333333333,0,9,60,True
+test,2282,Sunstick,Dim,"[600, 933, 861, 991]",Airy sunstick,Input,Input,Airy sunstick,0.9181602999999999,11.0179236,0,0.0,1,9,0,True
+test,2282,Sunstick,Dim,"[600, 933, 861, 991]",Airy sunstick,EnhanceOnly,EnhanceOnly,Airy sunstick,0.92549698,11.10596376,0,0.0,1,9,0,True
+test,2282,Sunstick,Dim,"[600, 933, 861, 991]",Airy sunstick,EnhanceThenWiener,EnhanceThenWiener,RANE Sy aA NN SHEA BEA:,0.1380657788235294,2.34711824,13,1.0833333333333333,0,9,0,True
+test,2282,Sunstick,Dim,"[600, 933, 861, 991]",Airy sunstick,WienerThenEnhance,WienerThenEnhance,HAN RUNS.,0.11799309857142858,0.82595169,8,0.6666666666666666,0,9,0,True
+test,2282,Sunstick,Dim,"[600, 933, 861, 991]",Airy sunstick,EnhanceThenRL,EnhanceThenRL,Ao Sunstick,0.043557864,0.43557864,3,0.25,0,9,0,True
+test,2282,Sunstick,Dim,"[600, 933, 861, 991]",Airy sunstick,RLThenEnhance,RLThenEnhance,(Ay Sunstiak,0.0,0.0,3,0.25,0,9,0,True
+test,2282,Sunstick,Dim,"[600, 933, 861, 991]",Airy sunstick,MSRCRThenWiener,MSRCRThenWiener,HAR sya mnisteaT::,0.06976782642857142,0.97674957,9,0.75,0,9,0,True
+test,2282,Sunstick,Dim,"[600, 933, 861, 991]",Airy sunstick,Polarity,Polarity,Airy sunstick,0.9113170599999999,10.935804719999998,0,0.0,1,9,0,True
+test,2282,Sunstick,Dim,"[600, 933, 861, 991]",Airy sunstick,Mean,EnhanceOnly,Airy sunstick,0.92549698,11.10596376,0,0.0,1,9,0,True
+test,2282,Sunstick,Dim,"[600, 933, 861, 991]",Airy sunstick,Coverage,EnhanceOnly,Airy sunstick,0.92549698,11.10596376,0,0.0,1,9,0,True
+test,2282,Sunstick,Dim,"[600, 933, 861, 991]",Airy sunstick,Fallback,Input,Airy sunstick,0.9181602999999999,11.0179236,0,0.0,1,9,0,True
+test,2285,Sunstick,Both,"[668, 975, 935, 1037]",Airy sunstick,Input,Input,feat,0.16601524,0.66406096,11,0.9166666666666666,0,9,90,True
+test,2285,Sunstick,Both,"[668, 975, 935, 1037]",Airy sunstick,EnhanceOnly,EnhanceOnly,,0.0,0,12,1.0,0,9,90,True
+test,2285,Sunstick,Both,"[668, 975, 935, 1037]",Airy sunstick,EnhanceThenWiener,EnhanceThenWiener,,0.0,0,12,1.0,0,9,90,True
+test,2285,Sunstick,Both,"[668, 975, 935, 1037]",Airy sunstick,WienerThenEnhance,WienerThenEnhance,,0.0,0,12,1.0,0,9,90,True
+test,2285,Sunstick,Both,"[668, 975, 935, 1037]",Airy sunstick,EnhanceThenRL,EnhanceThenRL,Sas ee SSS s atl Si,0.358027345,5.01238283,10,0.8333333333333334,0,9,90,True
+test,2285,Sunstick,Both,"[668, 975, 935, 1037]",Airy sunstick,RLThenEnhance,RLThenEnhance,,0.0,0,12,1.0,0,9,90,True
+test,2285,Sunstick,Both,"[668, 975, 935, 1037]",Airy sunstick,MSRCRThenWiener,MSRCRThenWiener,Beh sete:,0.04265700000000001,0.29859900000000006,10,0.8333333333333334,0,9,90,True
+test,2285,Sunstick,Both,"[668, 975, 935, 1037]",Airy sunstick,Polarity,Polarity,fea,0.28895615,0.86686845,12,1.0,0,9,90,True
+test,2285,Sunstick,Both,"[668, 975, 935, 1037]",Airy sunstick,Mean,EnhanceThenRL,Sas ee SSS s atl Si,0.358027345,5.01238283,10,0.8333333333333334,0,9,90,True
+test,2285,Sunstick,Both,"[668, 975, 935, 1037]",Airy sunstick,Coverage,EnhanceThenRL,Sas ee SSS s atl Si,0.358027345,5.01238283,10,0.8333333333333334,0,9,90,True
+test,2285,Sunstick,Both,"[668, 975, 935, 1037]",Airy sunstick,Fallback,Input,feat,0.16601524,0.66406096,11,0.9166666666666666,0,9,90,True

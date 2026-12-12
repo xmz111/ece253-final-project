@@ -1,0 +1,24 @@
+{
+  "parser_version": 2,
+  "raw_tsv": "level\tpage_num\tblock_num\tpar_num\tline_num\tword_num\tleft\ttop\twidth\theight\tconf\ttext\n1\t1\t0\t0\t0\t0\t0\t0\t359\t75\t-1\t\n2\t1\t1\t0\t0\t0\t0\t0\t359\t71\t-1\t\n3\t1\t1\t1\t0\t0\t0\t0\t359\t71\t-1\t\n4\t1\t1\t1\t1\t0\t0\t0\t359\t71\t-1\t\n5\t1\t1\t1\t1\t1\t0\t0\t359\t71\t9.588974\tLOSES\n5\t1\t1\t1\t1\t2\t256\t0\t44\t75\t23.282562\tON\n5\t1\t1\t1\t1\t3\t306\t0\t51\t75\t37.186966\tAD\n",
+  "text": "LOSES ON AD",
+  "normalized": "LOSESONAD",
+  "characters": 9,
+  "confidence_mass": 1.68883926,
+  "confidence": 0.18764880666666667,
+  "seconds": 0.12941541999998663,
+  "words": [
+    {
+      "text": "LOSES",
+      "confidence": 9.588974
+    },
+    {
+      "text": "ON",
+      "confidence": 23.282562
+    },
+    {
+      "text": "AD",
+      "confidence": 37.186966
+    }
+  ]
+}

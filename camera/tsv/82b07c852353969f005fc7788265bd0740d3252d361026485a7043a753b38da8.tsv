@@ -1,0 +1,7 @@
+level	page_num	block_num	par_num	line_num	word_num	left	top	width	height	conf	text
+1	1	0	0	0	0	0	0	267	62	-1	
+2	1	1	0	0	0	0	0	61	12	-1	
+3	1	1	1	0	0	0	0	61	12	-1	
+4	1	1	1	1	0	0	0	61	12	-1	
+5	1	1	1	1	1	0	0	35	12	9.953300	Beh
+5	1	1	1	1	2	41	0	25	17	0.000000	sete:

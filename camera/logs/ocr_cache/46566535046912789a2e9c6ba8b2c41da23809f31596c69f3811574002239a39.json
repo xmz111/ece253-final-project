@@ -1,0 +1,16 @@
+{
+  "parser_version": 2,
+  "raw_tsv": "level\tpage_num\tblock_num\tpar_num\tline_num\tword_num\tleft\ttop\twidth\theight\tconf\ttext\n1\t1\t0\t0\t0\t0\t0\t0\t214\t97\t-1\t\n2\t1\t1\t0\t0\t0\t28\t20\t157\t53\t-1\t\n3\t1\t1\t1\t0\t0\t28\t20\t157\t53\t-1\t\n4\t1\t1\t1\t1\t0\t28\t20\t157\t53\t-1\t\n5\t1\t1\t1\t1\t1\t28\t20\t157\t53\t38.497292\talts\n",
+  "text": "alts",
+  "normalized": "ALTS",
+  "characters": 4,
+  "confidence_mass": 1.53989168,
+  "confidence": 0.38497292,
+  "seconds": 0.1102764769999851,
+  "words": [
+    {
+      "text": "alts",
+      "confidence": 38.497292
+    }
+  ]
+}

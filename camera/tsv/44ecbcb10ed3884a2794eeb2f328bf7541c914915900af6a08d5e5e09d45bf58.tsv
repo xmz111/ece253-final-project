@@ -1,0 +1,7 @@
+level	page_num	block_num	par_num	line_num	word_num	left	top	width	height	conf	text
+1	1	0	0	0	0	0	0	292	51	-1	
+2	1	1	0	0	0	0	2	283	44	-1	
+3	1	1	1	0	0	0	2	283	44	-1	
+4	1	1	1	1	0	0	2	283	44	-1	
+5	1	1	1	1	1	0	2	169	44	89.258453	Nutrition
+5	1	1	1	1	2	183	14	100	29	96.797417	Facts

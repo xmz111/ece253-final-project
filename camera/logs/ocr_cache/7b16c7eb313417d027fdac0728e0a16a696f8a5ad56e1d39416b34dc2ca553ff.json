@@ -1,0 +1,28 @@
+{
+  "parser_version": 2,
+  "raw_tsv": "level\tpage_num\tblock_num\tpar_num\tline_num\tword_num\tleft\ttop\twidth\theight\tconf\ttext\n1\t1\t0\t0\t0\t0\t0\t0\t461\t66\t-1\t\n2\t1\t1\t0\t0\t0\t33\t20\t393\t28\t-1\t\n3\t1\t1\t1\t0\t0\t33\t20\t393\t28\t-1\t\n4\t1\t1\t1\t1\t0\t33\t20\t393\t28\t-1\t\n5\t1\t1\t1\t1\t1\t33\t20\t88\t23\t96.705765\tSmart\n5\t1\t1\t1\t1\t2\t131\t20\t106\t28\t96.381607\tMobile,\n5\t1\t1\t1\t1\t3\t248\t22\t115\t24\t96.378006\tSmooth\n5\t1\t1\t1\t1\t4\t373\t23\t53\t24\t96.604958\tLife\n",
+  "text": "Smart Mobile, Smooth Life",
+  "normalized": "SMARTMOBILESMOOTHLIFE",
+  "characters": 21,
+  "confidence_mass": 20.26506335,
+  "confidence": 0.9650030166666665,
+  "seconds": 0.12166722100005245,
+  "words": [
+    {
+      "text": "Smart",
+      "confidence": 96.705765
+    },
+    {
+      "text": "Mobile,",
+      "confidence": 96.381607
+    },
+    {
+      "text": "Smooth",
+      "confidence": 96.378006
+    },
+    {
+      "text": "Life",
+      "confidence": 96.604958
+    }
+  ]
+}

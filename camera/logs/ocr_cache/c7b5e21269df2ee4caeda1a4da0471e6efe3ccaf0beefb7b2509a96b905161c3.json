@@ -1,0 +1,20 @@
+{
+  "parser_version": 2,
+  "raw_tsv": "level\tpage_num\tblock_num\tpar_num\tline_num\tword_num\tleft\ttop\twidth\theight\tconf\ttext\n1\t1\t0\t0\t0\t0\t0\t0\t288\t57\t-1\t\n2\t1\t1\t0\t0\t0\t21\t0\t267\t57\t-1\t\n3\t1\t1\t1\t0\t0\t21\t0\t267\t57\t-1\t\n4\t1\t1\t1\t1\t0\t21\t0\t267\t57\t-1\t\n5\t1\t1\t1\t1\t1\t21\t0\t106\t57\t35.138618\tGOD\n5\t1\t1\t1\t1\t2\t150\t0\t138\t57\t17.251678\tness;\n",
+  "text": "GOD ness;",
+  "normalized": "GODNESS",
+  "characters": 7,
+  "confidence_mass": 1.74422566,
+  "confidence": 0.24917509428571427,
+  "seconds": 0.09869610399999829,
+  "words": [
+    {
+      "text": "GOD",
+      "confidence": 35.138618
+    },
+    {
+      "text": "ness;",
+      "confidence": 17.251678
+    }
+  ]
+}

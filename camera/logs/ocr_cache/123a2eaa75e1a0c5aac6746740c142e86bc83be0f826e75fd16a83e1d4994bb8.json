@@ -1,0 +1,32 @@
+{
+  "parser_version": 2,
+  "raw_tsv": "level\tpage_num\tblock_num\tpar_num\tline_num\tword_num\tleft\ttop\twidth\theight\tconf\ttext\n1\t1\t0\t0\t0\t0\t0\t0\t418\t64\t-1\t\n2\t1\t1\t0\t0\t0\t13\t37\t405\t27\t-1\t\n3\t1\t1\t1\t0\t0\t13\t37\t405\t27\t-1\t\n4\t1\t1\t1\t1\t0\t13\t37\t405\t27\t-1\t\n5\t1\t1\t1\t1\t1\t13\t48\t50\t16\t0.000000\tHAVahhe\n5\t1\t1\t1\t1\t2\t70\t46\t36\t18\t26.927826\tsass\n5\t1\t1\t1\t1\t3\t112\t44\t85\t20\t9.593155\tease\n5\t1\t1\t1\t1\t4\t204\t40\t61\t24\t4.557144\tro\n5\t1\t1\t1\t1\t5\t270\t37\t148\t27\t0.000000\tSuan\n",
+  "text": "HAVahhe sass ease ro Suan",
+  "normalized": "HAVAHHESASSEASEROSUAN",
+  "characters": 21,
+  "confidence_mass": 1.55198212,
+  "confidence": 0.07390391047619047,
+  "seconds": 0.12584417700003314,
+  "words": [
+    {
+      "text": "HAVahhe",
+      "confidence": 0.0
+    },
+    {
+      "text": "sass",
+      "confidence": 26.927826
+    },
+    {
+      "text": "ease",
+      "confidence": 9.593155
+    },
+    {
+      "text": "ro",
+      "confidence": 4.557144
+    },
+    {
+      "text": "Suan",
+      "confidence": 0.0
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "parser_version": 2,
+  "raw_tsv": "level\tpage_num\tblock_num\tpar_num\tline_num\tword_num\tleft\ttop\twidth\theight\tconf\ttext\n1\t1\t0\t0\t0\t0\t0\t0\t505\t93\t-1\t\n2\t1\t1\t0\t0\t0\t0\t0\t478\t93\t-1\t\n3\t1\t1\t1\t0\t0\t0\t0\t478\t93\t-1\t\n4\t1\t1\t1\t1\t0\t0\t0\t478\t93\t-1\t\n5\t1\t1\t1\t1\t1\t0\t0\t338\t93\t0.000000\t75nd\n5\t1\t1\t1\t1\t2\t363\t45\t115\t44\t15.732239\twe\n",
+  "text": "75nd we",
+  "normalized": "75NDWE",
+  "characters": 6,
+  "confidence_mass": 0.31464478,
+  "confidence": 0.05244079666666667,
+  "seconds": 0.11587186900001711,
+  "words": [
+    {
+      "text": "75nd",
+      "confidence": 0.0
+    },
+    {
+      "text": "we",
+      "confidence": 15.732239
+    }
+  ]
+}

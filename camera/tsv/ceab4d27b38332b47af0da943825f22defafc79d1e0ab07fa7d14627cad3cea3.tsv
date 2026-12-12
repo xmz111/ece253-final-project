@@ -1,0 +1,8 @@
+level	page_num	block_num	par_num	line_num	word_num	left	top	width	height	conf	text
+1	1	0	0	0	0	0	0	284	60	-1	
+2	1	1	0	0	0	0	0	284	60	-1	
+3	1	1	1	0	0	0	0	284	60	-1	
+4	1	1	1	1	0	0	0	284	60	-1	
+5	1	1	1	1	1	0	0	284	60	9.080658	{OST
+5	1	1	1	1	2	140	0	70	60	0.000000	Nses
+5	1	1	1	1	3	230	0	50	60	45.513351	sss

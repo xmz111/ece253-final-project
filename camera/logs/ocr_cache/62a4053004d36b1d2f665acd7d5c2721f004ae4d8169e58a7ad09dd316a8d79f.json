@@ -1,0 +1,20 @@
+{
+  "parser_version": 2,
+  "raw_tsv": "level\tpage_num\tblock_num\tpar_num\tline_num\tword_num\tleft\ttop\twidth\theight\tconf\ttext\n1\t1\t0\t0\t0\t0\t0\t0\t418\t64\t-1\t\n2\t1\t1\t0\t0\t0\t4\t16\t411\t30\t-1\t\n3\t1\t1\t1\t0\t0\t4\t16\t411\t30\t-1\t\n4\t1\t1\t1\t1\t0\t4\t16\t411\t30\t-1\t\n5\t1\t1\t1\t1\t1\t4\t20\t215\t26\t14.738647\tOBR\n5\t1\t1\t1\t1\t2\t223\t16\t192\t25\t32.110146\tSLT\n",
+  "text": "OBR SLT",
+  "normalized": "OBRSLT",
+  "characters": 6,
+  "confidence_mass": 1.40546379,
+  "confidence": 0.234243965,
+  "seconds": 0.14762791500004369,
+  "words": [
+    {
+      "text": "OBR",
+      "confidence": 14.738647
+    },
+    {
+      "text": "SLT",
+      "confidence": 32.110146
+    }
+  ]
+}

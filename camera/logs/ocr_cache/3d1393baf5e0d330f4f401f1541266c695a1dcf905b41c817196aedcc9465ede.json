@@ -1,0 +1,24 @@
+{
+  "parser_version": 2,
+  "raw_tsv": "level\tpage_num\tblock_num\tpar_num\tline_num\tword_num\tleft\ttop\twidth\theight\tconf\ttext\n1\t1\t0\t0\t0\t0\t0\t0\t275\t54\t-1\t\n2\t1\t1\t0\t0\t0\t12\t0\t263\t21\t-1\t\n3\t1\t1\t1\t0\t0\t12\t0\t263\t21\t-1\t\n4\t1\t1\t1\t1\t0\t12\t0\t263\t21\t-1\t\n5\t1\t1\t1\t1\t1\t12\t0\t113\t21\t0.000000\tgeote\n5\t1\t1\t1\t1\t2\t134\t0\t23\t13\t7.892006\tSh\n5\t1\t1\t1\t1\t3\t261\t0\t14\t6\t94.870834\t=\n",
+  "text": "geote Sh =",
+  "normalized": "GEOTESH",
+  "characters": 7,
+  "confidence_mass": 0.15784012,
+  "confidence": 0.022548588571428572,
+  "seconds": 0.10350156399999833,
+  "words": [
+    {
+      "text": "geote",
+      "confidence": 0.0
+    },
+    {
+      "text": "Sh",
+      "confidence": 7.892006
+    },
+    {
+      "text": "=",
+      "confidence": 94.870834
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "parser_version": 2,
+  "raw_tsv": "level\tpage_num\tblock_num\tpar_num\tline_num\tword_num\tleft\ttop\twidth\theight\tconf\ttext\n1\t1\t0\t0\t0\t0\t0\t0\t234\t69\t-1\t\n2\t1\t1\t0\t0\t0\t20\t0\t214\t69\t-1\t\n3\t1\t1\t1\t0\t0\t20\t0\t214\t69\t-1\t\n4\t1\t1\t1\t1\t0\t20\t0\t214\t69\t-1\t\n5\t1\t1\t1\t1\t1\t20\t0\t106\t30\t27.971588\tCine\n5\t1\t1\t1\t1\t2\t136\t0\t77\t69\t40.454659\thi\n5\t1\t1\t1\t1\t3\t219\t34\t15\t35\t39.165024\tfe\n",
+  "text": "Cine hi fe",
+  "normalized": "CINEHIFE",
+  "characters": 8,
+  "confidence_mass": 2.71125718,
+  "confidence": 0.3389071475,
+  "seconds": 0.10578560399997627,
+  "words": [
+    {
+      "text": "Cine",
+      "confidence": 27.971588
+    },
+    {
+      "text": "hi",
+      "confidence": 40.454659
+    },
+    {
+      "text": "fe",
+      "confidence": 39.165024
+    }
+  ]
+}

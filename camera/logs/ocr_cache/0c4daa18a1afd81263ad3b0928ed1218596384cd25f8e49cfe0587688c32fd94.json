@@ -1,0 +1,24 @@
+{
+  "parser_version": 2,
+  "raw_tsv": "level\tpage_num\tblock_num\tpar_num\tline_num\tword_num\tleft\ttop\twidth\theight\tconf\ttext\n1\t1\t0\t0\t0\t0\t0\t0\t301\t51\t-1\t\n2\t1\t1\t0\t0\t0\t23\t7\t253\t28\t-1\t\n3\t1\t1\t1\t0\t0\t23\t7\t253\t28\t-1\t\n4\t1\t1\t1\t1\t0\t23\t7\t253\t28\t-1\t\n5\t1\t1\t1\t1\t1\t19\t0\t64\t40\t96.829636\tSony\n5\t1\t1\t1\t1\t2\t95\t0\t71\t40\t96.424896\tHonda\n5\t1\t1\t1\t1\t3\t179\t0\t100\t40\t87.064186\tMobility\n",
+  "text": "Sony Honda Mobility",
+  "normalized": "SONYHONDAMOBILITY",
+  "characters": 17,
+  "confidence_mass": 15.65956512,
+  "confidence": 0.9211508894117647,
+  "seconds": 0.10791415700003881,
+  "words": [
+    {
+      "text": "Sony",
+      "confidence": 96.829636
+    },
+    {
+      "text": "Honda",
+      "confidence": 96.424896
+    },
+    {
+      "text": "Mobility",
+      "confidence": 87.064186
+    }
+  ]
+}
