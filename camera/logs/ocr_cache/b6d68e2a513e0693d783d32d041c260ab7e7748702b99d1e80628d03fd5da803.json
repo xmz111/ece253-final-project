@@ -1,0 +1,16 @@
+{
+  "parser_version": 2,
+  "raw_tsv": "level\tpage_num\tblock_num\tpar_num\tline_num\tword_num\tleft\ttop\twidth\theight\tconf\ttext\n1\t1\t0\t0\t0\t0\t0\t0\t208\t95\t-1\t\n2\t1\t1\t0\t0\t0\t22\t22\t166\t61\t-1\t\n3\t1\t1\t1\t0\t0\t22\t22\t169\t73\t-1\t\n4\t1\t1\t1\t1\t0\t22\t22\t166\t61\t-1\t\n5\t1\t1\t1\t1\t1\t22\t22\t169\t73\t41.460072\tBES\n",
+  "text": "BES",
+  "normalized": "BES",
+  "characters": 3,
+  "confidence_mass": 1.24380216,
+  "confidence": 0.41460072,
+  "seconds": 0.11325153600000704,
+  "words": [
+    {
+      "text": "BES",
+      "confidence": 41.460072
+    }
+  ]
+}

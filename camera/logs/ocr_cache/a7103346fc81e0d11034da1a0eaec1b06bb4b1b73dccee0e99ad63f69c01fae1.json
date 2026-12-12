@@ -1,0 +1,24 @@
+{
+  "parser_version": 2,
+  "raw_tsv": "level\tpage_num\tblock_num\tpar_num\tline_num\tword_num\tleft\ttop\twidth\theight\tconf\ttext\n1\t1\t0\t0\t0\t0\t0\t0\t451\t61\t-1\t\n2\t1\t1\t0\t0\t0\t0\t0\t451\t61\t-1\t\n3\t1\t1\t1\t0\t0\t0\t0\t451\t61\t-1\t\n4\t1\t1\t1\t1\t0\t0\t0\t451\t61\t-1\t\n5\t1\t1\t1\t1\t1\t0\t0\t133\t61\t66.096359\twes\n5\t1\t1\t1\t1\t2\t167\t0\t235\t61\t15.995369\tSHRENS\n5\t1\t1\t1\t1\t3\t421\t0\t27\t61\t31.894051\t-\n",
+  "text": "wes SHRENS -",
+  "normalized": "WESSHRENS",
+  "characters": 9,
+  "confidence_mass": 2.9426129100000002,
+  "confidence": 0.32695699,
+  "seconds": 0.1186270069999864,
+  "words": [
+    {
+      "text": "wes",
+      "confidence": 66.096359
+    },
+    {
+      "text": "SHRENS",
+      "confidence": 15.995369
+    },
+    {
+      "text": "-",
+      "confidence": 31.894051
+    }
+  ]
+}

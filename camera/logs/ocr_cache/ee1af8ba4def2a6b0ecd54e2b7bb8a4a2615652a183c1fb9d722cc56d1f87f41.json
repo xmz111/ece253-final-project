@@ -1,0 +1,24 @@
+{
+  "parser_version": 2,
+  "raw_tsv": "level\tpage_num\tblock_num\tpar_num\tline_num\tword_num\tleft\ttop\twidth\theight\tconf\ttext\n1\t1\t0\t0\t0\t0\t0\t0\t260\t71\t-1\t\n2\t1\t1\t0\t0\t0\t0\t0\t260\t71\t-1\t\n3\t1\t1\t1\t0\t0\t0\t0\t260\t71\t-1\t\n4\t1\t1\t1\t1\t0\t3\t0\t143\t33\t-1\t\n5\t1\t1\t1\t1\t1\t3\t0\t3\t18\t34.076874\t\\\n5\t1\t1\t1\t1\t2\t35\t7\t111\t26\t3.350685\tRAST\n4\t1\t1\t1\t2\t0\t0\t0\t260\t71\t-1\t\n5\t1\t1\t1\t2\t1\t0\t0\t260\t71\t23.479179\tPARAS\n",
+  "text": "\\ RAST PARAS",
+  "normalized": "RASTPARAS",
+  "characters": 9,
+  "confidence_mass": 1.30798635,
+  "confidence": 0.14533181666666667,
+  "seconds": 0.11701763600001414,
+  "words": [
+    {
+      "text": "\\",
+      "confidence": 34.076874
+    },
+    {
+      "text": "RAST",
+      "confidence": 3.350685
+    },
+    {
+      "text": "PARAS",
+      "confidence": 23.479179
+    }
+  ]
+}

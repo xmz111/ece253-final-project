@@ -1,0 +1,28 @@
+{
+  "parser_version": 2,
+  "raw_tsv": "level\tpage_num\tblock_num\tpar_num\tline_num\tword_num\tleft\ttop\twidth\theight\tconf\ttext\n1\t1\t0\t0\t0\t0\t0\t0\t397\t72\t-1\t\n2\t1\t1\t0\t0\t0\t0\t0\t395\t57\t-1\t\n3\t1\t1\t1\t0\t0\t0\t0\t395\t57\t-1\t\n4\t1\t1\t1\t1\t0\t0\t0\t395\t57\t-1\t\n5\t1\t1\t1\t1\t1\t0\t0\t57\t42\t56.507133\toF\n5\t1\t1\t1\t1\t2\t64\t3\t37\t30\t26.067764\trok\n5\t1\t1\t1\t1\t3\t107\t0\t88\t57\t47.910927\tZS\n5\t1\t1\t1\t1\t4\t200\t0\t195\t31\t35.249420\tSs.\n",
+  "text": "oF rok ZS Ss.",
+  "normalized": "OFROKZSSS",
+  "characters": 9,
+  "confidence_mass": 3.57538252,
+  "confidence": 0.39726472444444444,
+  "seconds": 0.12088908399999809,
+  "words": [
+    {
+      "text": "oF",
+      "confidence": 56.507133
+    },
+    {
+      "text": "rok",
+      "confidence": 26.067764
+    },
+    {
+      "text": "ZS",
+      "confidence": 47.910927
+    },
+    {
+      "text": "Ss.",
+      "confidence": 35.24942
+    }
+  ]
+}

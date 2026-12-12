@@ -1,0 +1,20 @@
+{
+  "parser_version": 2,
+  "raw_tsv": "level\tpage_num\tblock_num\tpar_num\tline_num\tword_num\tleft\ttop\twidth\theight\tconf\ttext\n1\t1\t0\t0\t0\t0\t0\t0\t275\t54\t-1\t\n2\t1\t1\t0\t0\t0\t13\t0\t262\t54\t-1\t\n3\t1\t1\t1\t0\t0\t13\t0\t262\t54\t-1\t\n4\t1\t1\t1\t1\t0\t13\t0\t262\t54\t-1\t\n5\t1\t1\t1\t1\t1\t13\t0\t111\t48\t93.727737\tGOLD\n5\t1\t1\t1\t1\t2\t146\t0\t129\t54\t28.668739\ta>\n",
+  "text": "GOLD a>",
+  "normalized": "GOLDA",
+  "characters": 5,
+  "confidence_mass": 4.03579687,
+  "confidence": 0.807159374,
+  "seconds": 0.10104745600000342,
+  "words": [
+    {
+      "text": "GOLD",
+      "confidence": 93.727737
+    },
+    {
+      "text": "a>",
+      "confidence": 28.668739
+    }
+  ]
+}

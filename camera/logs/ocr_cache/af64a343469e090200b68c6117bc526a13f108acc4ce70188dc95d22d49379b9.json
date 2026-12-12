@@ -1,0 +1,16 @@
+{
+  "parser_version": 2,
+  "raw_tsv": "level\tpage_num\tblock_num\tpar_num\tline_num\tword_num\tleft\ttop\twidth\theight\tconf\ttext\n1\t1\t0\t0\t0\t0\t0\t0\t208\t95\t-1\t\n2\t1\t1\t0\t0\t0\t29\t17\t153\t65\t-1\t\n3\t1\t1\t1\t0\t0\t29\t17\t153\t65\t-1\t\n4\t1\t1\t1\t1\t0\t29\t17\t153\t65\t-1\t\n5\t1\t1\t1\t1\t1\t29\t17\t153\t65\t59.924133\tAirTag\n",
+  "text": "AirTag",
+  "normalized": "AIRTAG",
+  "characters": 6,
+  "confidence_mass": 3.5954479800000003,
+  "confidence": 0.59924133,
+  "seconds": 0.08921660500001849,
+  "words": [
+    {
+      "text": "AirTag",
+      "confidence": 59.924133
+    }
+  ]
+}

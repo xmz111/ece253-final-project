@@ -1,0 +1,24 @@
+{
+  "parser_version": 2,
+  "raw_tsv": "level\tpage_num\tblock_num\tpar_num\tline_num\tword_num\tleft\ttop\twidth\theight\tconf\ttext\n1\t1\t0\t0\t0\t0\t0\t0\t496\t87\t-1\t\n2\t1\t1\t0\t0\t0\t23\t20\t449\t67\t-1\t\n3\t1\t1\t1\t0\t0\t23\t20\t449\t67\t-1\t\n4\t1\t1\t1\t1\t0\t23\t20\t449\t67\t-1\t\n5\t1\t1\t1\t1\t1\t23\t16\t115\t71\t88.333466\t75%\n5\t1\t1\t1\t1\t2\t166\t16\t161\t71\t88.333466\tAlcohol\n5\t1\t1\t1\t1\t3\t359\t37\t113\t47\t70.289444\tWipes\n",
+  "text": "75% Alcohol Wipes",
+  "normalized": "75ALCOHOLWIPES",
+  "characters": 14,
+  "confidence_mass": 11.46448414,
+  "confidence": 0.8188917242857142,
+  "seconds": 0.12080772500002013,
+  "words": [
+    {
+      "text": "75%",
+      "confidence": 88.333466
+    },
+    {
+      "text": "Alcohol",
+      "confidence": 88.333466
+    },
+    {
+      "text": "Wipes",
+      "confidence": 70.289444
+    }
+  ]
+}

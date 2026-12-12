@@ -1,0 +1,20 @@
+{
+  "parser_version": 2,
+  "raw_tsv": "level\tpage_num\tblock_num\tpar_num\tline_num\tword_num\tleft\ttop\twidth\theight\tconf\ttext\n1\t1\t0\t0\t0\t0\t0\t0\t294\t62\t-1\t\n2\t1\t1\t0\t0\t0\t16\t0\t278\t62\t-1\t\n3\t1\t1\t1\t0\t0\t16\t0\t278\t62\t-1\t\n4\t1\t1\t1\t1\t0\t16\t0\t278\t62\t-1\t\n5\t1\t1\t1\t1\t1\t16\t0\t121\t62\t0.000000\tGOD)\n5\t1\t1\t1\t1\t2\t156\t0\t136\t62\t39.110077\t105)\n",
+  "text": "GOD) 105)",
+  "normalized": "GOD105",
+  "characters": 6,
+  "confidence_mass": 1.17330231,
+  "confidence": 0.195550385,
+  "seconds": 0.10867545700000392,
+  "words": [
+    {
+      "text": "GOD)",
+      "confidence": 0.0
+    },
+    {
+      "text": "105)",
+      "confidence": 39.110077
+    }
+  ]
+}

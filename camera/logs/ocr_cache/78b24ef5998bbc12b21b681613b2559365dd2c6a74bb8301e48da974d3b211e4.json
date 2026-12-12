@@ -1,0 +1,24 @@
+{
+  "parser_version": 2,
+  "raw_tsv": "level\tpage_num\tblock_num\tpar_num\tline_num\tword_num\tleft\ttop\twidth\theight\tconf\ttext\n1\t1\t0\t0\t0\t0\t0\t0\t326\t56\t-1\t\n2\t1\t1\t0\t0\t0\t24\t10\t276\t32\t-1\t\n3\t1\t1\t1\t0\t0\t24\t10\t276\t32\t-1\t\n4\t1\t1\t1\t1\t0\t24\t10\t276\t32\t-1\t\n5\t1\t1\t1\t1\t1\t24\t15\t64\t27\t85.242805\tSony\n5\t1\t1\t1\t1\t2\t98\t10\t85\t26\t19.589470\tHonia\n5\t1\t1\t1\t1\t3\t192\t14\t108\t27\t17.810890\thiobility\n",
+  "text": "Sony Honia hiobility",
+  "normalized": "SONYHONIAHIOBILITY",
+  "characters": 18,
+  "confidence_mass": 5.9921658,
+  "confidence": 0.33289810000000003,
+  "seconds": 0.12427386100000604,
+  "words": [
+    {
+      "text": "Sony",
+      "confidence": 85.242805
+    },
+    {
+      "text": "Honia",
+      "confidence": 19.58947
+    },
+    {
+      "text": "hiobility",
+      "confidence": 17.81089
+    }
+  ]
+}

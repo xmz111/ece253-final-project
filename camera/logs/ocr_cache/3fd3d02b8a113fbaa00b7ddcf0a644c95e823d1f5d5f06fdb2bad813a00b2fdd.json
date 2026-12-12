@@ -1,0 +1,16 @@
+{
+  "parser_version": 2,
+  "raw_tsv": "level\tpage_num\tblock_num\tpar_num\tline_num\tword_num\tleft\ttop\twidth\theight\tconf\ttext\n1\t1\t0\t0\t0\t0\t0\t0\t222\t99\t-1\t\n2\t1\t1\t0\t0\t0\t30\t24\t159\t60\t-1\t\n3\t1\t1\t1\t0\t0\t30\t24\t159\t60\t-1\t\n4\t1\t1\t1\t1\t0\t30\t24\t159\t60\t-1\t\n5\t1\t1\t1\t1\t1\t30\t24\t159\t60\t28.170212\tAirlag\n",
+  "text": "Airlag",
+  "normalized": "AIRLAG",
+  "characters": 6,
+  "confidence_mass": 1.6902127200000001,
+  "confidence": 0.28170212,
+  "seconds": 0.10115255599998818,
+  "words": [
+    {
+      "text": "Airlag",
+      "confidence": 28.170212
+    }
+  ]
+}

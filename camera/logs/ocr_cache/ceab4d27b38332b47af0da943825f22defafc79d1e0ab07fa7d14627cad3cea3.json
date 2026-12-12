@@ -1,0 +1,24 @@
+{
+  "parser_version": 2,
+  "raw_tsv": "level\tpage_num\tblock_num\tpar_num\tline_num\tword_num\tleft\ttop\twidth\theight\tconf\ttext\n1\t1\t0\t0\t0\t0\t0\t0\t284\t60\t-1\t\n2\t1\t1\t0\t0\t0\t0\t0\t284\t60\t-1\t\n3\t1\t1\t1\t0\t0\t0\t0\t284\t60\t-1\t\n4\t1\t1\t1\t1\t0\t0\t0\t284\t60\t-1\t\n5\t1\t1\t1\t1\t1\t0\t0\t284\t60\t9.080658\t{OST\n5\t1\t1\t1\t1\t2\t140\t0\t70\t60\t0.000000\tNses\n5\t1\t1\t1\t1\t3\t230\t0\t50\t60\t45.513351\tsss\n",
+  "text": "{OST Nses sss",
+  "normalized": "OSTNSESSSS",
+  "characters": 10,
+  "confidence_mass": 1.63782027,
+  "confidence": 0.163782027,
+  "seconds": 0.11322450599999456,
+  "words": [
+    {
+      "text": "{OST",
+      "confidence": 9.080658
+    },
+    {
+      "text": "Nses",
+      "confidence": 0.0
+    },
+    {
+      "text": "sss",
+      "confidence": 45.513351
+    }
+  ]
+}

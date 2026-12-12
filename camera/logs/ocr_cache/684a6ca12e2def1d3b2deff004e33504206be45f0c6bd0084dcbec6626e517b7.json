@@ -1,0 +1,20 @@
+{
+  "parser_version": 2,
+  "raw_tsv": "level\tpage_num\tblock_num\tpar_num\tline_num\tword_num\tleft\ttop\twidth\theight\tconf\ttext\n1\t1\t0\t0\t0\t0\t0\t0\t450\t54\t-1\t\n2\t1\t1\t0\t0\t0\t7\t0\t443\t54\t-1\t\n3\t1\t1\t1\t0\t0\t0\t0\t450\t54\t-1\t\n4\t1\t1\t1\t1\t0\t7\t0\t443\t54\t-1\t\n5\t1\t1\t1\t1\t1\t0\t4\t126\t50\t53.310715\twes\n5\t1\t1\t1\t1\t2\t142\t0\t308\t54\t82.449448\tSHRIMP\n",
+  "text": "wes SHRIMP",
+  "normalized": "WESSHRIMP",
+  "characters": 9,
+  "confidence_mass": 6.546288329999999,
+  "confidence": 0.7273653699999999,
+  "seconds": 0.12958777299996882,
+  "words": [
+    {
+      "text": "wes",
+      "confidence": 53.310715
+    },
+    {
+      "text": "SHRIMP",
+      "confidence": 82.449448
+    }
+  ]
+}

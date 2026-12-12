@@ -1,0 +1,8 @@
+level	page_num	block_num	par_num	line_num	word_num	left	top	width	height	conf	text
+1	1	0	0	0	0	0	0	460	58	-1	
+2	1	1	0	0	0	0	0	460	58	-1	
+3	1	1	1	0	0	0	0	460	58	-1	
+4	1	1	1	1	0	0	0	460	58	-1	
+5	1	1	1	1	1	0	0	130	58	58.591927	_wira
+5	1	1	1	1	2	149	0	274	57	89.441452	SHRIMP
+5	1	1	1	1	3	455	0	5	3	80.364685	_

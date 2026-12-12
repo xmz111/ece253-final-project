@@ -1,0 +1,24 @@
+{
+  "parser_version": 2,
+  "raw_tsv": "level\tpage_num\tblock_num\tpar_num\tline_num\tword_num\tleft\ttop\twidth\theight\tconf\ttext\n1\t1\t0\t0\t0\t0\t0\t0\t336\t56\t-1\t\n2\t1\t1\t0\t0\t0\t27\t15\t284\t27\t-1\t\n3\t1\t1\t1\t0\t0\t27\t15\t284\t27\t-1\t\n4\t1\t1\t1\t1\t0\t27\t15\t284\t27\t-1\t\n5\t1\t1\t1\t1\t1\t27\t15\t65\t27\t93.711258\tSony\n5\t1\t1\t1\t1\t2\t103\t15\t86\t22\t86.633080\tHonda\n5\t1\t1\t1\t1\t3\t200\t15\t111\t26\t4.863091\tIlobilily\n",
+  "text": "Sony Honda Ilobilily",
+  "normalized": "SONYHONDAILOBILILY",
+  "characters": 18,
+  "confidence_mass": 8.51778251,
+  "confidence": 0.47321013944444446,
+  "seconds": 0.10380276000000777,
+  "words": [
+    {
+      "text": "Sony",
+      "confidence": 93.711258
+    },
+    {
+      "text": "Honda",
+      "confidence": 86.63308
+    },
+    {
+      "text": "Ilobilily",
+      "confidence": 4.863091
+    }
+  ]
+}

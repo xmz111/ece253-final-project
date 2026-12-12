@@ -1,0 +1,20 @@
+{
+  "parser_version": 2,
+  "raw_tsv": "level\tpage_num\tblock_num\tpar_num\tline_num\tword_num\tleft\ttop\twidth\theight\tconf\ttext\n1\t1\t0\t0\t0\t0\t0\t0\t260\t71\t-1\t\n2\t1\t1\t0\t0\t0\t21\t15\t233\t39\t-1\t\n3\t1\t1\t1\t0\t0\t21\t15\t233\t39\t-1\t\n4\t1\t1\t1\t1\t0\t21\t15\t233\t39\t-1\t\n5\t1\t1\t1\t1\t1\t21\t20\t67\t34\t13.386292\tAiny\n5\t1\t1\t1\t1\t2\t94\t15\t160\t38\t0.000000\tsunsticks\n",
+  "text": "Ainy sunsticks",
+  "normalized": "AINYSUNSTICKS",
+  "characters": 13,
+  "confidence_mass": 0.53545168,
+  "confidence": 0.041188590769230767,
+  "seconds": 0.1066907929999843,
+  "words": [
+    {
+      "text": "Ainy",
+      "confidence": 13.386292
+    },
+    {
+      "text": "sunsticks",
+      "confidence": 0.0
+    }
+  ]
+}

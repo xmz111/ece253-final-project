@@ -1,0 +1,24 @@
+{
+  "parser_version": 2,
+  "raw_tsv": "level\tpage_num\tblock_num\tpar_num\tline_num\tword_num\tleft\ttop\twidth\theight\tconf\ttext\n1\t1\t0\t0\t0\t0\t0\t0\t418\t64\t-1\t\n2\t1\t1\t0\t0\t0\t4\t15\t412\t31\t-1\t\n3\t1\t1\t1\t0\t0\t4\t15\t412\t31\t-1\t\n4\t1\t1\t1\t1\t0\t4\t15\t412\t31\t-1\t\n5\t1\t1\t1\t1\t1\t4\t19\t215\t27\t2.476852\tBCPC\n5\t1\t1\t1\t1\t2\t204\t11\t137\t43\t0.000000\tceSSLUULULLLL\n5\t1\t1\t1\t1\t3\t347\t11\t69\t43\t16.345222\tCLONE\n",
+  "text": "BCPC ceSSLUULULLLL CLONE",
+  "normalized": "BCPCCESSLUULULLLLCLONE",
+  "characters": 22,
+  "confidence_mass": 0.9163351800000001,
+  "confidence": 0.0416515990909091,
+  "seconds": 0.1206037999999694,
+  "words": [
+    {
+      "text": "BCPC",
+      "confidence": 2.476852
+    },
+    {
+      "text": "ceSSLUULULLLL",
+      "confidence": 0.0
+    },
+    {
+      "text": "CLONE",
+      "confidence": 16.345222
+    }
+  ]
+}

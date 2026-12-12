@@ -1,0 +1,24 @@
+{
+  "parser_version": 2,
+  "raw_tsv": "level\tpage_num\tblock_num\tpar_num\tline_num\tword_num\tleft\ttop\twidth\theight\tconf\ttext\n1\t1\t0\t0\t0\t0\t0\t0\t325\t55\t-1\t\n2\t1\t1\t0\t0\t0\t24\t11\t279\t28\t-1\t\n3\t1\t1\t1\t0\t0\t24\t11\t279\t28\t-1\t\n4\t1\t1\t1\t1\t0\t24\t11\t279\t28\t-1\t\n5\t1\t1\t1\t1\t1\t20\t7\t69\t36\t15.850601\tSery\n5\t1\t1\t1\t1\t2\t104\t7\t78\t36\t83.119911\tHonda\n5\t1\t1\t1\t1\t3\t200\t7\t105\t36\t37.529099\tMobility\n",
+  "text": "Sery Honda Mobility",
+  "normalized": "SERYHONDAMOBILITY",
+  "characters": 17,
+  "confidence_mass": 7.792347510000001,
+  "confidence": 0.4583733829411765,
+  "seconds": 0.14830797600001233,
+  "words": [
+    {
+      "text": "Sery",
+      "confidence": 15.850601
+    },
+    {
+      "text": "Honda",
+      "confidence": 83.119911
+    },
+    {
+      "text": "Mobility",
+      "confidence": 37.529099
+    }
+  ]
+}

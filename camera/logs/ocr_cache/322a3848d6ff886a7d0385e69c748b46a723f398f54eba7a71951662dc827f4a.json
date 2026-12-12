@@ -1,0 +1,24 @@
+{
+  "parser_version": 2,
+  "raw_tsv": "level\tpage_num\tblock_num\tpar_num\tline_num\tword_num\tleft\ttop\twidth\theight\tconf\ttext\n1\t1\t0\t0\t0\t0\t0\t0\t239\t42\t-1\t\n2\t1\t1\t0\t0\t0\t0\t15\t239\t27\t-1\t\n3\t1\t1\t1\t0\t0\t0\t15\t239\t27\t-1\t\n4\t1\t1\t1\t1\t0\t0\t15\t239\t13\t-1\t\n5\t1\t1\t1\t1\t1\t0\t15\t239\t13\t22.981117\ta\n4\t1\t1\t1\t2\t0\t0\t24\t228\t13\t-1\t\n5\t1\t1\t1\t2\t1\t0\t24\t148\t9\t0.000000\t\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\n4\t1\t1\t1\t3\t0\t0\t31\t235\t11\t-1\t\n5\t1\t1\t1\t3\t1\t0\t31\t235\t11\t52.531200\tee\n",
+  "text": "a \u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014 ee",
+  "normalized": "AEE",
+  "characters": 3,
+  "confidence_mass": 1.28043517,
+  "confidence": 0.42681172333333334,
+  "seconds": 0.14565615699996215,
+  "words": [
+    {
+      "text": "a",
+      "confidence": 22.981117
+    },
+    {
+      "text": "\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014",
+      "confidence": 0.0
+    },
+    {
+      "text": "ee",
+      "confidence": 52.5312
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "parser_version": 2,
+  "raw_tsv": "level\tpage_num\tblock_num\tpar_num\tline_num\tword_num\tleft\ttop\twidth\theight\tconf\ttext\n1\t1\t0\t0\t0\t0\t0\t0\t496\t87\t-1\t\n2\t1\t1\t0\t0\t0\t16\t16\t457\t68\t-1\t\n3\t1\t1\t1\t0\t0\t4\t8\t469\t79\t-1\t\n4\t1\t1\t1\t1\t0\t16\t16\t457\t68\t-1\t\n5\t1\t1\t1\t1\t1\t4\t8\t159\t77\t45.935863\tVs\n5\t1\t1\t1\t1\t2\t205\t31\t121\t56\t50.417137\tcoo)\n5\t1\t1\t1\t1\t3\t354\t33\t119\t54\t67.128082\tWives\n",
+  "text": "Vs coo) Wives",
+  "normalized": "VSCOOWIVES",
+  "characters": 10,
+  "confidence_mass": 5.78763547,
+  "confidence": 0.578763547,
+  "seconds": 0.10937584000001266,
+  "words": [
+    {
+      "text": "Vs",
+      "confidence": 45.935863
+    },
+    {
+      "text": "coo)",
+      "confidence": 50.417137
+    },
+    {
+      "text": "Wives",
+      "confidence": 67.128082
+    }
+  ]
+}

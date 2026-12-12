@@ -1,0 +1,28 @@
+{
+  "parser_version": 2,
+  "raw_tsv": "level\tpage_num\tblock_num\tpar_num\tline_num\tword_num\tleft\ttop\twidth\theight\tconf\ttext\n1\t1\t0\t0\t0\t0\t0\t0\t488\t89\t-1\t\n2\t1\t1\t0\t0\t0\t0\t19\t488\t70\t-1\t\n3\t1\t1\t1\t0\t0\t0\t19\t488\t70\t-1\t\n4\t1\t1\t1\t1\t0\t0\t19\t488\t70\t-1\t\n5\t1\t1\t1\t1\t1\t0\t19\t99\t58\t17.155113\tTTS\n5\t1\t1\t1\t1\t2\t117\t15\t44\t74\t17.155113\tZa\n5\t1\t1\t1\t1\t3\t185\t29\t122\t59\t17.219429\tsoos\n5\t1\t1\t1\t1\t4\t339\t38\t149\t48\t54.916832\twines:\n",
+  "text": "TTS Za soos wines:",
+  "normalized": "TTSZASOOSWINES",
+  "characters": 14,
+  "confidence_mass": 4.29237441,
+  "confidence": 0.3065981721428571,
+  "seconds": 0.14375620199999162,
+  "words": [
+    {
+      "text": "TTS",
+      "confidence": 17.155113
+    },
+    {
+      "text": "Za",
+      "confidence": 17.155113
+    },
+    {
+      "text": "soos",
+      "confidence": 17.219429
+    },
+    {
+      "text": "wines:",
+      "confidence": 54.916832
+    }
+  ]
+}

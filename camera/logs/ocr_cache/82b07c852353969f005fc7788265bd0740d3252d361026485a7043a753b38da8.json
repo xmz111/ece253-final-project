@@ -1,0 +1,20 @@
+{
+  "parser_version": 2,
+  "raw_tsv": "level\tpage_num\tblock_num\tpar_num\tline_num\tword_num\tleft\ttop\twidth\theight\tconf\ttext\n1\t1\t0\t0\t0\t0\t0\t0\t267\t62\t-1\t\n2\t1\t1\t0\t0\t0\t0\t0\t61\t12\t-1\t\n3\t1\t1\t1\t0\t0\t0\t0\t61\t12\t-1\t\n4\t1\t1\t1\t1\t0\t0\t0\t61\t12\t-1\t\n5\t1\t1\t1\t1\t1\t0\t0\t35\t12\t9.953300\tBeh\n5\t1\t1\t1\t1\t2\t41\t0\t25\t17\t0.000000\tsete:\n",
+  "text": "Beh sete:",
+  "normalized": "BEHSETE",
+  "characters": 7,
+  "confidence_mass": 0.29859900000000006,
+  "confidence": 0.04265700000000001,
+  "seconds": 0.09486681699999622,
+  "words": [
+    {
+      "text": "Beh",
+      "confidence": 9.9533
+    },
+    {
+      "text": "sete:",
+      "confidence": 0.0
+    }
+  ]
+}

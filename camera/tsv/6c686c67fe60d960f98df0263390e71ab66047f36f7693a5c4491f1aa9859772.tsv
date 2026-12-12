@@ -1,0 +1,8 @@
+level	page_num	block_num	par_num	line_num	word_num	left	top	width	height	conf	text
+1	1	0	0	0	0	0	0	359	75	-1	
+2	1	1	0	0	0	0	0	359	71	-1	
+3	1	1	1	0	0	0	0	359	71	-1	
+4	1	1	1	1	0	0	0	359	71	-1	
+5	1	1	1	1	1	0	0	359	71	9.588974	LOSES
+5	1	1	1	1	2	256	0	44	75	23.282562	ON
+5	1	1	1	1	3	306	0	51	75	37.186966	AD

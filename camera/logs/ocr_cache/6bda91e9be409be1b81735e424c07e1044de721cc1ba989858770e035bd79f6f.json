@@ -1,0 +1,20 @@
+{
+  "parser_version": 2,
+  "raw_tsv": "level\tpage_num\tblock_num\tpar_num\tline_num\tword_num\tleft\ttop\twidth\theight\tconf\ttext\n1\t1\t0\t0\t0\t0\t0\t0\t451\t61\t-1\t\n2\t1\t1\t0\t0\t0\t0\t0\t451\t61\t-1\t\n3\t1\t1\t1\t0\t0\t0\t0\t451\t61\t-1\t\n4\t1\t1\t1\t1\t0\t0\t0\t451\t61\t-1\t\n5\t1\t1\t1\t1\t1\t0\t0\t133\t55\t59.562141\twis\n5\t1\t1\t1\t1\t2\t167\t0\t281\t61\t0.000000\tSSRENS-\n",
+  "text": "wis SSRENS-",
+  "normalized": "WISSSRENS",
+  "characters": 9,
+  "confidence_mass": 1.78686423,
+  "confidence": 0.19854047,
+  "seconds": 0.12424887199995283,
+  "words": [
+    {
+      "text": "wis",
+      "confidence": 59.562141
+    },
+    {
+      "text": "SSRENS-",
+      "confidence": 0.0
+    }
+  ]
+}

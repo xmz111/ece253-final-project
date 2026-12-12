@@ -1,0 +1,36 @@
+{
+  "parser_version": 2,
+  "raw_tsv": "level\tpage_num\tblock_num\tpar_num\tline_num\tword_num\tleft\ttop\twidth\theight\tconf\ttext\n1\t1\t0\t0\t0\t0\t0\t0\t260\t71\t-1\t\n2\t1\t1\t0\t0\t0\t66\t0\t192\t18\t-1\t\n3\t1\t1\t1\t0\t0\t66\t0\t192\t18\t-1\t\n4\t1\t1\t1\t1\t0\t66\t0\t192\t18\t-1\t\n5\t1\t1\t1\t1\t1\t66\t0\t8\t18\t0.000000\t\u2018\\\n5\t1\t1\t1\t1\t2\t110\t10\t1\t3\t28.145050\t+\n5\t1\t1\t1\t1\t3\t151\t0\t11\t7\t25.193878\trr\n5\t1\t1\t1\t1\t4\t184\t4\t12\t6\t33.883263\tbs\n5\t1\t1\t1\t1\t5\t212\t2\t10\t9\t27.561424\tLicks\n5\t1\t1\t1\t1\t6\t247\t0\t11\t5\t14.027878\tTh\n",
+  "text": "\u2018\\ + rr bs Licks Th",
+  "normalized": "RRBSLICKSTH",
+  "characters": 11,
+  "confidence_mass": 2.84017158,
+  "confidence": 0.25819741636363636,
+  "seconds": 0.12763598199998683,
+  "words": [
+    {
+      "text": "\u2018\\",
+      "confidence": 0.0
+    },
+    {
+      "text": "+",
+      "confidence": 28.14505
+    },
+    {
+      "text": "rr",
+      "confidence": 25.193878
+    },
+    {
+      "text": "bs",
+      "confidence": 33.883263
+    },
+    {
+      "text": "Licks",
+      "confidence": 27.561424
+    },
+    {
+      "text": "Th",
+      "confidence": 14.027878
+    }
+  ]
+}
