@@ -1,0 +1,24 @@
+{
+  "parser_version": 2,
+  "raw_tsv": "level\tpage_num\tblock_num\tpar_num\tline_num\tword_num\tleft\ttop\twidth\theight\tconf\ttext\n1\t1\t0\t0\t0\t0\t0\t0\t239\t42\t-1\t\n2\t1\t1\t0\t0\t0\t6\t0\t233\t42\t-1\t\n3\t1\t1\t1\t0\t0\t6\t0\t233\t42\t-1\t\n4\t1\t1\t1\t1\t0\t6\t0\t233\t21\t-1\t\n5\t1\t1\t1\t1\t1\t6\t0\t233\t21\t17.495880\ta\n4\t1\t1\t1\t2\t0\t8\t21\t231\t21\t-1\t\n5\t1\t1\t1\t2\t1\t8\t21\t106\t10\t39.183422\t22\n5\t1\t1\t1\t2\t2\t140\t22\t99\t20\t50.183884\t=\n",
+  "text": "a 22 =",
+  "normalized": "A22",
+  "characters": 3,
+  "confidence_mass": 0.95862724,
+  "confidence": 0.31954241333333333,
+  "seconds": 0.1489902740000275,
+  "words": [
+    {
+      "text": "a",
+      "confidence": 17.49588
+    },
+    {
+      "text": "22",
+      "confidence": 39.183422
+    },
+    {
+      "text": "=",
+      "confidence": 50.183884
+    }
+  ]
+}

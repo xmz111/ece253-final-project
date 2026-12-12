@@ -1,0 +1,24 @@
+{
+  "parser_version": 2,
+  "raw_tsv": "level\tpage_num\tblock_num\tpar_num\tline_num\tword_num\tleft\ttop\twidth\theight\tconf\ttext\n1\t1\t0\t0\t0\t0\t0\t0\t325\t55\t-1\t\n2\t1\t1\t0\t0\t0\t24\t11\t279\t28\t-1\t\n3\t1\t1\t1\t0\t0\t24\t11\t279\t28\t-1\t\n4\t1\t1\t1\t1\t0\t24\t11\t279\t28\t-1\t\n5\t1\t1\t1\t1\t1\t20\t7\t66\t36\t65.720154\tSery\n5\t1\t1\t1\t1\t2\t104\t7\t78\t36\t80.659973\tHonds\n5\t1\t1\t1\t1\t3\t200\t7\t105\t36\t44.855801\tWobiity\n",
+  "text": "Sery Honds Wobiity",
+  "normalized": "SERYHONDSWOBIITY",
+  "characters": 16,
+  "confidence_mass": 9.80171088,
+  "confidence": 0.61260693,
+  "seconds": 0.13053064999996877,
+  "words": [
+    {
+      "text": "Sery",
+      "confidence": 65.720154
+    },
+    {
+      "text": "Honds",
+      "confidence": 80.659973
+    },
+    {
+      "text": "Wobiity",
+      "confidence": 44.855801
+    }
+  ]
+}

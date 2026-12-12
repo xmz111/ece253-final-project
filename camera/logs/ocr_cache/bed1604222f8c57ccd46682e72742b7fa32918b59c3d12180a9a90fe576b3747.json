@@ -1,0 +1,24 @@
+{
+  "parser_version": 2,
+  "raw_tsv": "level\tpage_num\tblock_num\tpar_num\tline_num\tword_num\tleft\ttop\twidth\theight\tconf\ttext\n1\t1\t0\t0\t0\t0\t0\t0\t496\t87\t-1\t\n2\t1\t1\t0\t0\t0\t19\t16\t453\t71\t-1\t\n3\t1\t1\t1\t0\t0\t19\t16\t453\t71\t-1\t\n4\t1\t1\t1\t1\t0\t19\t16\t453\t71\t-1\t\n5\t1\t1\t1\t1\t1\t19\t16\t131\t66\t88.477745\t75%\n5\t1\t1\t1\t1\t2\t175\t35\t156\t52\t10.449142\tKcohol\n5\t1\t1\t1\t1\t3\t359\t37\t113\t47\t75.371567\tWines\n",
+  "text": "75% Kcohol Wines",
+  "normalized": "75KCOHOLWINES",
+  "characters": 13,
+  "confidence_mass": 6.1650817700000005,
+  "confidence": 0.47423705923076925,
+  "seconds": 0.13248645999999553,
+  "words": [
+    {
+      "text": "75%",
+      "confidence": 88.477745
+    },
+    {
+      "text": "Kcohol",
+      "confidence": 10.449142
+    },
+    {
+      "text": "Wines",
+      "confidence": 75.371567
+    }
+  ]
+}

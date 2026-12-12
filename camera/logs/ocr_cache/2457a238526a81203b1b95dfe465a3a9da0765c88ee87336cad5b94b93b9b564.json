@@ -1,0 +1,16 @@
+{
+  "parser_version": 2,
+  "raw_tsv": "level\tpage_num\tblock_num\tpar_num\tline_num\tword_num\tleft\ttop\twidth\theight\tconf\ttext\n1\t1\t0\t0\t0\t0\t0\t0\t260\t71\t-1\t\n2\t1\t1\t0\t0\t0\t0\t10\t260\t60\t-1\t\n3\t1\t1\t1\t0\t0\t0\t10\t260\t61\t-1\t\n4\t1\t1\t1\t1\t0\t0\t10\t260\t60\t-1\t\n5\t1\t1\t1\t1\t1\t0\t10\t260\t61\t7.403786\t(AERA\n",
+  "text": "(AERA",
+  "normalized": "AERA",
+  "characters": 4,
+  "confidence_mass": 0.29615144,
+  "confidence": 0.07403786,
+  "seconds": 0.09415290799998388,
+  "words": [
+    {
+      "text": "(AERA",
+      "confidence": 7.403786
+    }
+  ]
+}

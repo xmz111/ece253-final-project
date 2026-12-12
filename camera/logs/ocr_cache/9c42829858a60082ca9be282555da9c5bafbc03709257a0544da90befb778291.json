@@ -1,0 +1,16 @@
+{
+  "parser_version": 2,
+  "raw_tsv": "level\tpage_num\tblock_num\tpar_num\tline_num\tword_num\tleft\ttop\twidth\theight\tconf\ttext\n1\t1\t0\t0\t0\t0\t0\t0\t326\t56\t-1\t\n2\t1\t1\t0\t0\t0\t0\t0\t326\t56\t-1\t\n3\t1\t1\t1\t0\t0\t0\t0\t326\t56\t-1\t\n4\t1\t1\t1\t1\t0\t0\t0\t326\t56\t-1\t\n5\t1\t1\t1\t1\t1\t0\t0\t326\t56\t29.899895\tRWI\n",
+  "text": "RWI",
+  "normalized": "RWI",
+  "characters": 3,
+  "confidence_mass": 0.8969968500000001,
+  "confidence": 0.29899895000000004,
+  "seconds": 0.10531403900000669,
+  "words": [
+    {
+      "text": "RWI",
+      "confidence": 29.899895
+    }
+  ]
+}

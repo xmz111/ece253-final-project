@@ -1,0 +1,16 @@
+{
+  "parser_version": 2,
+  "raw_tsv": "level\tpage_num\tblock_num\tpar_num\tline_num\tword_num\tleft\ttop\twidth\theight\tconf\ttext\n1\t1\t0\t0\t0\t0\t0\t0\t247\t73\t-1\t\n2\t1\t1\t0\t0\t0\t0\t0\t247\t73\t-1\t\n3\t1\t1\t1\t0\t0\t0\t0\t247\t73\t-1\t\n4\t1\t1\t1\t1\t0\t0\t0\t247\t73\t-1\t\n5\t1\t1\t1\t1\t1\t0\t0\t247\t73\t77.050110\tClaritin\n",
+  "text": "Claritin",
+  "normalized": "CLARITIN",
+  "characters": 8,
+  "confidence_mass": 6.1640088,
+  "confidence": 0.7705011,
+  "seconds": 0.10253075399998579,
+  "words": [
+    {
+      "text": "Claritin",
+      "confidence": 77.05011
+    }
+  ]
+}

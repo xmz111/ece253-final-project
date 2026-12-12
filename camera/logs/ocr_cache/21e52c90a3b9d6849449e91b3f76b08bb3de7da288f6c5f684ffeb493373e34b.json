@@ -1,0 +1,80 @@
+{
+  "parser_version": 2,
+  "raw_tsv": "level\tpage_num\tblock_num\tpar_num\tline_num\tword_num\tleft\ttop\twidth\theight\tconf\ttext\n1\t1\t0\t0\t0\t0\t0\t0\t397\t72\t-1\t\n2\t1\t1\t0\t0\t0\t0\t0\t397\t72\t-1\t\n3\t1\t1\t1\t0\t0\t0\t0\t397\t72\t-1\t\n4\t1\t1\t1\t1\t0\t0\t0\t383\t19\t-1\t\n5\t1\t1\t1\t1\t1\t0\t0\t104\t19\t4.943634\tee\n5\t1\t1\t1\t1\t2\t259\t1\t17\t7\t16.748466\tDe\n5\t1\t1\t1\t1\t3\t286\t0\t97\t12\t28.845253\tpepo\n4\t1\t1\t1\t2\t0\t1\t14\t394\t24\t-1\t\n5\t1\t1\t1\t2\t1\t1\t14\t23\t13\t7.924133\tsod\n5\t1\t1\t1\t2\t2\t90\t16\t167\t22\t60.210884\tSS\n5\t1\t1\t1\t2\t3\t263\t18\t93\t12\t0.000000\t\u2014<entese.\n5\t1\t1\t1\t2\t4\t321\t14\t6\t22\t71.962921\t=\n5\t1\t1\t1\t2\t5\t336\t14\t21\t22\t17.258461\tpas\n5\t1\t1\t1\t2\t6\t377\t23\t18\t8\t0.000000\taot\n4\t1\t1\t1\t3\t0\t0\t30\t365\t15\t-1\t\n5\t1\t1\t1\t3\t1\t0\t30\t20\t4\t92.626984\t=\n5\t1\t1\t1\t3\t2\t89\t31\t77\t8\t28.788765\t2\n5\t1\t1\t1\t3\t3\t225\t31\t140\t14\t40.114296\tSBE\n4\t1\t1\t1\t4\t0\t2\t31\t395\t25\t-1\t\n5\t1\t1\t1\t4\t1\t2\t31\t325\t25\t19.334747\tee\n5\t1\t1\t1\t4\t2\t336\t44\t61\t9\t59.360344\tee\n4\t1\t1\t1\t5\t0\t15\t56\t368\t16\t-1\t\n5\t1\t1\t1\t5\t1\t15\t56\t193\t16\t35.731850\tOp\n5\t1\t1\t1\t5\t2\t237\t52\t44\t20\t29.262436\tIEA\n5\t1\t1\t1\t5\t3\t294\t57\t61\t15\t0.000000\tAAR\n",
+  "text": "ee De pepo sod SS \u2014<entese. = pas aot = 2 SBE ee ee Op IEA AAR",
+  "normalized": "EEDEPEPOSODSSENTESEPASAOT2SBEEEEEOPIEAAAR",
+  "characters": 41,
+  "confidence_mass": 8.20507605,
+  "confidence": 0.200123806097561,
+  "seconds": 0.3043396300000154,
+  "words": [
+    {
+      "text": "ee",
+      "confidence": 4.943634
+    },
+    {
+      "text": "De",
+      "confidence": 16.748466
+    },
+    {
+      "text": "pepo",
+      "confidence": 28.845253
+    },
+    {
+      "text": "sod",
+      "confidence": 7.924133
+    },
+    {
+      "text": "SS",
+      "confidence": 60.210884
+    },
+    {
+      "text": "\u2014<entese.",
+      "confidence": 0.0
+    },
+    {
+      "text": "=",
+      "confidence": 71.962921
+    },
+    {
+      "text": "pas",
+      "confidence": 17.258461
+    },
+    {
+      "text": "aot",
+      "confidence": 0.0
+    },
+    {
+      "text": "=",
+      "confidence": 92.626984
+    },
+    {
+      "text": "2",
+      "confidence": 28.788765
+    },
+    {
+      "text": "SBE",
+      "confidence": 40.114296
+    },
+    {
+      "text": "ee",
+      "confidence": 19.334747
+    },
+    {
+      "text": "ee",
+      "confidence": 59.360344
+    },
+    {
+      "text": "Op",
+      "confidence": 35.73185
+    },
+    {
+      "text": "IEA",
+      "confidence": 29.262436
+    },
+    {
+      "text": "AAR",
+      "confidence": 0.0
+    }
+  ]
+}

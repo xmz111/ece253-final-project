@@ -1,0 +1,24 @@
+{
+  "parser_version": 2,
+  "raw_tsv": "level\tpage_num\tblock_num\tpar_num\tline_num\tword_num\tleft\ttop\twidth\theight\tconf\ttext\n1\t1\t0\t0\t0\t0\t0\t0\t460\t58\t-1\t\n2\t1\t1\t0\t0\t0\t0\t0\t460\t58\t-1\t\n3\t1\t1\t1\t0\t0\t0\t0\t460\t58\t-1\t\n4\t1\t1\t1\t1\t0\t0\t0\t460\t58\t-1\t\n5\t1\t1\t1\t1\t1\t0\t0\t129\t58\t39.638290\twith\n5\t1\t1\t1\t1\t2\t149\t0\t311\t58\t96.279961\tSHRIMP\n5\t1\t1\t1\t1\t3\t430\t0\t30\t58\t69.881592\t|\n",
+  "text": "with SHRIMP |",
+  "normalized": "WITHSHRIMP",
+  "characters": 10,
+  "confidence_mass": 7.362329259999999,
+  "confidence": 0.7362329259999999,
+  "seconds": 0.12006629000001112,
+  "words": [
+    {
+      "text": "with",
+      "confidence": 39.63829
+    },
+    {
+      "text": "SHRIMP",
+      "confidence": 96.279961
+    },
+    {
+      "text": "|",
+      "confidence": 69.881592
+    }
+  ]
+}

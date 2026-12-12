@@ -1,0 +1,20 @@
+{
+  "parser_version": 2,
+  "raw_tsv": "level\tpage_num\tblock_num\tpar_num\tline_num\tword_num\tleft\ttop\twidth\theight\tconf\ttext\n1\t1\t0\t0\t0\t0\t0\t0\t290\t51\t-1\t\n2\t1\t1\t0\t0\t0\t0\t0\t290\t51\t-1\t\n3\t1\t1\t1\t0\t0\t0\t0\t290\t51\t-1\t\n4\t1\t1\t1\t1\t0\t0\t0\t290\t51\t-1\t\n5\t1\t1\t1\t1\t1\t0\t0\t170\t51\t0.000000\tHutrition\n5\t1\t1\t1\t1\t2\t191\t0\t98\t51\t83.584808\tFacts\n",
+  "text": "Hutrition Facts",
+  "normalized": "HUTRITIONFACTS",
+  "characters": 14,
+  "confidence_mass": 4.1792404,
+  "confidence": 0.2985171714285714,
+  "seconds": 0.09208847499996864,
+  "words": [
+    {
+      "text": "Hutrition",
+      "confidence": 0.0
+    },
+    {
+      "text": "Facts",
+      "confidence": 83.584808
+    }
+  ]
+}

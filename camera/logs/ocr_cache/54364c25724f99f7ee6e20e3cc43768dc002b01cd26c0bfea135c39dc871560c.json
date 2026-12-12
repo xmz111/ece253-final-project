@@ -1,0 +1,24 @@
+{
+  "parser_version": 2,
+  "raw_tsv": "level\tpage_num\tblock_num\tpar_num\tline_num\tword_num\tleft\ttop\twidth\theight\tconf\ttext\n1\t1\t0\t0\t0\t0\t0\t0\t486\t89\t-1\t\n2\t1\t1\t0\t0\t0\t16\t21\t450\t68\t-1\t\n3\t1\t1\t1\t0\t0\t16\t21\t450\t68\t-1\t\n4\t1\t1\t1\t1\t0\t16\t21\t450\t68\t-1\t\n5\t1\t1\t1\t1\t1\t16\t17\t140\t72\t25.835808\t757%o\n5\t1\t1\t1\t1\t2\t180\t17\t144\t72\t59.866730\tMcohol\n5\t1\t1\t1\t1\t3\t347\t39\t119\t46\t81.879868\tWines\n",
+  "text": "757%o Mcohol Wines",
+  "normalized": "757OMCOHOLWINES",
+  "characters": 15,
+  "confidence_mass": 8.71942952,
+  "confidence": 0.5812953013333334,
+  "seconds": 0.11388897599999837,
+  "words": [
+    {
+      "text": "757%o",
+      "confidence": 25.835808
+    },
+    {
+      "text": "Mcohol",
+      "confidence": 59.86673
+    },
+    {
+      "text": "Wines",
+      "confidence": 81.879868
+    }
+  ]
+}

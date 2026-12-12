@@ -1,0 +1,24 @@
+{
+  "parser_version": 2,
+  "raw_tsv": "level\tpage_num\tblock_num\tpar_num\tline_num\tword_num\tleft\ttop\twidth\theight\tconf\ttext\n1\t1\t0\t0\t0\t0\t0\t0\t496\t87\t-1\t\n2\t1\t1\t0\t0\t0\t3\t15\t483\t72\t-1\t\n3\t1\t1\t1\t0\t0\t3\t8\t483\t79\t-1\t\n4\t1\t1\t1\t1\t0\t3\t15\t483\t72\t-1\t\n5\t1\t1\t1\t1\t1\t3\t8\t144\t79\t66.439255\tG7\n5\t1\t1\t1\t1\t2\t203\t19\t133\t68\t20.699249\tesol\n5\t1\t1\t1\t1\t3\t364\t25\t122\t62\t57.508812\tWises\n",
+  "text": "G7 esol Wises",
+  "normalized": "G7ESOLWISES",
+  "characters": 11,
+  "confidence_mass": 5.03219566,
+  "confidence": 0.4574723327272727,
+  "seconds": 0.10665332299998909,
+  "words": [
+    {
+      "text": "G7",
+      "confidence": 66.439255
+    },
+    {
+      "text": "esol",
+      "confidence": 20.699249
+    },
+    {
+      "text": "Wises",
+      "confidence": 57.508812
+    }
+  ]
+}

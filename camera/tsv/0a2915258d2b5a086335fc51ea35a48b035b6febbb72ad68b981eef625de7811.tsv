@@ -1,0 +1,6 @@
+level	page_num	block_num	par_num	line_num	word_num	left	top	width	height	conf	text
+1	1	0	0	0	0	0	0	239	42	-1	
+2	1	1	0	0	0	0	22	239	20	-1	
+3	1	1	1	0	0	0	22	239	20	-1	
+4	1	1	1	1	0	0	22	239	20	-1	
+5	1	1	1	1	1	0	22	114	20	37.776016	—

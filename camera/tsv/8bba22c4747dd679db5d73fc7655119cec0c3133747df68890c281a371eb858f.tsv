@@ -1,0 +1,9 @@
+level	page_num	block_num	par_num	line_num	word_num	left	top	width	height	conf	text
+1	1	0	0	0	0	0	0	446	66	-1	
+2	1	1	0	0	0	33	18	385	28	-1	
+3	1	1	1	0	0	33	18	385	28	-1	
+4	1	1	1	1	0	33	18	385	28	-1	
+5	1	1	1	1	1	29	14	93	41	30.413147	Smart
+5	1	1	1	1	2	127	18	291	28	94.306824	Mobile,
+5	1	1	1	1	3	254	14	93	41	94.972427	Smooth
+5	1	1	1	1	4	363	14	59	41	96.587639	Life

@@ -1,0 +1,16 @@
+{
+  "parser_version": 2,
+  "raw_tsv": "level\tpage_num\tblock_num\tpar_num\tline_num\tword_num\tleft\ttop\twidth\theight\tconf\ttext\n1\t1\t0\t0\t0\t0\t0\t0\t267\t62\t-1\t\n2\t1\t1\t0\t0\t0\t89\t45\t33\t17\t-1\t\n3\t1\t1\t1\t0\t0\t89\t45\t33\t17\t-1\t\n4\t1\t1\t1\t1\t0\t89\t45\t33\t17\t-1\t\n5\t1\t1\t1\t1\t1\t89\t45\t33\t17\t16.601524\tfeat\n",
+  "text": "feat",
+  "normalized": "FEAT",
+  "characters": 4,
+  "confidence_mass": 0.66406096,
+  "confidence": 0.16601524,
+  "seconds": 0.11871339200001785,
+  "words": [
+    {
+      "text": "feat",
+      "confidence": 16.601524
+    }
+  ]
+}

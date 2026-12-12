@@ -1,0 +1,16 @@
+{
+  "parser_version": 2,
+  "raw_tsv": "level\tpage_num\tblock_num\tpar_num\tline_num\tword_num\tleft\ttop\twidth\theight\tconf\ttext\n1\t1\t0\t0\t0\t0\t0\t0\t288\t57\t-1\t\n2\t1\t1\t0\t0\t0\t3\t0\t285\t46\t-1\t\n3\t1\t1\t1\t0\t0\t3\t0\t285\t46\t-1\t\n4\t1\t1\t1\t1\t0\t3\t0\t285\t46\t-1\t\n5\t1\t1\t1\t1\t1\t3\t0\t285\t46\t0.000000\tACCUSAM\n",
+  "text": "ACCUSAM",
+  "normalized": "ACCUSAM",
+  "characters": 7,
+  "confidence_mass": 0.0,
+  "confidence": 0.0,
+  "seconds": 0.10213667600001486,
+  "words": [
+    {
+      "text": "ACCUSAM",
+      "confidence": 0.0
+    }
+  ]
+}

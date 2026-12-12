@@ -1,0 +1,16 @@
+{
+  "parser_version": 2,
+  "raw_tsv": "level\tpage_num\tblock_num\tpar_num\tline_num\tword_num\tleft\ttop\twidth\theight\tconf\ttext\n1\t1\t0\t0\t0\t0\t0\t0\t214\t97\t-1\t\n2\t1\t1\t0\t0\t0\t29\t22\t156\t51\t-1\t\n3\t1\t1\t1\t0\t0\t29\t22\t156\t51\t-1\t\n4\t1\t1\t1\t1\t0\t29\t22\t156\t51\t-1\t\n5\t1\t1\t1\t1\t1\t29\t22\t156\t51\t32.997887\tArise\n",
+  "text": "Arise",
+  "normalized": "ARISE",
+  "characters": 5,
+  "confidence_mass": 1.6498943499999998,
+  "confidence": 0.32997887,
+  "seconds": 0.08757492899999875,
+  "words": [
+    {
+      "text": "Arise",
+      "confidence": 32.997887
+    }
+  ]
+}

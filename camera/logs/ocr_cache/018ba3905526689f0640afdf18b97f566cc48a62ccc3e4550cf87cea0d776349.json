@@ -1,0 +1,20 @@
+{
+  "parser_version": 2,
+  "raw_tsv": "level\tpage_num\tblock_num\tpar_num\tline_num\tword_num\tleft\ttop\twidth\theight\tconf\ttext\n1\t1\t0\t0\t0\t0\t0\t0\t292\t51\t-1\t\n2\t1\t1\t0\t0\t0\t0\t3\t283\t48\t-1\t\n3\t1\t1\t1\t0\t0\t0\t3\t283\t48\t-1\t\n4\t1\t1\t1\t1\t0\t0\t3\t283\t48\t-1\t\n5\t1\t1\t1\t1\t1\t0\t3\t169\t48\t71.209930\tNutrition\n5\t1\t1\t1\t1\t2\t183\t14\t100\t33\t96.976288\tFacts\n",
+  "text": "Nutrition Facts",
+  "normalized": "NUTRITIONFACTS",
+  "characters": 14,
+  "confidence_mass": 11.2577081,
+  "confidence": 0.8041220071428572,
+  "seconds": 0.1435823670000218,
+  "words": [
+    {
+      "text": "Nutrition",
+      "confidence": 71.20993
+    },
+    {
+      "text": "Facts",
+      "confidence": 96.976288
+    }
+  ]
+}

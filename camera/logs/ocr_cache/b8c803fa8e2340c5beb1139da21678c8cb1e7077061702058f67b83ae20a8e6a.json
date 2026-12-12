@@ -1,0 +1,28 @@
+{
+  "parser_version": 2,
+  "raw_tsv": "level\tpage_num\tblock_num\tpar_num\tline_num\tword_num\tleft\ttop\twidth\theight\tconf\ttext\n1\t1\t0\t0\t0\t0\t0\t0\t461\t66\t-1\t\n2\t1\t1\t0\t0\t0\t26\t5\t407\t48\t-1\t\n3\t1\t1\t1\t0\t0\t26\t5\t407\t48\t-1\t\n4\t1\t1\t1\t1\t0\t26\t5\t407\t48\t-1\t\n5\t1\t1\t1\t1\t1\t26\t1\t100\t57\t0.000000\t\u2018Stari\n5\t1\t1\t1\t1\t2\t130\t5\t303\t48\t0.000000\tMobils,\n5\t1\t1\t1\t1\t3\t259\t1\t101\t57\t8.318977\tSmooth\n5\t1\t1\t1\t1\t4\t373\t1\t63\t57\t49.416718\tLie\n",
+  "text": "\u2018Stari Mobils, Smooth Lie",
+  "normalized": "STARIMOBILSSMOOTHLIE",
+  "characters": 20,
+  "confidence_mass": 1.9816401600000002,
+  "confidence": 0.09908200800000001,
+  "seconds": 0.11218212200003563,
+  "words": [
+    {
+      "text": "\u2018Stari",
+      "confidence": 0.0
+    },
+    {
+      "text": "Mobils,",
+      "confidence": 0.0
+    },
+    {
+      "text": "Smooth",
+      "confidence": 8.318977
+    },
+    {
+      "text": "Lie",
+      "confidence": 49.416718
+    }
+  ]
+}

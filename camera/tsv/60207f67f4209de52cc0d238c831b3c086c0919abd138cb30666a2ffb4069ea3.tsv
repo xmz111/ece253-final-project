@@ -1,0 +1,8 @@
+level	page_num	block_num	par_num	line_num	word_num	left	top	width	height	conf	text
+1	1	0	0	0	0	0	0	336	56	-1	
+2	1	1	0	0	0	26	15	286	26	-1	
+3	1	1	1	0	0	26	15	286	26	-1	
+4	1	1	1	1	0	26	15	286	26	-1	
+5	1	1	1	1	1	26	15	67	26	96.135902	Sony
+5	1	1	1	1	2	103	15	87	21	95.437889	Honda
+5	1	1	1	1	3	200	15	112	26	96.233284	Mobility

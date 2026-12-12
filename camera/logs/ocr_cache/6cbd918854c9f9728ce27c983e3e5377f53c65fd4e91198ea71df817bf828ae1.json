@@ -1,0 +1,16 @@
+{
+  "parser_version": 2,
+  "raw_tsv": "level\tpage_num\tblock_num\tpar_num\tline_num\tword_num\tleft\ttop\twidth\theight\tconf\ttext\n1\t1\t0\t0\t0\t0\t0\t0\t234\t69\t-1\t\n2\t1\t1\t0\t0\t0\t0\t0\t234\t69\t-1\t\n3\t1\t1\t1\t0\t0\t0\t0\t234\t69\t-1\t\n4\t1\t1\t1\t1\t0\t0\t0\t234\t69\t-1\t\n5\t1\t1\t1\t1\t1\t0\t0\t234\t69\t43.109077\tGatti\n",
+  "text": "Gatti",
+  "normalized": "GATTI",
+  "characters": 5,
+  "confidence_mass": 2.1554538500000002,
+  "confidence": 0.43109077000000007,
+  "seconds": 0.10084564400000318,
+  "words": [
+    {
+      "text": "Gatti",
+      "confidence": 43.109077
+    }
+  ]
+}

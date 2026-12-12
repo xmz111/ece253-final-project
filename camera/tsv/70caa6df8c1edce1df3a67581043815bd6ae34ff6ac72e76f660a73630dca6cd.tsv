@@ -1,0 +1,8 @@
+level	page_num	block_num	par_num	line_num	word_num	left	top	width	height	conf	text
+1	1	0	0	0	0	0	0	288	57	-1	
+2	1	1	0	0	0	3	0	285	57	-1	
+3	1	1	1	0	0	3	0	285	57	-1	
+4	1	1	1	1	0	3	0	285	57	-1	
+5	1	1	1	1	1	3	0	285	57	0.000000	ECU
+5	1	1	1	1	2	185	0	29	57	0.000000	SaS
+5	1	1	1	1	3	237	0	48	57	12.386856	ssi

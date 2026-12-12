@@ -1,0 +1,28 @@
+{
+  "parser_version": 2,
+  "raw_tsv": "level\tpage_num\tblock_num\tpar_num\tline_num\tword_num\tleft\ttop\twidth\theight\tconf\ttext\n1\t1\t0\t0\t0\t0\t0\t0\t488\t89\t-1\t\n2\t1\t1\t0\t0\t0\t0\t20\t488\t69\t-1\t\n3\t1\t1\t1\t0\t0\t0\t20\t488\t69\t-1\t\n4\t1\t1\t1\t1\t0\t0\t20\t488\t69\t-1\t\n5\t1\t1\t1\t1\t1\t0\t20\t98\t57\t41.499180\tTTS\n5\t1\t1\t1\t1\t2\t121\t16\t38\t73\t32.571701\tAs\n5\t1\t1\t1\t1\t3\t182\t16\t128\t73\t41.799919\tMoone\n5\t1\t1\t1\t1\t4\t334\t38\t146\t47\t12.121338\tiwiges\n",
+  "text": "TTS As Moone iwiges",
+  "normalized": "TTSASMOONEIWIGES",
+  "characters": 16,
+  "confidence_mass": 4.71368565,
+  "confidence": 0.294605353125,
+  "seconds": 0.10549925800000892,
+  "words": [
+    {
+      "text": "TTS",
+      "confidence": 41.49918
+    },
+    {
+      "text": "As",
+      "confidence": 32.571701
+    },
+    {
+      "text": "Moone",
+      "confidence": 41.799919
+    },
+    {
+      "text": "iwiges",
+      "confidence": 12.121338
+    }
+  ]
+}

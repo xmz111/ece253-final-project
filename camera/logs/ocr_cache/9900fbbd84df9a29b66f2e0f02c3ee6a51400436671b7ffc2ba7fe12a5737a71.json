@@ -1,0 +1,20 @@
+{
+  "parser_version": 2,
+  "raw_tsv": "level\tpage_num\tblock_num\tpar_num\tline_num\tword_num\tleft\ttop\twidth\theight\tconf\ttext\n1\t1\t0\t0\t0\t0\t0\t0\t261\t58\t-1\t\n2\t1\t1\t0\t0\t0\t15\t13\t220\t34\t-1\t\n3\t1\t1\t1\t0\t0\t15\t13\t220\t34\t-1\t\n4\t1\t1\t1\t1\t0\t15\t13\t220\t34\t-1\t\n5\t1\t1\t1\t1\t1\t15\t13\t75\t34\t0.000000\t(Ay\n5\t1\t1\t1\t1\t2\t100\t16\t135\t26\t0.000000\tSunstiak\n",
+  "text": "(Ay Sunstiak",
+  "normalized": "AYSUNSTIAK",
+  "characters": 10,
+  "confidence_mass": 0.0,
+  "confidence": 0.0,
+  "seconds": 0.10903093500002115,
+  "words": [
+    {
+      "text": "(Ay",
+      "confidence": 0.0
+    },
+    {
+      "text": "Sunstiak",
+      "confidence": 0.0
+    }
+  ]
+}

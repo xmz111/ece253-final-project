@@ -1,0 +1,32 @@
+{
+  "parser_version": 2,
+  "raw_tsv": "level\tpage_num\tblock_num\tpar_num\tline_num\tword_num\tleft\ttop\twidth\theight\tconf\ttext\n1\t1\t0\t0\t0\t0\t0\t0\t336\t56\t-1\t\n2\t1\t1\t0\t0\t0\t3\t14\t333\t28\t-1\t\n3\t1\t1\t1\t0\t0\t3\t14\t333\t28\t-1\t\n4\t1\t1\t1\t1\t0\t3\t14\t333\t28\t-1\t\n5\t1\t1\t1\t1\t1\t3\t0\t73\t46\t0.000000\tisseaesan\n5\t1\t1\t1\t1\t2\t80\t0\t30\t46\t0.000000\tyyy\n5\t1\t1\t1\t1\t3\t126\t15\t28\t22\t0.000000\tCnAA\n5\t1\t1\t1\t1\t4\t161\t15\t62\t22\t0.568840\tRANT\n5\t1\t1\t1\t1\t5\t230\t0\t65\t46\t0.000000\tEANADNEL\n",
+  "text": "isseaesan yyy CnAA RANT EANADNEL",
+  "normalized": "ISSEAESANYYYCNAARANTEANADNEL",
+  "characters": 28,
+  "confidence_mass": 0.0227536,
+  "confidence": 0.0008126285714285714,
+  "seconds": 0.13705566200002295,
+  "words": [
+    {
+      "text": "isseaesan",
+      "confidence": 0.0
+    },
+    {
+      "text": "yyy",
+      "confidence": 0.0
+    },
+    {
+      "text": "CnAA",
+      "confidence": 0.0
+    },
+    {
+      "text": "RANT",
+      "confidence": 0.56884
+    },
+    {
+      "text": "EANADNEL",
+      "confidence": 0.0
+    }
+  ]
+}
