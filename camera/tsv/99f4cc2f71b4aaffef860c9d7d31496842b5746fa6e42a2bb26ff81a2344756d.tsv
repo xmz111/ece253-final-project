@@ -1,9 +1,0 @@
-level	page_num	block_num	par_num	line_num	word_num	left	top	width	height	conf	text
-1	1	0	0	0	0	0	0	430	68	-1	
-2	1	1	0	0	0	30	21	373	27	-1	
-3	1	1	1	0	0	30	21	373	27	-1	
-4	1	1	1	1	0	30	21	373	27	-1	
-5	1	1	1	1	1	30	23	83	22	80.365555	Smart
-5	1	1	1	1	2	123	21	101	27	35.940903	Mobiles,
-5	1	1	1	1	3	234	23	109	24	90.667519	Smooth
-5	1	1	1	1	4	352	24	51	24	69.067474	Lite

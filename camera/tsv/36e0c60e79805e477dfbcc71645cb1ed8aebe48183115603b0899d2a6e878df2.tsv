@@ -1,8 +1,0 @@
-level	page_num	block_num	par_num	line_num	word_num	left	top	width	height	conf	text
-1	1	0	0	0	0	0	0	496	87	-1	
-2	1	1	0	0	0	23	20	449	67	-1	
-3	1	1	1	0	0	23	20	449	67	-1	
-4	1	1	1	1	0	23	20	449	67	-1	
-5	1	1	1	1	1	23	16	115	71	88.333466	75%
-5	1	1	1	1	2	166	16	161	71	88.333466	Alcohol
-5	1	1	1	1	3	359	37	113	47	70.289444	Wipes

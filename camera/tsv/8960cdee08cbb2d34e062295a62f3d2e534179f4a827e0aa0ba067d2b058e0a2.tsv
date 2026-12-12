@@ -1,9 +1,0 @@
-level	page_num	block_num	par_num	line_num	word_num	left	top	width	height	conf	text
-1	1	0	0	0	0	0	0	284	60	-1	
-2	1	1	0	0	0	0	0	284	60	-1	
-3	1	1	1	0	0	0	0	284	60	-1	
-4	1	1	1	1	0	0	0	284	60	-1	
-5	1	1	1	1	1	0	0	284	60	34.222366	{AUC
-5	1	1	1	1	2	140	0	15	60	0.000000	NG
-5	1	1	1	1	3	165	0	40	60	0.000000	SaS
-5	1	1	1	1	4	230	0	50	60	33.899597	sss

@@ -1,8 +1,0 @@
-level	page_num	block_num	par_num	line_num	word_num	left	top	width	height	conf	text
-1	1	0	0	0	0	0	0	496	87	-1	
-2	1	1	0	0	0	3	15	483	72	-1	
-3	1	1	1	0	0	3	8	483	79	-1	
-4	1	1	1	1	0	3	15	483	72	-1	
-5	1	1	1	1	1	3	8	144	79	66.439255	G7
-5	1	1	1	1	2	203	19	133	68	20.699249	esol
-5	1	1	1	1	3	364	25	122	62	57.508812	Wises

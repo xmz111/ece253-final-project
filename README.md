@@ -4,25 +4,7 @@ Zanyi Wang and Max Huang, December 2026.
 
 This repository contains the code, generated data, recorded results, and report source for our final project. We compare MSRCR, gamma correction, Wiener filtering, Richardson–Lucy, processing order, and two OCR-based selection rules. The experiment runs on CPU.
 
-We tested classical restoration on synthetic documents and 40 phone photographs of ten products. The public checks use three LOL examples and two GoPro pairs. The proposed instruction-based editor and CGR were not implemented.
-
-## Phone photographs and Table 12
-
-[Camera inputs](camera/photos) include 20 development views and 20 held-out views of five different products. We used the first 20 WebPs as received and oriented and resized the second group of JPEGs to 1536 × 2048 PNGs. The evaluator includes manually marked boxes and one transcription per product. Bright, Blur, Dim and Both are visual categories. The held-out input CER was 28.02%. Mean confidence reached 24.69% and the empty-reading fallback reached 26.14%.
-
-Run these commands from the project root in a separate Python 3.12 environment with Tesseract 5.5.0 on PATH and English data installed.
-
-```bash
-python -m pip install numpy==2.3.5 scipy==1.17.0 Pillow==13.0.0 scikit-image==0.26.0
-python camera/evaluate.py
-python camera/summarize.py
-```
-
-[Summary](camera/summary.csv) · [Paired readings](camera/paired_changes.csv) · [All 440 results](camera/Camera_Raw_Results.csv)
-
-The summary script checks OCR logs against the candidate images. Raw results use paths relative to camera. CER is a fraction in the cer field and a percentage in cer_percent. Cached logs are in camera/logs. To repeat OCR from scratch, move that folder outside the project before evaluating. Use the same English model for comparable scores.
-
-## Synthetic benchmark
+The completed scope uses classical restoration. The instruction-based editor, CGR, and camera collection in the original proposal were not completed. Our own images are generated documents, not photographs. The public checks use three LOL examples and two GoPro pairs, not the full benchmarks.
 
 The final report includes the authors' confirmed contributions: Zanyi Wang 50% and Max Huang 50%.
 
@@ -100,14 +82,14 @@ cd final_project/report_icassp
 tectonic report.tex
 ```
 
-The report for handout 7 is `final_project/report_icassp/report.tex`. The official ICASSP 2027 files are included unchanged; their URLs and hashes are in `template_provenance.json`. The course requires at least eight pages, so the conference's shorter submission page limit does not apply here. To compile the included report directly, run `pdflatex report.tex` twice in `final_project/report_icassp`. The confirmed contribution percentages and GitHub URL are recorded in `settings.json`.
+The report for handout 7 is `final_project/report_icassp/report.tex`. The official ICASSP 2027 files are included unchanged; their URLs and hashes are in `template_provenance.json`. The course requires at least eight pages, so the conference's shorter submission page limit does not apply here. From the repository root, `.venv/bin/python final_project/report_icassp/build_report.py` checks the required fields, compiles the report, and copies the PDF to `Final_Submission/`. The confirmed contribution percentages and GitHub URL are recorded in `settings.json`.
 
 The optional `build_deliverables.py` can rebuild a presentation and notes from these results. Those presentation files are outside this report revision and are not included here.
 
 ## How to read the results
 
 - Main CER is the mean per-image edit distance divided by correct-text length. Strings are uppercased and restricted to A–Z and digits. Spaces, punctuation, and decimal points are not evaluated.
-- PSNR and SSIM use RGB images with a 16-pixel border crop. Synthetic OCR uses the full image. Phone OCR uses a manually located line.
+- PSNR and SSIM use RGB images with a 16-pixel border crop. OCR uses the full unscaled image.
 - Synthetic deblurring uses the true kernel. Public deblurring uses an estimated straight-line kernel.
 - Both selection rules use OCR words and confidence, never the correct text or clean reference to choose a test output. The original input is a candidate.
 - Bootstrap intervals resample complete source images, keeping all three severity variants together.

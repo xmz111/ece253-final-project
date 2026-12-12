@@ -1,8 +1,0 @@
-level	page_num	block_num	par_num	line_num	word_num	left	top	width	height	conf	text
-1	1	0	0	0	0	0	0	464	61	-1	
-2	1	1	0	0	0	0	0	464	61	-1	
-3	1	1	1	0	0	0	0	464	61	-1	
-4	1	1	1	1	0	0	0	464	61	-1	
-5	1	1	1	1	1	0	0	464	61	14.021416	wo
-5	1	1	1	1	2	177	0	78	61	22.253487	S=
-5	1	1	1	1	3	279	0	184	61	39.223282	26S

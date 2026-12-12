@@ -11,14 +11,11 @@
 \title{Low-Light Enhancement and Motion Deblurring for Text Recognition}
 \name{Zanyi Wang \qquad Max Huang}
 \address{ECE 253 --- Digital Image Processing\\Final Project Report, December 2026}
-\renewcommand{\dbltopfraction}{.88}
-\renewcommand{\textfraction}{.10}
-\setcounter{dbltopnumber}{3}
 \begin{document}
 \maketitle
 
 \begin{abstract}
-We compare low-light enhancement and motion deblurring for images containing text. The methods are multiscale Retinex, gamma correction, Wiener filtering, and Richardson--Lucy deconvolution. We also test denoising before enhancement, both processing orders for combined artifacts, and two rules that select an output using OCR confidence. Our synthetic dataset contains 160 generated originals: 32 for parameter selection and 128 for testing at three degradation levels. Mean-confidence selection gives character error rates of \LowMean\%, \BlurMean\%, and \JointMean\% for low light, motion blur, and both together, compared with input errors of \LowInput\%, \BlurInput\%, and \JointInput\%. Coverage-based selection is slightly better for blur, at \BlurCoverage\%, but the difference between the two selectors is small. We developed an empty-reading fallback on 20 phone photos and tested it on 20 photos of five new products. On held-out text lines, mean confidence reduced error from 28.02\% to 24.69\%, while the fallback reached 26.14\%. Public-image checks also show that known-kernel synthetic results do not carry over directly to estimated-kernel deblurring.
+We compare low-light enhancement and motion deblurring for images containing text. The methods are multiscale Retinex, gamma correction, Wiener filtering, and Richardson--Lucy deconvolution. We also test denoising before enhancement, both processing orders for combined artifacts, and two rules that select an output using OCR confidence. Our dataset contains 160 generated originals: 32 for parameter selection and 128 for testing at three degradation levels. Mean-confidence selection gives character error rates of \LowMean\%, \BlurMean\%, and \JointMean\% for low light, motion blur, and both together, compared with input errors of \LowInput\%, \BlurInput\%, and \JointInput\%. Coverage-based selection is slightly better for blur, at \BlurCoverage\%, but the difference between the two selectors is small. Combined severe degradation remains difficult. Public-image checks also show that known-kernel synthetic results do not carry over directly to estimated-kernel deblurring.
 \end{abstract}
 
 \begin{keywords}
@@ -38,7 +35,7 @@ Generated receipts, labels, and menus provide clean references and exact text. P
 
 The lowest mean CER was obtained by \LowBest{} for low light, \BlurBest{} for blur, and \JointBest{} for combined artifacts. Section~\ref{sec:results} gives the severity breakdowns and failure cases. OCR confidence can be high for an incorrect word, so selection does not guarantee improvement.
 
-Our original proposal included a frozen instruction-based image editor and classical-guided generative restoration (CGR). We did not implement that part. The completed experiments use classical methods with OCR-based selection, run on CPU. We also photographed ten products to test whether these selection rules help read short labels under changes in lighting and blur.
+Our original proposal included a frozen instruction-based image editor and classical-guided generative restoration (CGR). We did not implement that part. The completed experiments use classical methods with OCR-based selection, run on CPU. The planned camera collection was also not completed. We state these changes here because the generated data and the classical experiments should not be mistaken for the broader proposed system.
 
 \section{Literature Review}
 \subsection{Classical low-light enhancement}
@@ -73,7 +70,7 @@ We created 160 original RGB images at $512\times360$ pixels. The three layout fa
 
 The source IDs are 30--189. IDs 30--61 form the 32-image validation split; IDs 62--189 form the 128-image test split. The earlier pilot used IDs 0--29 and is excluded. We use master seed 253 and retain the per-source seeds and hashes. All nine degraded versions of a source remain in the same split. This prevents a different severity of the same original from appearing in validation and test.
 
-The split is by source image, but the three layout families and the font family are shared across splits. This is a limited test of new strings and image variations, not a test of entirely new document styles. These 160 originals are generated. They give exact alignment and text labels, but do not include lens distortion, sensor processing, perspective changes, or uncontrolled lighting from a physical camera.
+The split is by source image, but the three layout families and the font family are shared across splits. This is a limited test of new strings and image variations, not a test of entirely new document styles. The data are generated originals rather than camera captures. They give exact alignment and text labels, but do not include lens distortion, sensor processing, perspective changes, or uncontrolled lighting from a physical camera.
 
 \begin{table}[t]
 \caption{Data used in the completed experiment.}
@@ -89,17 +86,10 @@ Motion blur & 480 variants: 96 validation, 384 test \\
 Combined artifacts & 480 variants: 96 validation, 384 test \\
 LOL author examples & 3 low-light images, visual comparison \\
 GoPro author examples & 2 blur/sharp pairs \\
-Physical-camera subset & 40 photos of 10 products \\
+Physical-camera subset & 0 images; not completed \\
 \bottomrule
 \end{tabular}
 \end{table}
-
-\subsection{Phone photographs}
-We photographed ten products against a light background. The first five products provided 20 development images. After fixing the fallback rule, we evaluated it on 20 photographs of five different products. No product appears in both sets. Each set includes one brighter and one dimmer pair per product, with a relatively sharp and a nominally blurred view in each pair. We assigned these categories by visual inspection and capture order. Blur varies across products and is slight in some pairs. We did not measure illumination or camera motion.
-
-We used the original development WebPs and applied orientation correction and Lanczos resizing to the new JPEGs. All inputs measured $1536\times2048$ pixels. Encoding differences may affect comparisons between sets. Within each set, all methods received the same crops.
-
-We transcribed one line per product from a clear view and manually marked that line in all four images before scoring. Figures~\ref{fig:labels} and~\ref{fig:testlabels} show all 40 crops. This tests recognition given a known text location. Separate captures differ in scale, pose and reflections, so we do not use them as aligned references for PSNR or SSIM.
 
 \subsection{Low-light model}
 For a clean image $I$ in $[0,1]$, the initial signal is $s=\beta I^\gamma$. We then apply Poisson sampling with scale $p=650\beta$ and add Gaussian read noise. Before clipping, the blue channel is multiplied by 1.06. The final image is quantized to 8-bit RGB. In simplified form,
@@ -130,7 +120,7 @@ Severe & .25 & 2.9 & .015 & 31\\
 \end{tabular}
 \end{table}
 
-\begin{figure*}[!t]
+\begin{figure*}[t]
 \centering
 \includegraphics[width=.94\textwidth]{degradations.png}
 \caption{Generated test source 62. Columns show the clean image, low light, motion blur, and both artifacts. Rows show mild, medium, and severe degradation. This source was chosen before the test run and is also used in the main result examples.}
@@ -182,7 +172,7 @@ The low-light candidate set contains input, MSRCR, gamma, and denoised gamma. Th
 
 Including the input matters. It allows a selector to keep an image when processing damages the text. It does not guarantee improvement, because the selector can still assign the wrong ranking. No spelling correction or manual replacement of recognized text is applied after selection.
 
-\begin{figure*}[!t]
+\begin{figure*}[t]
 \centering\includegraphics[width=.95\textwidth]{pipeline.png}
 \caption{The image-to-text system. Each candidate is passed to the same OCR engine. The selected image and its OCR text are returned. The clean reference and correct strings are used for evaluation, not for choosing a test output.}
 \label{fig:system}
@@ -210,12 +200,12 @@ We search gamma exponents $\{0.5,0.7,1.0\}$, Wiener constants $\{0.001,0.003,0.0
 \centering\small\input{tables/tuning.tex}
 \end{table}
 
-Synthetic OCR uses Tesseract 5.5.0, the English language model, and page segmentation mode 6. Images are not enlarged or cropped using text labels. We pass the full saved 8-bit RGB image to the engine and parse its TSV word output. Quotes in recognized words are treated literally, not as CSV quoting. Raw TSV is retained with each cached call, allowing the reported words, confidences, and lengths to be checked.
+OCR uses Tesseract 5.5.0, the English language model, and page segmentation mode 6. Images are not enlarged or cropped using text labels. We pass the full saved 8-bit RGB image to the engine and parse its TSV word output. Quotes in recognized words are treated literally, not as CSV quoting. Raw TSV is retained with each cached call, allowing the reported words, confidences, and lengths to be checked.
 
 During final verification we found that a CSV-style parser could absorb later TSV rows when a recognized word began with a quote. That would count TSV fields as recognized characters. We corrected the parser, added regression checks, discarded the old scoring caches, and repeated parameter selection and evaluation. All final tables use the corrected run. This correction changes score calculation, not the image restoration algorithms or the source split.
 
 \subsection{Metrics and uncertainty}
-PSNR uses the mean squared error over RGB channels on the $[0,1]$ scale. SSIM uses a Gaussian window with sigma 1.5 and population covariance. We crop 16 pixels from each side for these two metrics. The synthetic OCR metric uses the full image and normalizes both strings by uppercasing and retaining only A--Z and 0--9. CER is
+PSNR uses the mean squared error over RGB channels on the $[0,1]$ scale. SSIM uses a Gaussian window with sigma 1.5 and population covariance. We crop 16 pixels from each side for these two metrics. The OCR metric uses the full image and normalizes both strings by uppercasing and retaining only A--Z and 0--9. CER is
 \begin{equation}
  \cer=\frac{d_{\mathrm{edit}}(\text{correct text},\text{OCR text})}{\text{number of correct characters}}.
 \end{equation}
@@ -240,7 +230,7 @@ The input CER is \LowInput\%. Mean-confidence selection gives \LowMean\%, and co
 
 MSRCR raises PSNR from 7.62 to 15.75 dB but increases CER from 11.19\% to 14.66\%. Its local contrast and channel normalization improve some visible details while also emphasizing unwanted marks. The OCR engine already reads many dark characters in the input because their contrast against the background is retained. Brightening those images therefore has less room to help than their low input PSNR might suggest.
 
-\begin{figure*}[!t]
+\begin{figure*}[t]
 \centering\includegraphics[width=\textwidth]{low_light.png}
 \caption{Low-light outputs for test source 62 at medium severity. The crop is identical across outputs. The displayed CER belongs to this image, while Table~\ref{tab:low} averages all 384 test pairs.}
 \label{fig:low}
@@ -257,7 +247,7 @@ Table~\ref{tab:blur} shows the blur-only comparison. Input CER is \BlurInput\%, 
 
 Wiener is the strongest fixed method here, reducing CER from 62.01\% to 13.55\%. RL gives 39.24\%, even though its SSIM of 0.723 is higher than Wiener's 0.576. The lower SSIM of Wiener does not prevent it from recovering more readable character strokes. Coverage selection reaches 13.37\%, only 0.18 percentage points below Wiener. That small average improvement requires generating and reading all three candidates; a fixed Wiener filter is therefore a reasonable choice when processing cost matters.
 
-\begin{figure*}[!t]
+\begin{figure*}[t]
 \centering\includegraphics[width=\textwidth]{motion_blur.png}
 \caption{Motion-blur outputs for source 62 at medium severity. These are known-kernel results. The public-image comparison later in the report uses estimated kernels.}
 \label{fig:blur}
@@ -276,7 +266,7 @@ The best average CER in this candidate set is obtained by \JointBest{}. Among fi
 
 Operation order matters because enhancement changes the intensity distribution and noise passed to the inverse filter. Conversely, deconvolution can create small oscillations that a later gamma curve makes visible. Neither ordering is guaranteed to work for every image. Severe blur can merge strokes before the image is darkened, leaving ambiguity that brightness correction cannot resolve.
 
-\begin{figure*}[!t]
+\begin{figure*}[t]
 \centering\includegraphics[width=\textwidth]{combined.png}
 \caption{Combined-artifact outputs on the same medium-severity source. Selection is based on OCR words and confidence; the correct text is used only to score the chosen result.}
 \label{fig:joint}
@@ -293,7 +283,7 @@ The two selectors change rank across low-light severity levels. Coverage gives o
 \centering\small\input{tables/severity.tex}
 \end{table}
 
-\begin{figure*}[!t]
+\begin{figure*}[t]
 \centering\includegraphics[width=\textwidth]{severity.png}
 \caption{CER by degradation severity. Error bars are omitted here for readability; paired source-bootstrap comparisons are reported in Table~\ref{tab:ci}. Each point averages 128 source images.}
 \label{fig:severity}
@@ -303,7 +293,7 @@ Macro and micro CER answer slightly different questions. Macro CER gives the sam
 
 On low-light images, coverage yields an exact-match rate of 55.99\%, versus 50.52\% for mean confidence, despite having slightly higher average CER. On the combined task these rates fall to 10.94\% and 8.07\%. Most documents with both artifacts still contain errors after selection.
 
-\begin{table*}[!t]
+\begin{table*}[t]
 \caption{Text measures for the input and selection rules. All values are percentages. Exact means the entire normalized transcript is correct; punctuation and spacing are not scored.}
 \label{tab:textmetrics}
 \centering\small\input{tables/text_measures.tex}
@@ -314,7 +304,7 @@ The candidate sets are identical for the two selection rules. Their difference i
 
 Coverage minus mean confidence is +0.44 percentage points for low light and $-0.10$ for blur. Both confidence intervals cross zero, so these small ranking differences are inconclusive under this resampling procedure. For combined artifacts, the difference is +6.44 points with a 95\% interval of [4.14, 8.80]. Mean confidence is more successful in that setting. Coverage still improves on the unprocessed input in all three aggregate comparisons.
 
-\begin{table*}[!t]
+\begin{table*}[t]
 \caption{Coverage-selection CER minus the baseline CER, in percentage points, with paired 95\% source-bootstrap intervals. An interval crossing zero does not establish a consistent difference in this test.}
 \label{tab:ci}
 \centering\small\input{tables/bootstrap.tex}
@@ -335,11 +325,11 @@ Running every candidate is a limitation if the system must process a live camera
 
 The recorded selector costs are 1.24 seconds for low light, 1.97 seconds for blur, and 4.88 seconds for combined artifacts. Wiener filtering itself takes about 0.060 seconds in the blur task. These figures do not support a real-time claim for the full selection system on the measured CPU setup.
 
-\section{Public Images and Phone Photographs}
+\section{Public-Image Checks and Discussion}
 \subsection{LOL examples}
 Figure~\ref{fig:publiclow} compares enhancement on the first LOL example file. The methods use the parameters selected from generated validation data. Natural scenes contain lighting variation, texture, and noise patterns absent from the three document layouts. These examples help show visual side effects, but no paired reference or text labels were used for this subset. We therefore report no PSNR, SSIM, or CER for LOL.
 
-\begin{figure*}[!t]
+\begin{figure*}[t]
 \centering\includegraphics[width=.96\textwidth]{public_low.png}
 \caption{Visual comparison on the LOL authors' example 1.png. The downloaded subset has no paired normal-light references.}
 \label{fig:publiclow}
@@ -350,7 +340,7 @@ Figure~\ref{fig:publicblur} shows the Flower pair after deblurring with an estim
 
 Mean PSNR falls from 25.34 dB in the blurred inputs to 12.88 dB for Wiener and 17.66 dB for RL. Mean SSIM also falls from 0.818 to 0.173 and 0.435. Both methods damage these two examples with the estimated kernels. The useful synthetic OCR results therefore depend strongly on the supplied blur model; they are not evidence that this kernel-search procedure works on real motion.
 
-\begin{figure*}[!t]
+\begin{figure*}[t]
 \centering\includegraphics[width=.96\textwidth]{public_blur.png}
 \caption{GoPro Flower example. The reference is used only for scoring. The estimated kernel introduces visible ringing, especially around high-contrast flower edges.}
 \label{fig:publicblur}
@@ -358,90 +348,16 @@ Mean PSNR falls from 25.34 dB in the blurred inputs to 12.88 dB for Wiener and 1
 
 We also applied the medium low-light simulator to the two real blurred inputs, keeping the original sharp references. The PSF was estimated from the original brighter blurry image before darkening. That supplies extra information unavailable in a strictly blind joint problem. This additional check combines real blur with simulated darkness; it is not a pair captured under actual joint low-light motion. No OCR accuracy is reported because correct text labels are unavailable.
 
-\begin{table*}[!t]
+\begin{table*}[t]
 \caption{Two GoPro author pairs, with and without added simulated low light. The joint case uses a kernel estimated from the brighter original blurred input. These are example means, not benchmark scores.}
 \label{tab:public}
 \centering\small\input{tables/public.tex}
 \end{table*}
 
-\begin{figure*}[!t]
-\centering\small
-\setlength{\tabcolsep}{2pt}
-\begin{tabular}{ccccc}
-Product & Bright & Bright with blur & Dim & Dim with blur \\
-\midrule
-\raisebox{-.5\height}{\includegraphics[width=.060\textwidth]{Cocoa.jpg}} & \raisebox{-.5\height}{\includegraphics[width=.215\textwidth]{1920.png}} & \raisebox{-.5\height}{\includegraphics[width=.215\textwidth]{1923.png}} & \raisebox{-.5\height}{\includegraphics[width=.215\textwidth]{1925.png}} & \raisebox{-.5\height}{\includegraphics[width=.215\textwidth]{1927.png}} \\[2pt]
-\raisebox{-.5\height}{\includegraphics[width=.060\textwidth]{Noodles.jpg}} & \raisebox{-.5\height}{\includegraphics[width=.215\textwidth]{1928.png}} & \raisebox{-.5\height}{\includegraphics[width=.215\textwidth]{1930.png}} & \raisebox{-.5\height}{\includegraphics[width=.215\textwidth]{1942.png}} & \raisebox{-.5\height}{\includegraphics[width=.215\textwidth]{1943.png}} \\[2pt]
-\raisebox{-.5\height}{\includegraphics[width=.060\textwidth]{Pepper.jpg}} & \raisebox{-.5\height}{\includegraphics[width=.215\textwidth]{1950.png}} & \raisebox{-.5\height}{\includegraphics[width=.215\textwidth]{1956.png}} & \raisebox{-.5\height}{\includegraphics[width=.215\textwidth]{1960.png}} & \raisebox{-.5\height}{\includegraphics[width=.215\textwidth]{1965.png}} \\[2pt]
-\raisebox{-.5\height}{\includegraphics[width=.060\textwidth]{Box.jpg}} & \raisebox{-.5\height}{\includegraphics[width=.215\textwidth]{1969.png}} & \raisebox{-.5\height}{\includegraphics[width=.215\textwidth]{1971.png}} & \raisebox{-.5\height}{\includegraphics[width=.215\textwidth]{1977.png}} & \raisebox{-.5\height}{\includegraphics[width=.215\textwidth]{1981.png}} \\[2pt]
-\raisebox{-.5\height}{\includegraphics[width=.060\textwidth]{Case.jpg}} & \raisebox{-.5\height}{\includegraphics[width=.215\textwidth]{1982.png}} & \raisebox{-.5\height}{\includegraphics[width=.215\textwidth]{1994.png}} & \raisebox{-.5\height}{\includegraphics[width=.215\textwidth]{2002.png}} & \raisebox{-.5\height}{\includegraphics[width=.215\textwidth]{2034.png}} \\[2pt]
-\end{tabular}
-\caption{Development products. Each row shows the same line in four separate captures. The left column shows the full bright view. The remaining columns show the text regions at a common display width. Glare crosses the cocoa packet, while blur obscures narrow strokes on the pepper bottle.}
-\label{fig:labels}
-\end{figure*}
-\subsection{Reading photographed product labels}
-We applied the same seven combined-artifact candidates to every crop, including bright views. We estimated a line kernel on each crop using the GoPro search and kept the synthetic validation settings ($\gamma=0.7$, Wiener regularization 0.003, 32 RL iterations). Neither selector had access to the transcription. Tesseract used English and page segmentation mode 6 throughout. We averaged normalized CER equally across crops.
-
-We also tried a separate polarity correction for light lettering. When the two outer eight-pixel strips on the left and right had a joint mean RGB intensity below 0.5, we inverted the crop. The two selectors still considered only the original seven candidates.
-
-\subsection{Developing a fallback on five products}
-On the development set, mean confidence reduced mean CER from 36.11\% to 27.30\% but lost one exact reading. On the bright noodle lid, enhancement followed by RL changed the correct normalized text \emph{WITHSHRIMP} to \emph{WIRASHRIMP}. On the dim lid, the same sequence turned a blank into \emph{win SHRIMP}, leaving only two errors. Coverage also rewarded long incorrect outputs. On the blurred bright pepper label, it selected a reading with 36 edits for 12 reference characters, or 300\% CER.
-
-These errors motivated a conservative rule. Keep the input reading if it contains any alphanumeric character after normalization. Otherwise, use the mean-confidence output. This fallback triggered on five development lines and lowered CER to 25.95\%. It preserved all 11 exact readings. By design, it cannot repair a nonempty error.
-
-\begin{figure*}[!t]
-\centering\small
-\setlength{\tabcolsep}{2pt}
-\begin{tabular}{ccccc}
-Product & Bright & Bright with blur & Dim & Dim with blur \\
-\midrule
-\raisebox{-.5\height}{\includegraphics[width=.056\textwidth,height=.075\textwidth,keepaspectratio]{Leads.jpg}} & \raisebox{-.5\height}{\includegraphics[width=.215\textwidth,height=.075\textwidth,keepaspectratio]{2176.png}} & \raisebox{-.5\height}{\includegraphics[width=.215\textwidth,height=.075\textwidth,keepaspectratio]{2179.png}} & \raisebox{-.5\height}{\includegraphics[width=.215\textwidth,height=.075\textwidth,keepaspectratio]{2184.png}} & \raisebox{-.5\height}{\includegraphics[width=.215\textwidth,height=.075\textwidth,keepaspectratio]{2187.png}} \\[2pt]
-\raisebox{-.5\height}{\includegraphics[width=.056\textwidth,height=.075\textwidth,keepaspectratio]{AirTag.jpg}} & \raisebox{-.5\height}{\includegraphics[width=.215\textwidth,height=.075\textwidth,keepaspectratio]{2188.png}} & \raisebox{-.5\height}{\includegraphics[width=.215\textwidth,height=.075\textwidth,keepaspectratio]{2190.png}} & \raisebox{-.5\height}{\includegraphics[width=.215\textwidth,height=.075\textwidth,keepaspectratio]{2197.png}} & \raisebox{-.5\height}{\includegraphics[width=.215\textwidth,height=.075\textwidth,keepaspectratio]{2200.png}} \\[2pt]
-\raisebox{-.5\height}{\includegraphics[width=.056\textwidth,height=.075\textwidth,keepaspectratio]{Wipes.jpg}} & \raisebox{-.5\height}{\includegraphics[width=.215\textwidth,height=.075\textwidth,keepaspectratio]{2202.png}} & \raisebox{-.5\height}{\includegraphics[width=.215\textwidth,height=.075\textwidth,keepaspectratio]{2205.png}} & \raisebox{-.5\height}{\includegraphics[width=.215\textwidth,height=.075\textwidth,keepaspectratio]{2215.png}} & \raisebox{-.5\height}{\includegraphics[width=.215\textwidth,height=.075\textwidth,keepaspectratio]{2216.png}} \\[2pt]
-\raisebox{-.5\height}{\includegraphics[width=.056\textwidth,height=.075\textwidth,keepaspectratio]{Bottle.jpg}} & \raisebox{-.5\height}{\includegraphics[width=.215\textwidth,height=.075\textwidth,keepaspectratio]{2235.png}} & \raisebox{-.5\height}{\includegraphics[width=.215\textwidth,height=.075\textwidth,keepaspectratio]{2238.png}} & \raisebox{-.5\height}{\includegraphics[width=.215\textwidth,height=.075\textwidth,keepaspectratio]{2243.png}} & \raisebox{-.5\height}{\includegraphics[width=.215\textwidth,height=.075\textwidth,keepaspectratio]{2246.png}} \\[2pt]
-\raisebox{-.5\height}{\includegraphics[width=.056\textwidth,height=.075\textwidth,keepaspectratio]{Sunstick.jpg}} & \raisebox{-.5\height}{\includegraphics[width=.215\textwidth,height=.075\textwidth,keepaspectratio]{2268.png}} & \raisebox{-.5\height}{\includegraphics[width=.215\textwidth,height=.075\textwidth,keepaspectratio]{2274.png}} & \raisebox{-.5\height}{\includegraphics[width=.215\textwidth,height=.075\textwidth,keepaspectratio]{2282.png}} & \raisebox{-.5\height}{\includegraphics[width=.215\textwidth,height=.075\textwidth,keepaspectratio]{2285.png}} \\[2pt]
-\end{tabular}
-\caption{Held-out products. From top to bottom, the targets are GOLD LEADS, AirTag, 75\% Alcohol Wipes, Claritin and Airy sunstick. The final column shows why the joint condition is difficult. The wipes lettering smears horizontally and the sunstick text has little contrast.}
-\label{fig:testlabels}
-\end{figure*}
-\begin{table*}[!t]
-\caption{Phone OCR. Each split contains five products and 20 lines. The four test conditions each contain five lines. CER is the mean percentage of character errors per line, and exact counts use normalized text. Lower CER is better.}
-\label{tab:phone}
-\centering\small
-\setlength{\tabcolsep}{4.5pt}
-\begin{tabular}{lrrrrrrrr}
-\toprule
- & \multicolumn{2}{c}{Development} & \multicolumn{4}{c}{Test CER by condition} & \multicolumn{2}{c}{All test lines}\\
-\cmidrule(lr){2-3}\cmidrule(lr){4-7}\cmidrule(lr){8-9}
-Method & CER & Exact & Bright & Bright + blur & Dim & Dim + blur & CER & Exact \\
-\midrule
-Input & 36.11 & 11/20 & 13.33 & 12.78 & 11.11 & 74.84 & 28.02 & 9/20 \\
-Enhancement & 40.08 & 9/20 & 8.33 & 8.33 & 8.89 & 89.05 & 28.65 & 10/20 \\
-Enhance then Wiener & 108.99 & 0/20 & 84.44 & 84.44 & 95.95 & 92.50 & 89.34 & 0/20 \\
-Wiener then enhance & 94.80 & 0/20 & 89.52 & 100.00 & 78.97 & 88.06 & 89.14 & 0/20 \\
-Enhance then RL & 57.18 & 0/20 & 26.27 & 68.69 & 43.25 & 90.00 & 57.05 & 2/20 \\
-RL then enhance & 62.55 & 1/20 & 20.16 & 70.12 & 26.11 & 93.33 & 52.43 & 4/20 \\
-MSRCR then Wiener & 97.93 & 0/20 & 88.61 & 83.93 & 84.56 & 94.17 & 87.82 & 0/20 \\
-Polarity correction & 36.11 & 11/20 & 13.33 & 6.11 & 11.11 & 76.51 & 26.77 & 9/20 \\
-\midrule
-Mean confidence & 27.30 & 10/20 & 10.00 & 12.78 & 8.89 & 67.10 & \textbf{24.69} & 10/20 \\
-Coverage score & 46.59 & 10/20 & 8.33 & 12.78 & 8.89 & 72.10 & 25.53 & 10/20 \\
-Empty-reading fallback & \textbf{25.95} & 11/20 & 13.33 & 12.78 & 11.11 & 67.34 & 26.14 & 9/20 \\
-\bottomrule
-\end{tabular}
-\end{table*}
-
-\subsection{Performance on five unseen products}
-We fixed the settings and fallback before test scoring. Table~\ref{tab:phone} shows a change in ranking. Mean confidence gave the lowest test CER, 24.69\%, compared with 28.02\% for the input and 26.14\% for the fallback. Mean confidence reduced the edit count on four lines, increased it on one and left it unchanged on 15. It raised exact recognition from 9 to 10 lines. On the bright AirTag box, RL followed by enhancement corrected \emph{Airlag} to \emph{AirTag}. The fallback kept the original error.
-
-The fallback triggered only once. On the dim blurred bottle (IMG\_2246), it replaced a blank with \emph{Gatti} for \emph{Claritin}. That reduced the edit count from eight to five but still gave the wrong product name. This single example accounts for the entire test improvement of the fallback.
-
-The dim blurred views remained the main source of error. Mean confidence reduced their CER from 74.84\% to 67.10\%, with no exact readings in either case. Bright blurred views gave 12.78\% for both. Each condition contains only five targets. Differences in glare, exposure and motion prevent us from attributing these scores to blur alone.
-
 \subsection{What the experiment does and does not show}
 Exact labels, shared inputs, and known degradation parameters allow direct comparisons of methods and processing order. Reporting both image and text scores also exposes improvements in appearance that do not help reading.
 
-The synthetic data cover three layout families. The phone crops add varied typefaces and reflections, but leave automatic localization and cluttered scenes untested. Known kernels simplify deblurring, and only one OCR engine supplies both the readings and selection scores. Another engine could rank the candidates differently.
+The data remain limited to three layout families. New fonts, perspective, handwriting, and clutter are not tested. Known kernels simplify deblurring, and only one OCR engine supplies both the readings and selection scores. Another engine could rank the candidates differently.
 
 CER ignores spaces, punctuation, and decimal points. These details matter for receipts and labels, so the results do not establish complete document-reading accuracy.
 
@@ -450,7 +366,7 @@ We compared classical low-light enhancement and motion deblurring, their two pro
 
 Coverage is numerically best on blur at \BlurCoverage\%, but its difference from mean confidence is small. For combined artifacts, mean confidence gives a clearer improvement over coverage. Enhancement before deconvolution is better than the reverse order for both fixed deblurring methods tested here. Higher PSNR or SSIM does not consistently imply lower OCR error, and the severe combined cases remain largely unreadable.
 
-On unseen products, mean confidence corrected one additional line and outperformed the fallback. Preserving every nonempty reading protects correct labels but also preserves errors. A larger study should test automatic text localization and compare blur estimators across more products and cameras. A learned deblurring model should be evaluated using the same OCR task. A second recognizer and punctuation-aware scoring would test whether the findings depend on Tesseract and the current normalization. The original editor and CGR proposal remain future work.
+Next steps are camera captures with reference text, more fonts and layouts, and better blur estimation. A learned deblurring model should be evaluated using the same OCR task. A second recognizer and punctuation-aware scoring would test whether the findings depend on Tesseract and the current normalization. The original editor and CGR proposal remain future work.
 
 \section{Team Member Contribution}
 \begin{center}\input{tables/contributions.tex}\end{center}
@@ -459,21 +375,18 @@ The topic assignments follow the proposal. Zanyi Wang covers low-light enhanceme
 \section{GitHub and Reproduction}
 \label{sec:github}
 \input{tables/github_link.tex}
-The repository contains 160 synthetic originals, labels, split assignments, degradation parameters and results. The downloader checks public-image hashes. The repository also contains all 40 phone photographs. The camera supplement includes the photos, code and results.
+The prepared package contains the experiment code, all 160 generated originals and their text labels, the source split and degradation metadata, complete per-image metric files, report source, and instructions. The public-image downloader records and checks the authors' pinned file hashes. Large regenerated candidate outputs do not need to be stored in Git history; the scripts recreate them from the saved inputs and parameters.
 
 \subsection{Reproducing the experiment}
-The original benchmark environment uses Python 3.14.4, NumPy 2.5.0, SciPy 1.18.0, scikit-image 0.26.0, Pillow 13.0.0, and Tesseract 5.5.0. The package records dependency versions, the English OCR model hash, font files, and setup instructions.
+The measured environment uses Python 3.14.4, NumPy 2.5.0, SciPy 1.18.0, scikit-image 0.26.0, Pillow 13.0.0, and Tesseract 5.5.0. The package records dependency versions, the English OCR model hash, font files, and setup instructions.
 
 Run the prepare, tune, evaluate, public, and summarize stages in that order. The README gives commands. Changes to algorithms, OCR, or parameters require fresh scoring caches.
 
 Per-image results and raw OCR logs are saved for auditing. Report tables are generated from these records.
 
-For the camera study, run \path{camera/evaluate.py} and then \path{camera/summarize.py} in the supplement. It includes crops, labels, raw OCR logs and split-level results. We used commit \texttt{a01dbbd} with Python 3.12, NumPy 2.3.5, SciPy 1.17.0 and Tesseract 5.5.0.
-
 \subsection{Checks before preparing this report}
 We verified the disjoint splits, 160 original-image hashes, all 7,680 result records, 2,304 selection decisions, and 6,464 raw OCR outputs. Independent checks on four saved examples reproduced PSNR, SSIM, and edit distance. TSV regression tests cover leading quotes, quotes across rows, and empty or nonword rows.
 
-\small
 \begin{thebibliography}{12}
 \bibitem{petro} A.~B. Petro, C.~Sbert, and J.-M. Morel, ``Multiscale Retinex,'' \emph{Image Processing On Line}, pp.~71--88, 2014. \href{https://doi.org/10.5201/ipol.2014.107}{doi:10.5201/ipol.2014.107}.
 \bibitem{wei} C.~Wei, W.~Wang, W.~Yang, and J.~Liu, ``Deep Retinex decomposition for low-light enhancement,'' in \emph{BMVC}, 2018. \url{https://daooshee.github.io/BMVC2018website/}.
